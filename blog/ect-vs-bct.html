@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECT vs BCT: Which Box Strength Rating Actually Predicts Stacking? | Corruva</title>
+<meta name="description" content="ECT measures the board; BCT measures the finished box. Learn how the McKee formula links them, when each rating matters, and how to specify strength for stacked export shipments. By Melody, Corruva.">
+<link rel="canonical" href="https://corruva.com/blog/ect-vs-bct.html">
+<meta property="og:title" content="ECT vs BCT: Which Box Strength Rating Actually Predicts Stacking? | Corruva">
+<meta property="og:description" content="ECT measures the board; BCT measures the finished box. Learn how the McKee formula links them, and how to specify strength for stacked export shipments.">
+<meta property="og:image" content="https://corruva.com/blog/assets/img/ect-vs-bct-test.webp">
+<meta property="og:url" content="https://corruva.com/blog/ect-vs-bct.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"ECT vs BCT: Which Box Strength Rating Actually Predicts Stacking?","description":"A B2B guide to ECT and BCT corrugated box strength ratings, the McKee formula, and how to specify board for stacked export shipments.","author":{"@type":"Person","name":"Melody","jobTitle":"Senior Packaging Consultant","worksFor":{"@type":"Organization","name":"Corruva"}},"publisher":{"@type":"Organization","name":"Corruva"},"datePublished":"2026-12-11","dateModified":"2026-12-11","mainEntityOfPage":"https://corruva.com/blog/ect-vs-bct.html","image":"https://corruva.com/blog/assets/img/ect-vs-bct-test.webp"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://corruva.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://corruva.com/blog/"},{"@type":"ListItem","position":3,"name":"ECT vs BCT"}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span><span class="brand-name">CORRUVA</span><span class="brand-tag">Corrugated Packaging Manufacturer</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav">
+      <a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html" class="active">Blog</a><a href="../contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / ECT vs BCT</div>
+
+<section class="section-sm">
+  <div class="container blog-layout">
+   <div class="article">
+    <span class="eyebrow">Materials & Engineering</span>
+    <h1>ECT vs BCT: Which Box Strength Rating Actually Predicts Stacking?</h1>
+    <div class="meta">By Melody, Senior Packaging Consultant · December 11, 2026 · 9 min read</div>
+    <p class="lead">If a supplier quotes only one number for box strength, you are missing half the picture. ECT measures the board; BCT measures the finished box. Here is what each rating really tells you, how they connect, and which one to put on your specification.</p>
+    <img src="assets/img/ect-vs-bct-test.webp" alt="Technical comparison of ECT edge crush test on a board specimen and BCT compression test on a finished corrugated box" loading="lazy" decoding="async">
+
+    <h2>ECT and BCT in One Paragraph Each</h2>
+    <p><strong>ECT (Edge Crush Test)</strong> measures the edgewise compressive strength of corrugated board. A short column of combined board is compressed vertically between rigid platens until it fails. The result is reported in pounds per linear inch (lb/in) or kilonewtons per metre (kN/m). Test methods include TAPPI T 811 and ISO 3037. ECT is a <em>material</em> property: it tells you how strong the board itself is along the flutes.</p>
+    <p><strong>BCT (Box Compression Test)</strong> measures the peak top-to-bottom load a finished, empty box carries before it collapses. A complete box is placed between platens and compressed under defined conditions, typically to ASTM D642 or TAPPI T 804. The result is a force in newtons, kilonewtons, kilogram-force or pounds-force. BCT is a <em>structural</em> result: it reflects the board, the box design, and how the box behaves in a stack.</p>
+
+    <h2>The Core Difference: Material vs Structure</h2>
+    <p>The shortest useful answer is: <strong>ECT tells you how strong the board is; BCT tells you how much the finished box can carry.</strong> A higher ECT board usually helps BCT, but it does not guarantee it. Box dimensions, flute direction, board caliper, crease quality, die-cuts, hand holes, printing pressure and moisture all sit between the two numbers.</p>
+    <p>This is why two boxes made from the same board grade can behave very differently. A tall, narrow box with a small footprint can fail under a load that a short, wide box from the same board carries easily. When buyers specify only ECT and then see a box collapse in a container, the board was rarely the problem — the structure was never checked.</p>
+
+    <h2>How ECT Becomes BCT: The McKee Formula</h2>
+    <p>Packaging engineers estimate BCT from ECT using the simplified McKee relationship, published by McKee, Gander and Wachuta in 1963 and still the standard first-pass model:</p>
+    <p style="background:#f6f1e8;padding:16px 18px;border-left:4px solid #b8863b;font-weight:700;overflow-x:auto">BCT (lbf) ≈ 5.87 × ECT (lb/in) × √(caliper (in) × perimeter (in))</p>
+    <p>Where perimeter Z = 2 × (length + width). The full McKee equation adds bending stiffness in the machine and cross directions and is more accurate, but it needs laboratory data most buyers do not have. The simplified version is a screening tool, not a certificate.</p>
+
+    <h3>A Worked Example</h3>
+    <p>Take a regular slotted box with an 18 × 12 inch footprint, board with 40 lb/in ECT, and measured combined-board caliper of 0.160 inch:</p>
+    <ul>
+      <li>Perimeter Z = 2 × (18 + 12) = 60 in</li>
+      <li>√(0.160 × 60) = √9.6 ≈ 3.10</li>
+      <li>BCT ≈ 5.87 × 40 × 3.10 ≈ <strong>728 lbf</strong> (theoretical estimate)</li>
+    </ul>
+    <p>That 728 lbf is an <em>estimate for an empty box under standard conditions</em>. It is not the safe load you may place on the bottom box in a real shipment. Always apply a project-specific safety factor and confirm with physical testing. Note also a caveat from the Georgia Tech/IPST guidance: the model assumes panels bulge before failing, which needs a box depth of roughly Z/7 or more. Very shallow boxes behave differently.</p>
+    <img src="assets/img/corrugated-wall-types.webp" alt="Cross-section diagram of single-wall, double-wall and triple-wall corrugated board" loading="lazy" decoding="async">
+
+    <h2>Which Rating Should Your Specification Use?</h2>
+    <p>Use both, for different purposes. ECT is a practical production and procurement control: it is quicker and cheaper to test, it is the number your board supplier can guarantee, and freight rules in North America accept ECT as an alternative to burst strength. BCT is the performance result that matters when boxes are stacked on a pallet, stored for weeks, or shipped by sea.</p>
+    <ul>
+      <li><strong>Specify ECT</strong> when you are buying board or boxes to a freight class, comparing suppliers, or controlling incoming material consistency.</li>
+      <li><strong>Require BCT</strong> when stacking height, warehouse dwell time, ocean freight or high humidity are part of the real journey — and back it with a physical compression test on finished boxes.</li>
+      <li><strong>Never convert a burst/Mullen number into a stacking load.</strong> Burst measures puncture resistance, not compression. They are different properties.</li>
+    </ul>
+
+    <h2>What Actually Reduces BCT in the Real World</h2>
+    <p>The gap between a calculated BCT and what survives a shipment comes from conditions the formula cannot capture:</p>
+    <ul>
+      <li><strong>Humidity and storage time.</strong> Corrugated board loses stiffness as it absorbs moisture, and boxes creep under sustained load. Container shipments, rainy-season warehouses and cold-chain outer packs cannot simply copy short-term dry lab results.</li>
+      <li><strong>Pallet pattern and overhang.</strong> Column-stacked, aligned corners carry load far better than interlocked or overhanging patterns.</li>
+      <li><strong>Hand holes, ventilation slots and large print areas.</strong> Openings create stress concentrations; heavy printing can damage flutes. The simplified McKee model is weak for cut-out structures.</li>
+      <li><strong>Handling and vibration.</strong> Repeated handling, forklift impacts and transport vibration reduce effective strength over the journey.</li>
+    </ul>
+    <p>If your boxes go three or more layers high, sit in a humid warehouse, or travel by ocean, spend the money on a physical BCT on conditioned samples rather than arguing about a formula.</p>
+    <img src="assets/img/stacking-load-diagram.webp" alt="Schematic of stacked corrugated boxes on a pallet showing accumulated load on the bottom box and humidity exposure" loading="lazy" decoding="async">
+
+    <h2>A Practical Specification Checklist</h2>
+    <p>Before you approve a corrugated box order, ask your supplier for these five inputs. They are enough to sanity-check the design and start a meaningful conversation:</p>
+    <ol>
+      <li><strong>ECT value and test method</strong> (e.g. TAPPI T 811), with the board grade behind it.</li>
+      <li><strong>Combined-board caliper</strong> — measured, not a nominal flute thickness.</li>
+      <li><strong>Box internal dimensions</strong>, so perimeter and height-to-perimeter ratio can be checked.</li>
+      <li><strong>Gross weight per filled box and planned stack height</strong>, to set a target BCT with a safety factor.</li>
+      <li><strong>Destination conditions</strong> — humidity, transit mode and storage duration — and whether a finished-box BCT report is available.</li>
+    </ol>
+    <p>MOQ note for planning: at Corruva, custom corrugated box orders start at 5,000 pieces per design or size. That is worth factoring in when you plan test runs and artwork revisions.</p>
+
+    <h2>How Corruva Handles This</h2>
+    <p>As a corrugated box manufacturer, we would rather settle the strength question at the sample stage than after a production run. Send your box dimensions, product weight, flute preference, stack height and destination market, and our team will propose a board grade and structure — then confirm it with a physical sample before mass production. <em>Specific ECT grades and finished-box BCT values we can supply are confirmed per project; ask us for the current range and test reports for your specification.</em></p>
+    <p>Ready to specify strength properly? Send your requirements and we will recommend a structure and board grade.</p>
+    <div class="btn-row"><a href="../contact.html" class="btn btn-primary">Get a Bulk Factory Quote</a></div>
+    <p style="font-size:.85rem;color:var(--ink-soft);margin-top:22px">Related reading: <a href="corrugated-box-manufacturer-guide.html">How to choose a corrugated box manufacturer</a> · <a href="mailer-box-vs-shipping-box.html">Mailer box vs shipping box</a> · <a href="corrugated-box-moq-guide.html">Why MOQ is 5,000 pieces</a> · <a href="../products.html">Our corrugated products</a></p>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>Is a higher ECT always a stronger box?</summary><p>Not automatically. Higher ECT improves the board's edge strength, but finished-box compression also depends on dimensions, caliper, flute direction, die-cuts, printing and humidity. A poorly proportioned box from high-ECT board can still fail in a stack.</p></details>
+      <details><summary>What does 32 ECT mean?</summary><p>It means the combined board withstood 32 pounds of edgewise compression per linear inch under the ECT test method. It is a board rating, not a guarantee that a box of any size will carry a specific stacked load.</p></details>
+      <details><summary>Can I convert ECT to BCT exactly?</summary><p>No. The simplified McKee formula gives an estimate for conventional regular slotted boxes under standard conditions. For accuracy, use the full equation with measured bending stiffness, or test finished boxes directly.</p></details>
+      <details><summary>Is BCT measured on an empty or a filled box?</summary><p>Standard compression testing is performed on an empty, conditioned box. When contents or inner packing share the load, the real system behaves differently from the standard test and should be evaluated separately.</p></details>
+      <details><summary>Which standard covers box compression testing?</summary><p>ASTM D642 and TAPPI T 804 are widely used for shipping container compression. ASTM D642 notes that fixed-platen machines generally make boxes fail at their strongest point, while swivel platens make them fail at their weakest point — state the platen type in any report.</p></details>
+      <details><summary>Why did my boxes collapse even though the board grade was correct?</summary><p>Common causes include high humidity, long storage time under load, interlocked or overhanging pallet patterns, hand holes or vents, heavy printing, and box proportions that make panels buckle early.</p></details>
+      <details><summary>Should I specify ECT or burst (Mullen) strength?</summary><p>Use ECT for stacking and freight-class purposes; burst can still matter for puncture resistance and rough handling of dense or sharp products. Some legacy contracts retain burst clauses. They are not interchangeable measures of stacking strength.</p></details>
+      <details><summary>How much safety factor should I apply to BCT?</summary><p>There is no universal number. It depends on storage time, humidity, pallet pattern and handling. Take it from your own test data or your customer's specification rather than a generic table.</p></details>
+    </div>
+
+    <h2>Sources</h2>
+    <ul style="font-size:.82rem;color:var(--ink-soft)">
+      <li>Georgia Tech / Institute of Paper Science and Technology, "Predicting Box Compression Strength" — McKee equations and guidance. <a href="https://research.gatech.edu/sites/default/files/rbi/pdfs/Predicting%20Box%20Compression%20Strength_3.pdf" target="_blank" rel="noopener">research.gatech.edu</a></li>
+      <li>ASTM D642 — Standard Test Method for Determining Compressive Resistance of Shipping Containers.</li>
+      <li>TAPPI T 811 / ISO 3037 — Edge crush strength of corrugated board; TAPPI T 804 — Compression strength of corrugated containers.</li>
+      <li>USDA Forest Products Laboratory research on long-term stacking life of corrugated fiberboard.</li>
+    </ul>
+   </div>
+
+   <aside class="author-panel" aria-label="About the author">
+      <div class="author-cover"></div>
+      <div class="author-body">
+        <img class="author-avatar" src="assets/img/melody-avatar-v3.webp" alt="Melody, Senior Packaging Consultant at Corruva">
+        <div class="author-name">Melody</div>
+        <div class="author-role">Senior Packaging Consultant · Corruva</div>
+        <div class="author-bio">
+          <p>Hi, I'm Melody, senior packaging consultant at Corruva. With 18+ years in corrugated packaging, I keep things straightforward: honest MOQ, realistic lead times, clear quotes, and a physical sample before every production run. I check the details that matter — from flute grade to export packing — and stay with you from inquiry to delivery.</p>
+        </div>
+        <div class="author-stats">
+          <div><span>Expertise</span><b>Corrugated engineering</b></div>
+          <div><span>Experience</span><b>18+ years</b></div>
+          <div><span>MOQ guidance</span><b>From 5,000 pcs</b></div>
+          <div><span>Response</span><b>Within 1 business day</b></div>
+        </div>
+        <div class="author-qr">
+          <img src="assets/qr/wechat-qr.webp" alt="WeChat QR code for Corruva sales">
+          <img src="assets/qr/whatsapp-qr.webp" alt="WhatsApp QR code for Corruva sales">
+        </div>
+        <a class="btn btn-primary" style="width:100%;margin-top:14px" href="mailto:bpf2000@foxmail.com">Email Melody</a>
+        <a class="btn btn-outline" style="width:100%;margin-top:8px" href="https://wa.me/8615099817100" target="_blank" rel="noopener">WhatsApp Melody</a>
+      </div>
+   </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand-name">CORRUVA</div><p>Professional corrugated box manufacturer. Factory-direct custom shipping boxes, mailer boxes and industrial packaging. MOQ 5,000 pcs.</p></div>
+    <div><h4>Explore</h4><a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html">Blog</a></div>
+    <div><h4>Contact</h4><p>19 No. 26 Building, Linle Road, LongGang District, Shenzhen, Guangdong 518116, China</p><p>bpf2000@foxmail.com<br>+86 15099817100</p></div>
+    <div><h4>Get a Quote</h4><p>Send your box size, quantity and artwork for a factory quote.</p><a href="../contact.html" class="btn btn-primary">Contact Us</a></div>
+  </div>
+  <div class="container footer-bottom">© 2026 Corruva. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
