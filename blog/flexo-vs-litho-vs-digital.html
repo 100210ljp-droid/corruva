@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexo vs Litho vs Digital Printing on Corrugated: A Technical Comparison | Corruva</title>
+<meta name="description" content="Flexo vs litho vs digital printing on corrugated compared on imaging principles, line screen, registration, dot gain, plate workflow, failure modes and break-even volume. By Melody, Corruva.">
+<link rel="canonical" href="https://corruva.com/blog/flexo-vs-litho-vs-digital.html">
+<meta property="og:title" content="Flexo vs Litho vs Digital Printing on Corrugated: A Technical Comparison | Corruva">
+<meta property="og:description" content="An engineering comparison of flexo, litho-lamination and digital printing on corrugated — resolution, tolerances, substrate physics, defects and cost crossover.">
+<meta property="og:image" content="https://corruva.com/blog/assets/img/print-imaging-principles.webp">
+<meta property="og:url" content="https://corruva.com/blog/flexo-vs-litho-vs-digital.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Flexo vs Litho vs Digital Printing on Corrugated: A Technical Comparison","description":"An engineering-level comparison of flexographic, litho-laminated and digital printing on corrugated board: imaging principles, technical parameters, plate workflow, failure modes, cost crossover and a selection matrix.","author":{"@type":"Person","name":"Melody","jobTitle":"Senior Packaging Consultant","worksFor":{"@type":"Organization","name":"Corruva"}},"publisher":{"@type":"Organization","name":"Corruva"},"datePublished":"2026-12-14","dateModified":"2026-12-14","mainEntityOfPage":"https://corruva.com/blog/flexo-vs-litho-vs-digital.html","image":"https://corruva.com/blog/assets/img/print-imaging-principles.webp"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://corruva.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://corruva.com/blog/"},{"@type":"ListItem","position":3,"name":"Flexo vs Litho vs Digital Printing"}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span><span class="brand-name">CORRUVA</span><span class="brand-tag">Corrugated Packaging Manufacturer</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav">
+      <a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html" class="active">Blog</a><a href="../contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / Flexo vs Litho vs Digital Printing</div>
+
+<section class="section-sm">
+  <div class="container blog-layout">
+   <div class="article">
+    <span class="eyebrow">Printing Technology Guide</span>
+    <h1>Flexo vs Litho vs Digital Printing on Corrugated: A Technical Comparison</h1>
+    <div class="meta">By Melody, Senior Packaging Consultant · December 14, 2026 · 13 min read</div>
+    <p class="lead">Flexo, litho-lamination and digital printing are not three grades of the same thing — they are three different ways of putting an image on a surface, each governed by its own physics. Flexo presses a raised plate into the board; litho prints an offset sheet and bonds it on; digital fires ink or toner with no plate at all. That difference in imaging decides resolution, color consistency, substrate range and the volume at which each becomes economical. This guide compares them at the engineering level so you can specify by mechanism, not by marketing claim.</p>
+    <img src="assets/img/print-imaging-principles.webp" alt="Three printing imaging principles: raised flexo relief plate pressing board, offset plate transferring to a rubber blanket then paper, and a digital print head firing droplets with no plate" loading="lazy" decoding="async">
+
+    <h2>Key Takeaways</h2>
+    <ul>
+      <li><strong>Flexo is relief printing:</strong> a raised plate meets the board directly. Fast, cheap at volume, wide substrate range — but the coarsest detail and the most pressure on the board.</li>
+      <li><strong>Litho-lamination is offset printing plus bonding:</strong> the image is printed flat and offset onto a sheet, then laminated to corrugated. Highest graphic quality and tightest color, with the most steps.</li>
+      <li><strong>Digital is plate-free imaging:</strong> no setup, variable data, fastest turnaround — but a narrower substrate window and a nearly flat unit cost at volume.</li>
+      <li><strong>The board decides the ceiling.</strong> The same image looks sharp on coated white and fuzzy on absorbent kraft because of <a href="printed-corrugated-boxes-manufacturers.html">dot gain</a> — no process can fully beat its substrate.</li>
+      <li><strong>Cost crossover is math, not a rule of thumb.</strong> Fixed setup divided over more units falls; per-unit ink and press time do not. Every job has its own break-even point.</li>
+      <li>All parameter ranges below are <strong>industry-typical references</strong>, not commitments — actual values depend on press, plate, ink and board. Confirm per project.</li>
+    </ul>
+
+    <h2>How Each Process Actually Forms an Image</h2>
+    <p>Understanding the imaging mechanism explains almost every other difference, so start here.</p>
+    <ul>
+      <li><strong>Flexography (relief).</strong> The image area stands raised on a soft photopolymer or rubber plate. Ink is metered onto the raised surface by an anilox roller, and the plate presses directly onto the corrugated liner. It is a high-speed, direct-contact process — essentially a sophisticated rubber stamp.</li>
+      <li><strong>Offset lithography (planographic), used on corrugated via lamination.</strong> Plate and non-image areas sit on the same plane; oil-based ink and water repel each other. The image is transferred first from plate to a rubber blanket, then from blanket to a paper sheet (indirect transfer, hence "offset"). That printed sheet is then bonded to the corrugated board. The board itself never goes through the press.</li>
+      <li><strong>Digital (plate-free).</strong> Inkjet heads fire droplets, or toner is fused, directly onto the substrate under computer control. There is no physical image carrier, so the image can change from box to box with no setup cost.</li>
+    </ul>
+    <p>That single distinction — direct relief, indirect planographic, or no plate — drives the numbers in the next section.</p>
+
+    <h2>The Hard Parameters, Side by Side</h2>
+    <p>These are the specifications worth putting in a comparison sheet. Values are broad industry ranges for corrugated work; treat them as orientation, then ask your supplier for actual figures on your board.</p>
+    <table>
+      <thead><tr><th>Parameter</th><th>Flexo</th><th>Litho-lamination</th><th>Digital</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Imaging</strong></td><td>Raised relief, direct</td><td>Flat offset, indirect + bond</td><td>No plate, droplet/toner</td></tr>
+        <tr><td><strong>Typical line screen</strong></td><td>~65–150 LPI</td><td>~175–300 LPI</td><td>600–1200 DPI (continuous)</td></tr>
+        <tr><td><strong>Registration tolerance</strong></td><td>Loosest (~±0.5 mm or more)</td><td>Tightest (~±0.1 mm class)</td><td>Tight, but substrate-limited</td></tr>
+        <tr><td><strong>Color matching</strong></td><td>Spot colors strong; process color moderate</td><td>Best (Pantone, ΔE ≤ 2 achievable)</td><td>Good; expanding gamut, spot limited</td></tr>
+        <tr><td><strong>Substrate range</strong></td><td>Widest (kraft, coated, films)</td><td>Narrow (smooth coated sheet)</td><td>Narrow–medium (coated/fine flute best)</td></tr>
+        <tr><td><strong>Setup / plates</strong></td><td>Plates + anilox + makeready</td><td>Plates + laminating step</td><td>None</td></tr>
+        <tr><td><strong>Variable data</strong></td><td>No</td><td>No</td><td>Yes</td></tr>
+        <tr><td><strong>Board strength impact</strong></td><td>Highest if pressure unmanaged</td><td>Lowest (board not pressed)</td><td>Low</td></tr>
+      </tbody>
+    </table>
+    <p>Two cautions on reading this table. First, sources disagree on exact flexo line screen because "high-graphic flexo" and conventional corrugated flexo are different animals — both sit under the flexo label. Second, digital DPI and litho LPI are not directly interchangeable units; the practical question is always <em>how the image looks at normal viewing distance on your specific board</em>.</p>
+
+    <h2>Resolution, Halftones and Dot Gain</h2>
+    <p>Printed photographs are built from halftone dots. The finer the screen, the smoother the image — but only if the surface holds the dots. This is where board physics overrides press capability.</p>
+    <img src="assets/img/halftone-dot-gain.webp" alt="Magnified comparison of sharp halftone dots on smooth coated white board versus blurred, spreading dots on absorbent uncoated kraft board" loading="lazy" decoding="async">
+    <p><strong>Dot gain</strong> is the growth of a printed dot versus its size in the artwork. On absorbent kraft, ink soaks and spreads; on coated white, it sits on the surface. Higher dot gain darkens midtones and closes small reverse type. A process with a fine screen cannot deliver fine detail on a board that smears every dot — which is why litho-lamination bonds a smooth printed sheet onto the corrugated instead of printing on the rough liner.</p>
+    <p>Flute structure adds a second limit. On coarse flutes, the waves telegraph through the outer liner as <strong>washboarding</strong>, and press pressure to compensate can crush the flutes. This trade-off is covered in detail in our <a href="single-wall-vs-double-wall.html">single-wall vs double-wall guide</a> and the <a href="printed-corrugated-boxes-manufacturers.html">printed corrugated boxes guide</a>; the engineering consequence for strength is in <a href="ect-vs-bct.html">ECT vs BCT</a>.</p>
+
+    <h2>The Workflow Behind Each Process</h2>
+    <p>The number of steps matters for lead time, cost and where errors can creep in.</p>
+    <ul>
+      <li><strong>Flexo workflow:</strong> artwork → plates (one per color) → mount plates → set anilox and ink viscosity → register and run → convert. Fast once set up; makeready waste is real at short runs.</li>
+      <li><strong>Litho-lamination workflow:</strong> artwork → color separations and plates → offset print the sheet → cure → laminate sheet to corrugated → die-cut and convert. The longest chain, but the print and the board are optimized independently.</li>
+      <li><strong>Digital workflow:</strong> artwork → RIP → print directly → convert. The shortest chain and the reason digital dominates prototypes and short runs.</li>
+    </ul>
+    <p>Fewer steps mean fewer handoffs and less accumulated tolerance. But the process with more steps (litho) can still win on final appearance because it decouples image quality from the rough board — a design advantage that outweighs its operational complexity when the box is a retail surface.</p>
+
+    <h2>Failure Modes and How to Diagnose Them</h2>
+    <p>Most print complaints have a mechanism, and the mechanism points to a fix. Knowing which process causes which defect saves a reprint.</p>
+    <table>
+      <thead><tr><th>Symptom</th><th>Likely cause</th><th>Process most exposed</th><th>Typical fix</th></tr></thead>
+      <tbody>
+        <tr><td>Washboard lines across the print</td><td>Flute pattern showing through liner; excess pressure</td><td>Flexo on coarse flute</td><td>Finer flute, litho top sheet, pressure control</td></tr>
+        <tr><td>Midtones too dark, small text fills in</td><td>High dot gain on absorbent board</td><td>Flexo / digital on uncoated kraft</td><td>Coated liner, adjusted curves, larger type</td></tr>
+        <tr><td>Colors drift between runs</td><td>No physical color standard, ink/substrate variance</td><td>All; worst without drawdowns</td><td>Approved drawdown + ΔE tolerance + golden sample</td></tr>
+        <tr><td>Print cracks at the fold</td><td>Rigid ink/film layer on a deep crease</td><td>Heavy-coated litho / digital</td><td>Score-line design, anti-crack coating, correct grain</td></tr>
+        <tr><td>Box fails stacking after printing</td><td>Flutes crushed by nip pressure</td><td>Flexo</td><td>Reduce pressure, re-test ECT on printed board</td></tr>
+        <tr><td>Registration misalignment</td><td>Accumulated tolerance, board movement</td><td>Flexo (loosest)</td><td>Process control, simpler artwork, litho for fine detail</td></tr>
+      </tbody>
+    </table>
+    <p>A useful diagnostic habit: photograph the defect, note the board and flute, and ask whether it appears on the blank or only after printing. That single question separates a material problem from a press problem. For structural failures, re-check compression on the printed box rather than trusting a blank-board certificate — see <a href="custom-shipping-boxes-manufacturer.html">custom shipping boxes: specs and transit testing</a>.</p>
+
+    <h2>Where the Cost Curves Cross</h2>
+    <p>The reason there is no universal "cheapest process" is that each has a fixed setup cost and a different per-unit cost. The break-even volume is where two options cost the same:</p>
+    <p style="background:var(--paper-alt,#f6efe3);padding:14px 18px;border-radius:8px;font-family:monospace;font-size:.92rem">break-even quantity = fixed setup cost ÷ (unit cost of A − unit cost of B)</p>
+    <img src="assets/img/print-cost-crossover.webp" alt="Conceptual cost-per-unit chart with three trend lines crossing at different order volumes: declining plate-based lines and a flat plate-free line" loading="lazy" decoding="async">
+    <p>Read the chart as a concept, not a quotation. Digital starts lowest because it has no plates, but its line is nearly flat — the unit price barely drops with volume. Flexo and litho start higher because plates and makeready must be paid for, then their lines fall as those fixed costs spread over more boxes. The crossings are where one becomes cheaper than another.</p>
+    <p>Published crossover estimates vary widely — digital-to-flexo is often quoted in the low thousands, digital-to-offset sometimes higher — because the answer depends on color count, finish, board and local press economics. The right way to decide is to request prices at <strong>your actual quantity</strong> for each process from the same supplier, then compare identical terms. A worked example with your own numbers beats any generic threshold. Quantity economics in general are covered in the <a href="corrugated-box-moq-guide.html">MOQ and cost guide</a>.</p>
+
+    <h2>Decision Matrix: Pick by Constraint, Not Preference</h2>
+    <p>Use the binding constraint of your project — the one thing you cannot compromise — to choose.</p>
+    <table>
+      <thead><tr><th>Your binding constraint</th><th>Choose</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Very small run or market test</td><td>Digital</td><td>No plates; lowest total cost below the crossover</td></tr>
+        <tr><td>Different graphic on every box</td><td>Digital</td><td>Only process with variable data</td></tr>
+        <tr><td>Bold logo on a shipping carton at volume</td><td>Flexo</td><td>Lowest per-unit cost on corrugated; fast</td></tr>
+        <tr><td>Photographic retail graphics on shelf</td><td>Litho-lamination</td><td>Finest detail, tight Pantone match, smooth surface</td></tr>
+        <tr><td>Exact brand color across many re-orders</td><td>Litho-lamination</td><td>Best spot-color control with a golden sample</td></tr>
+        <tr><td>Heavy load through a carrier network</td><td>Flexo on B/BC flute</td><td>Preserves strength; coarse flute suits simple graphics</td></tr>
+        <tr><td>Recyclability is the priority</td><td>Flexo with water-based ink</td><td>Fewest extra layers; simplest fiber recovery</td></tr>
+      </tbody>
+    </table>
+    <p>When two rows point to different processes, decide which constraint is genuinely non-negotiable. A DTC brand that needs both shelf-quality print and transit strength usually ends at litho-lamination on a fine-to-medium flute — a combination of structure and graphic choices, not a single "best" process. Start the structure decision with the <a href="mailer-box-vs-shipping-box.html">mailer vs shipping box guide</a>.</p>
+
+    <h2>Specifying the Job: What to Ask Your Printer</h2>
+    <p>Bring these engineering questions to the RFQ, not just "can you print this":</p>
+    <ol>
+      <li>Which process do you recommend for this board, artwork and quantity — and why?</li>
+      <li>What line screen / resolution will you actually run on this substrate?</li>
+      <li>What registration and ΔE tolerance will you commit to in writing?</li>
+      <li>Will you supply a physical drawdown and a signed golden sample?</li>
+      <li>How do you control press pressure to protect board strength?</li>
+      <li>At what quantity does the next process become cheaper — can you quote both?</li>
+    </ol>
+    <p>The supplier that answers these with specifics is operating as a manufacturer, not a broker. If you are still comparing factories, the <a href="custom-corrugated-box-manufacturer.html">custom corrugated box manufacturer guide</a> covers the verification steps, and the <a href="top-10-custom-corrugated-box-manufacturers.html">Top 10 shortlist</a> gives a starting set of names.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>What is the main difference between flexo and litho printing?</summary><p>Flexo uses a raised relief plate pressed directly onto the substrate; litho is a flat, offset process that transfers ink via a rubber blanket. Flexo is faster and works on more materials; litho delivers finer detail and more accurate color. On corrugated, litho is used through lamination — a printed sheet is bonded to the board.</p></details>
+      <details><summary>Is digital printing cheaper than flexo?</summary><p>At short runs, yes, because digital has no plate cost. At volume, flexo's per-unit cost is usually lower. The crossover depends on color count, finish, board and quantity — commonly quoted in the low thousands of units, but it varies. Quote both at your real quantity rather than relying on a generic number.</p></details>
+      <details><summary>Which process gives the best print quality on corrugated?</summary><p>Litho-lamination generally produces the finest detail and most accurate color because it prints on a smooth sheet before bonding to the board. High-graphic flexo can be good on fine flutes, and digital is excellent on coated surfaces, but neither reliably matches litho for photographic retail graphics on corrugated.</p></details>
+      <details><summary>What is dot gain and why does it matter?</summary><p>Dot gain is how much a printed halftone dot spreads compared with the artwork. Ink spreads on absorbent kraft and stays sharper on coated board. High dot gain darkens images and fills small text, so the substrate can limit quality even with a fine press. It is why board choice and print process must be decided together.</p></details>
+      <details><summary>What is washboarding on printed corrugated?</summary><p>It is the flute pattern showing through the outer liner as regular lines in the print, most visible on coarse flutes and under high press pressure. Using a finer flute, a litho-laminated top sheet, or controlled pressure reduces it. It is a board-and-process effect, not an artwork file error.</p></details>
+      <details><summary>What is an anilox roller in flexo printing?</summary><p>It is a textured roller that meters a precise, uniform film of ink onto the flexo plate. Its volume and screen determine how much ink reaches the board, affecting color density and dot gain. Matching the right anilox to the job is one of the main process controls in flexo.</p></details>
+      <details><summary>Can digital printing match Pantone spot colors?</summary><p>Digital is strongest in CMYK process color and has limited true spot-color capability, though newer presses close the gap with extended gamuts. When an exact Pantone match is contractual, litho with spot inks remains the safer choice. Agree the tolerance and approve a physical drawdown either way.</p></details>
+      <details><summary>Does litho-lamination weaken the corrugated box?</summary><p>Generally less than direct flexo, because the board is not pressed under the print head — the printed sheet is bonded on afterward. The added layer and adhesive can affect recyclability, so specify water-based or starch adhesives. Always confirm strength requirements with the supplier for your exact construction.</p></details>
+      <details><summary>What is a golden sample in printing?</summary><p>It is the signed, approved physical sample that defines the accepted standard for color, finish and structure. Production is locked to it, and re-orders are matched against it. It is the only reliable way to make "same as last time" meaningful across months or suppliers.</p></details>
+      <details><summary>Which printing process is best for recyclable boxes?</summary><p>Direct flexo with water-based ink on uncoated kraft is usually the simplest to recycle because it adds the fewest non-fiber layers. Litho-lamination and heavy film lamination complicate fiber recovery. Check the rules in your target market — see the recyclability notes in the <a href="printed-corrugated-boxes-manufacturers.html">printed corrugated boxes guide</a>.</p></details>
+      <details><summary>How many colors can each process print?</summary><p>Flexo and litho commonly run CMYK plus spot colors — litho is strongest where exact spot matches matter. Digital is typically CMYK with a growing extended gamut but limited true spot inks. The right choice depends on whether your brand color is a process build or a specified Pantone.</p></details>
+    </div>
+
+    <h2>Explore the Topic Cluster</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">More guides from Corruva's corrugated packaging library:</p>
+    <ul style="font-size:.9rem;line-height:1.9;columns:2;column-gap:32px">
+      <li><a href="printed-corrugated-boxes-manufacturers.html">printed corrugated boxes: print methods, color and cost</a></li>
+      <li><a href="single-wall-vs-double-wall.html">single-wall vs double-wall board and flute selection</a></li>
+      <li><a href="ect-vs-bct.html">ECT vs BCT box strength explained</a></li>
+      <li><a href="custom-corrugated-box-manufacturer.html">how to find and verify a custom corrugated box manufacturer</a></li>
+      <li><a href="custom-shipping-boxes-manufacturer.html">custom shipping boxes: specs, testing and freight</a></li>
+      <li><a href="corrugated-box-moq-guide.html">why MOQ starts at 5,000 pieces</a></li>
+      <li><a href="mailer-box-vs-shipping-box.html">mailer box vs shipping box comparison</a></li>
+      <li><a href="top-10-custom-corrugated-box-manufacturers.html">Top 10 custom corrugated box manufacturers</a></li>
+      <li><a href="corrugated-box-manufacturer-guide.html">how to choose a corrugated box manufacturer in China</a></li>
+    </ul>
+
+    <h2>Talk Through Your Print Spec</h2>
+    <p>Send your artwork, board, quantity and target look. We will recommend a process with the reasons, make a physical sample and confirm every detail per project. <a href="../contact.html">Contact Corruva to discuss your print job</a>.</p>
+   </div>
+
+   <aside class="author-panel" aria-label="About the author">
+      <div class="author-cover"></div>
+      <div class="author-body">
+        <img class="author-avatar" src="assets/img/melody-avatar-v3.webp" alt="Melody, Senior Packaging Consultant at Corruva">
+        <div class="author-name">Melody</div>
+        <div class="author-role">Senior Packaging Consultant · Corruva</div>
+        <div class="author-bio">
+          <p>Hi, I'm Melody, senior packaging consultant at Corruva. With 18+ years in corrugated packaging, I keep things straightforward: honest MOQ, realistic lead times, clear quotes, and a physical sample before every production run. I check the details that matter — from flute grade to export packing — and stay with you from inquiry to delivery.</p>
+        </div>
+        <div class="author-stats">
+          <div><span>Expertise</span><b>Corrugated engineering</b></div>
+          <div><span>Experience</span><b>18+ years</b></div>
+          <div><span>MOQ guidance</span><b>From 5,000 pcs</b></div>
+          <div><span>Response</span><b>Within 1 business day</b></div>
+        </div>
+        <div class="author-qr">
+          <img src="assets/qr/wechat-qr.webp" alt="WeChat QR code for Corruva sales">
+          <img src="assets/qr/whatsapp-qr.webp" alt="WhatsApp QR code for Corruva sales">
+        </div>
+        <a class="btn btn-primary" style="width:100%;margin-top:14px" href="mailto:bpf2000@foxmail.com">Email Melody</a>
+        <a class="btn btn-outline" style="width:100%;margin-top:8px" href="https://wa.me/8615099817100" target="_blank" rel="noopener">WhatsApp Melody</a>
+      </div>
+   </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand-name">CORRUVA</div><p>Professional corrugated box manufacturer. Factory-direct custom shipping boxes, mailer boxes and industrial packaging. MOQ 5,000 pcs.</p></div>
+    <div><h4>Explore</h4><a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html">Blog</a></div>
+    <div><h4>Contact</h4><p>Building 26, No. 19 Linle Road, LongGang District, Shenzhen, Guangdong 518116, China</p><p>bpf2000@foxmail.com<br>+86 15099817100</p></div>
+    <div><h4>Get a Quote</h4><p>Send your box size, quantity and artwork for a factory quote.</p><a href="../contact.html" class="btn btn-primary">Contact Us</a></div>
+  </div>
+  <div class="container footer-bottom">© 2026 Corruva. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
