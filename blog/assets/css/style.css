@@ -156,6 +156,14 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
 .article .meta{font-size:.85rem;color:var(--ink-soft);margin-bottom:34px}
 .article img{border-radius:var(--radius);margin:26px 0;box-shadow:var(--shadow)}
 
+/* Article tables */
+.article table{width:100%;border-collapse:collapse;margin:24px 0 30px;font-size:.93rem;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.article th,.article td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top;line-height:1.5;color:var(--ink-soft)}
+.article th{background:var(--paper-alt);color:var(--ink);font-weight:800;font-size:.9rem;border-bottom:2px solid var(--kraft)}
+.article tbody tr:nth-child(even){background:var(--paper)}
+.article tbody tr:hover{background:var(--paper-alt)}
+.article td strong{color:var(--ink)}
+
 /* In-article inquiry CTA */
 .inquiry-cta{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--kraft);border-radius:12px;padding:22px 26px;margin:34px 0;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
 .inquiry-cta h3{font-size:1.12rem;margin:0 0 6px;color:var(--ink)}
@@ -221,4 +229,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
   .cta{display:block}
   .cta .btn-row{margin-top:24px}
   .inquiry-cta{padding:20px}
+  .article table{font-size:.86rem}
+  .article th,.article td{padding:9px 10px}
 }
