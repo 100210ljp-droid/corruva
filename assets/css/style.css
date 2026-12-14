@@ -190,6 +190,33 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
 .footer-brand p{max-width:300px}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;color:#8f9da4}
 
+/* Footer contact QR block */
+.footer-contact-qr{display:flex;align-items:center;gap:30px;flex-wrap:wrap;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:22px 26px;margin-bottom:26px}
+.fcqr-intro{flex:1 1 340px}
+.fcqr-intro h3{color:#fff;font-size:1.05rem;margin:0 0 8px;letter-spacing:.02em}
+.fcqr-intro p{font-size:.86rem;line-height:1.6;margin:0 0 8px;max-width:460px}
+.fcqr-intro .fcqr-mail{font-size:.82rem;margin:10px 0 0;color:#aebbc2}
+.fcqr-intro .fcqr-mail a{display:inline;color:var(--accent);margin:0}
+.fcqr-item{flex:0 0 auto;text-align:center;background:#fff;border-radius:12px;padding:12px 12px 10px;width:150px;color:var(--ink)}
+.fcqr-item img{width:118px;height:118px;object-fit:contain;margin:0 auto 8px;border-radius:6px}
+.fcqr-item b{display:block;font-size:.9rem;color:var(--ink)}
+.fcqr-item span{display:block;font-size:.72rem;color:var(--ink-soft)}
+
+/* Floating side contact bar */
+.side-contact{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:10px}
+.sc-btn{width:46px;height:46px;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#fff;box-shadow:0 6px 16px rgba(31,39,45,.25);transition:transform .2s,box-shadow .2s;text-decoration:none}
+.sc-btn:hover{transform:scale(1.08);box-shadow:0 8px 22px rgba(31,39,45,.35)}
+.sc-whatsapp{background:#25d366}
+.sc-wechat{background:#07c160}
+.sc-email{background:var(--kraft)}
+.sc-top{background:#314049;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s}
+.sc-top.show{opacity:1;visibility:visible}
+.sc-wechat-wrap{position:relative}
+.sc-popover{position:absolute;right:56px;top:50%;transform:translateY(-50%) translateX(8px);background:#fff;border-radius:12px;padding:12px;box-shadow:0 10px 30px rgba(31,39,45,.2);width:170px;opacity:0;visibility:hidden;transition:.2s;pointer-events:none}
+.sc-wechat-wrap:hover .sc-popover{opacity:1;visibility:visible;transform:translateY(-50%) translateX(0)}
+.sc-popover img{width:100%;border-radius:6px}
+.sc-popover span{display:block;text-align:center;font-size:.74rem;color:var(--ink-soft);margin-top:8px}
+
 /* Utility */
 .tag{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--paper-alt);color:var(--kraft-dark);font-size:.75rem;font-weight:800;letter-spacing:.04em;margin-bottom:14px}
 .breadcrumb{font-size:.82rem;color:var(--ink-soft);padding:18px 0}
@@ -214,4 +241,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
   .footer-grid{grid-template-columns:1fr}
   .cta{display:block}
   .cta .btn-row{margin-top:24px}
+  .footer-contact-qr{gap:18px;padding:18px}
+  .fcqr-intro{flex-basis:100%}
+  .fcqr-item{width:calc(50% - 9px);max-width:150px}
+  .fcqr-item img{width:104px;height:104px}
+  .side-contact{right:8px;gap:8px}
+  .sc-btn{width:40px;height:40px}
 }
