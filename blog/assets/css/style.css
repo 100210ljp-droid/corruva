@@ -156,6 +156,12 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
 .article .meta{font-size:.85rem;color:var(--ink-soft);margin-bottom:34px}
 .article img{border-radius:var(--radius);margin:26px 0;box-shadow:var(--shadow)}
 
+/* In-article inquiry CTA */
+.inquiry-cta{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--kraft);border-radius:12px;padding:22px 26px;margin:34px 0;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.inquiry-cta h3{font-size:1.12rem;margin:0 0 6px;color:var(--ink)}
+.inquiry-cta p{font-size:.92rem;margin:0;max-width:480px}
+.inquiry-cta .btn-row{margin-top:0}
+
 /* Blog layout & sticky author panel */
 .blog-layout{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:54px;align-items:start}
 .blog-layout .article{max-width:none;margin:0}
@@ -214,4 +220,5 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
   .footer-grid{grid-template-columns:1fr}
   .cta{display:block}
   .cta .btn-row{margin-top:24px}
+  .inquiry-cta{padding:20px}
 }
