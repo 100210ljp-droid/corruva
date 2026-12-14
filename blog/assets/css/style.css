@@ -229,6 +229,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
   .cta{display:block}
   .cta .btn-row{margin-top:24px}
   .inquiry-cta{padding:20px}
-  .article table{font-size:.86rem}
-  .article th,.article td{padding:9px 10px}
+  /* Tables: keep readable column widths and scroll sideways instead of crushing text */
+  .article table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.88rem;border-radius:8px}
+  .article th,.article td{padding:10px 12px;white-space:normal;min-width:110px}
+  .article th:first-child,.article td:first-child{min-width:120px}
 }
