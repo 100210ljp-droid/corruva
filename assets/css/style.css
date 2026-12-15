@@ -170,6 +170,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--kraft);outline-o
 .author-facts{list-style:none;padding:14px 0;margin:18px 0;text-align:left;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .author-facts li{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;padding:5px 0;color:var(--ink-soft)}
 .author-facts b{color:var(--ink)}
+.author-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0;padding:16px 0;text-align:left;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.author-stats>div{display:flex;flex-direction:column;gap:3px}
+.author-stats span{font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);opacity:.85}
+.author-stats b{font-size:.86rem;color:var(--ink);font-weight:800;line-height:1.3}
 .author-qr{display:flex;gap:12px;justify-content:center;margin-top:16px}
 .author-qr figure{margin:0;flex:1}
 .author-qr img{width:100%;max-width:110px;margin:0 auto 6px;border:1px solid var(--line);border-radius:8px}
