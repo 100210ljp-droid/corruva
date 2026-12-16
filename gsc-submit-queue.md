@@ -26,3 +26,4 @@
 - [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-germany
 - [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-france
 - [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-netherlands
+- [ ] https://corruva.com/blog/top-10-heavy-duty-corrugated-box-manufacturers
