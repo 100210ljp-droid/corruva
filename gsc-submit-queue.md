@@ -29,3 +29,4 @@
 - [ ] https://corruva.com/blog/top-10-heavy-duty-corrugated-box-manufacturers
 - [ ] https://corruva.com/blog/top-10-best-box-companies
 - [ ] https://corruva.com/blog/types-of-flutes-in-corrugated-boxes
+- [ ] https://corruva.com/blog/top-10-food-packaging-companies-dubai
