@@ -31,3 +31,4 @@
 - [ ] https://corruva.com/blog/types-of-flutes-in-corrugated-boxes
 - [ ] https://corruva.com/blog/top-10-food-packaging-companies-dubai
 - [ ] https://corruva.com/blog/top-10-cardboard-box-manufacturers-china
+- [ ] https://corruva.com/blog/custom-multi-depth-boxes
