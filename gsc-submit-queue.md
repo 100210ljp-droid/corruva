@@ -34,3 +34,4 @@
 - [ ] https://corruva.com/blog/custom-multi-depth-boxes
 - [ ] https://corruva.com/blog/top-10-cosmetic-gift-box-manufacturers
 - [ ] https://corruva.com/blog/top-10-toy-car-packaging-manufacturers
+- [ ] https://corruva.com/blog/top-10-blind-box-packaging-manufacturers
