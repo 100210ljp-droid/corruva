@@ -38,3 +38,4 @@
 - [ ] https://corruva.com/blog/top-10-corrugated-display-manufacturers
 - [ ] https://corruva.com/blog/top-10-tea-set-packaging-manufacturers-china
 - [ ] https://corruva.com/blog/top-10-tumbler-box-manufacturers-china
+- [ ] https://corruva.com/blog/top-10-ceramic-packaging-manufacturers
