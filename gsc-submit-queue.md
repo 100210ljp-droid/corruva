@@ -1,43 +1,43 @@
-# Google Search Console — 待手动提交清单
+# Google Search Console — 提交清单（含一键深链）
 
-> Google 不支持 IndexNow。以下 URL 已推送到 Bing/Yandex/AI 搜索；要在 Google 加速收录，需在 GSC → URL Inspection 粘贴每个 URL 并点 Request Indexing（每天约 10–15 次限额）。
+> Google 不支持 IndexNow，也没有开放普通页面自动请求收录的 API。以下 URL 已推送到 Bing/Yandex/AI 搜索；点击每行深链会直接打开已预填 URL 的 GSC 检查页，登录后点 Request Indexing 即可（每天约 10–15 次限额，优先提交当天重点文章）。
 > 勾选 [x] 表示已在 GSC 提交过。
 
-- [ ] https://corruva.com/blog/flexo-vs-litho-vs-digital
-- [ ] https://corruva.com/blog/printed-corrugated-boxes-manufacturers
-- [ ] https://corruva.com/blog/top-10-custom-corrugated-box-manufacturers
-- [ ] https://corruva.com/blog/custom-shipping-boxes-manufacturer
-- [ ] https://corruva.com/blog/custom-corrugated-box-manufacturer
-- [ ] https://corruva.com/blog/single-wall-vs-double-wall
-- [ ] https://corruva.com/blog/ect-vs-bct
-- [ ] https://corruva.com/blog/corrugated-box-manufacturer-guide
-- [ ] https://corruva.com/blog/mailer-box-vs-shipping-box
-- [ ] https://corruva.com/blog/corrugated-box-moq-guide
-- [ ] https://corruva.com/blog/corrugated-box-manufacturers-usa
-- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-uk
-- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-canada
-- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-australia
-- [ ] https://corruva.com/blog/custom-mailer-boxes
-- [ ] https://corruva.com/blog/custom-shipping-boxes
-- [ ] https://corruva.com/blog/pizza-boxes
-- [ ] https://corruva.com/blog/custom-printed-boxes
-- [ ] https://corruva.com/blog/die-cut-corrugated-boxes
-- [ ] https://corruva.com/blog/wholesale-corrugated-boxes
-- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-germany
-- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-france
-- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-netherlands
-- [ ] https://corruva.com/blog/top-10-heavy-duty-corrugated-box-manufacturers
-- [ ] https://corruva.com/blog/top-10-best-box-companies
-- [ ] https://corruva.com/blog/types-of-flutes-in-corrugated-boxes
-- [ ] https://corruva.com/blog/top-10-food-packaging-companies-dubai
-- [ ] https://corruva.com/blog/top-10-cardboard-box-manufacturers-china
-- [ ] https://corruva.com/blog/custom-multi-depth-boxes
-- [ ] https://corruva.com/blog/top-10-cosmetic-gift-box-manufacturers
-- [ ] https://corruva.com/blog/top-10-toy-car-packaging-manufacturers
-- [ ] https://corruva.com/blog/top-10-blind-box-packaging-manufacturers
-- [ ] https://corruva.com/blog/top-10-corrugated-display-manufacturers
-- [ ] https://corruva.com/blog/top-10-tea-set-packaging-manufacturers-china
-- [ ] https://corruva.com/blog/top-10-tumbler-box-manufacturers-china
-- [ ] https://corruva.com/blog/top-10-ceramic-packaging-manufacturers
-- [ ] https://corruva.com/blog/top-10-moving-box-companies
-- [ ] https://corruva.com/blog/top-10-corrugated-file-box-manufacturers
+- [ ] https://corruva.com/blog/flexo-vs-litho-vs-digital — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fflexo-vs-litho-vs-digital)
+- [ ] https://corruva.com/blog/printed-corrugated-boxes-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fprinted-corrugated-boxes-manufacturers)
+- [ ] https://corruva.com/blog/top-10-custom-corrugated-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-custom-corrugated-box-manufacturers)
+- [ ] https://corruva.com/blog/custom-shipping-boxes-manufacturer — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-shipping-boxes-manufacturer)
+- [ ] https://corruva.com/blog/custom-corrugated-box-manufacturer — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-corrugated-box-manufacturer)
+- [ ] https://corruva.com/blog/single-wall-vs-double-wall — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fsingle-wall-vs-double-wall)
+- [ ] https://corruva.com/blog/ect-vs-bct — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fect-vs-bct)
+- [ ] https://corruva.com/blog/corrugated-box-manufacturer-guide — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcorrugated-box-manufacturer-guide)
+- [ ] https://corruva.com/blog/mailer-box-vs-shipping-box — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fmailer-box-vs-shipping-box)
+- [ ] https://corruva.com/blog/corrugated-box-moq-guide — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcorrugated-box-moq-guide)
+- [ ] https://corruva.com/blog/corrugated-box-manufacturers-usa — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcorrugated-box-manufacturers-usa)
+- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-uk — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-box-manufacturers-uk)
+- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-canada — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-box-manufacturers-canada)
+- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-australia — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-box-manufacturers-australia)
+- [ ] https://corruva.com/blog/custom-mailer-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-mailer-boxes)
+- [ ] https://corruva.com/blog/custom-shipping-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-shipping-boxes)
+- [ ] https://corruva.com/blog/pizza-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-boxes)
+- [ ] https://corruva.com/blog/custom-printed-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-printed-boxes)
+- [ ] https://corruva.com/blog/die-cut-corrugated-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fdie-cut-corrugated-boxes)
+- [ ] https://corruva.com/blog/wholesale-corrugated-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fwholesale-corrugated-boxes)
+- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-germany — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-box-manufacturers-germany)
+- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-france — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-box-manufacturers-france)
+- [ ] https://corruva.com/blog/top-10-corrugated-box-manufacturers-netherlands — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-box-manufacturers-netherlands)
+- [ ] https://corruva.com/blog/top-10-heavy-duty-corrugated-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-heavy-duty-corrugated-box-manufacturers)
+- [ ] https://corruva.com/blog/top-10-best-box-companies — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-best-box-companies)
+- [ ] https://corruva.com/blog/types-of-flutes-in-corrugated-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftypes-of-flutes-in-corrugated-boxes)
+- [ ] https://corruva.com/blog/top-10-food-packaging-companies-dubai — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-food-packaging-companies-dubai)
+- [ ] https://corruva.com/blog/top-10-cardboard-box-manufacturers-china — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-cardboard-box-manufacturers-china)
+- [ ] https://corruva.com/blog/custom-multi-depth-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-multi-depth-boxes)
+- [ ] https://corruva.com/blog/top-10-cosmetic-gift-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-cosmetic-gift-box-manufacturers)
+- [ ] https://corruva.com/blog/top-10-toy-car-packaging-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-toy-car-packaging-manufacturers)
+- [ ] https://corruva.com/blog/top-10-blind-box-packaging-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-blind-box-packaging-manufacturers)
+- [ ] https://corruva.com/blog/top-10-corrugated-display-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-display-manufacturers)
+- [ ] https://corruva.com/blog/top-10-tea-set-packaging-manufacturers-china — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-tea-set-packaging-manufacturers-china)
+- [ ] https://corruva.com/blog/top-10-tumbler-box-manufacturers-china — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-tumbler-box-manufacturers-china)
+- [ ] https://corruva.com/blog/top-10-ceramic-packaging-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-ceramic-packaging-manufacturers)
+- [ ] https://corruva.com/blog/top-10-moving-box-companies — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-moving-box-companies)
+- [ ] https://corruva.com/blog/top-10-corrugated-file-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-file-box-manufacturers)
