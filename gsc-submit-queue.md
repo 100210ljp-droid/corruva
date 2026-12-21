@@ -40,3 +40,4 @@
 - [ ] https://corruva.com/blog/top-10-tumbler-box-manufacturers-china
 - [ ] https://corruva.com/blog/top-10-ceramic-packaging-manufacturers
 - [ ] https://corruva.com/blog/top-10-moving-box-companies
+- [ ] https://corruva.com/blog/top-10-corrugated-file-box-manufacturers
