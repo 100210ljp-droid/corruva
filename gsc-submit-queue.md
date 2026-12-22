@@ -43,3 +43,4 @@
 - [ ] https://corruva.com/blog/top-10-corrugated-file-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-corrugated-file-box-manufacturers)
 - [ ] https://corruva.com/blog/top-10-surprise-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-surprise-box-manufacturers)
 - [ ] https://corruva.com/blog/top-10-fruit-packaging-companies — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-fruit-packaging-companies)
+- [ ] https://corruva.com/blog/top-10-shoe-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-shoe-box-manufacturers)
