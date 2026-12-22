@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>McKee Formula: Corrugated Box Compression Strength (2026) | Corruva</title>
+<meta name="description" content="The McKee formula estimates corrugated box compression strength (BCT) from ECT, board caliper and box perimeter. Full formula, worked examples, limitations and how to derate for real warehouse stacks. By Melody, Corruva.">
+<link rel="canonical" href="https://corruva.com/blog/mckee-formula.html">
+<meta property="og:title" content="McKee Formula: Corrugated Box Compression Strength (2026) | Corruva">
+<meta property="og:description" content="The 1963 McKee formula explained: BCT = 5.87 × ECT × √(caliper × perimeter), with worked examples, accuracy limits and warehouse derating factors.">
+<meta property="og:image" content="https://corruva.com/blog/assets/img/mckee-compression-tester.webp">
+<meta property="og:url" content="https://corruva.com/blog/mckee-formula.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"McKee Formula: Corrugated Box Compression Strength (2026)","description":"A technical buyer's guide to the McKee formula for box compression strength (BCT): the simplified and full equations, definitions of ECT, caliper and perimeter, worked calculations in imperial and metric units, the accuracy and limitations of the estimate, Fibre Box Handbook derating factors for time, humidity and stacking pattern, and how to choose a board grade from a required stack load.","author":{"@type":"Person","name":"Melody","jobTitle":"Senior Packaging Consultant","worksFor":{"@type":"Organization","name":"Corruva"}},"publisher":{"@type":"Organization","name":"Corruva"},"datePublished":"2026-12-22","dateModified":"2026-12-22","mainEntityOfPage":"https://corruva.com/blog/mckee-formula.html","image":"https://corruva.com/blog/assets/img/mckee-compression-tester.webp"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://corruva.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://corruva.com/blog/"},{"@type":"ListItem","position":3,"name":"McKee Formula"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is the McKee formula?","acceptedAnswer":{"@type":"Answer","text":"The McKee formula is a 1963 equation that predicts the top-to-bottom compression strength (BCT) of a regular slotted corrugated box from board and box measurements. The simplified form is BCT = 5.87 × ECT × √(caliper × perimeter), with ECT in lb/in and caliper and perimeter in inches giving BCT in pounds. The same constant works in metric: ECT in kN/m and dimensions in millimetres give BCT in newtons."}},
+{"@type":"Question","name":"How accurate is the McKee formula?","acceptedAnswer":{"@type":"Answer","text":"For a regular slotted carton of normal proportions, the simplified McKee estimate is usually within about ±15 percent of a laboratory compression test. Georgia Tech/IPST testing found it can overpredict by an average of around 52 percent across a wider mix of real boxes. Treat the result as an upper-bound planning number, not a guaranteed working load, and confirm critical specs with an actual ASTM D642 or ISO 12048 compression test."}},
+{"@type":"Question","name":"Does box height appear in the McKee formula?","acceptedAnswer":{"@type":"Answer","text":"No. The simplified McKee formula uses only ECT, board caliper and box perimeter; height does not appear. This holds for boxes deep enough for their side panels to buckle, roughly a depth of at least one seventh of the perimeter. Very shallow trays and short boxes behave differently and need a physical test."}},
+{"@type":"Question","name":"What is the difference between ECT and BCT?","acceptedAnswer":{"@type":"Answer","text":"ECT (edge crush test) is a property of the board: the force per unit width a board strip resists when compressed on its edge, measured to ISO 3037 or TAPPI T811. BCT (box compression test) is a property of the finished box: the top-to-bottom force it resists before buckling, measured to ASTM D642 or ISO 12048. The McKee formula is the bridge between them, estimating BCT from ECT plus caliper and perimeter."}},
+{"@type":"Question","name":"How much strength does a box lose in storage?","acceptedAnswer":{"@type":"Answer","text":"Fibre Box Handbook reduction factors: about 0.63 of lab BCT after 10 days under load, 0.60 after 30 days, 0.55 after 90 days and 0.50 after 180 days. Relative humidity factors are about 0.90 at 60 percent RH, 0.80 at 70 percent, 0.68 at 80 percent and 0.48 at 90 percent. Aligned column stacks keep roughly 80 to 88 percent, while interlocked stacks can lose close to half. These multipliers compound."}},
+{"@type":"Question","name":"Can the McKee formula be used for double-wall board?","acceptedAnswer":{"@type":"Answer","text":"It can be used as a rough first-pass guide for double-wall constructions by inserting the measured combined caliper and the tested ECT, but accuracy is lower than for single-wall. Cutouts, handholes, heavy print coverage and die-cut styles all reduce real strength. For export or high-value loads, confirm the specification with a physical BCT test rather than relying on the estimate."}},
+{"@type":"Question","name":"How do I convert BCT from pounds to newtons?","acceptedAnswer":{"@type":"Answer","text":"One pound-force is about 4.448 newtons, so multiply a BCT in pounds by 4.448 to get newtons. Alternatively, run the calculation directly in metric: ECT in kN/m, caliper and perimeter in millimetres, and the same constant 5.87 gives BCT in newtons."}},
+{"@type":"Question","name":"What safety factor should I use for a pallet stack?","acceptedAnswer":{"@type":"Answer","text":"Divide the derated box strength by a safety factor to get a working load limit. Common practice is 3 for controlled, short distribution, and 4 to 5 for long storage, export or unknown handling. Then check the stack arithmetic: the bottom box carries (boxes in a column minus one) times the loaded weight per box. If the working load is too low, reduce stack height, switch to aligned column stacking with no overhang, or step up the board grade."}}
+]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span><span class="brand-name">CORRUVA</span><span class="brand-tag">Corrugated Packaging Manufacturer</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav">
+      <a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html" class="active">Blog</a><a href="../contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / McKee Formula</div>
+
+<section class="section-sm">
+  <div class="container blog-layout">
+   <div class="article">
+    <span class="eyebrow">Box Strength · Engineering Guide · 2026</span>
+    <h1>McKee Formula: Corrugated Box Compression Strength</h1>
+    <div class="meta">By Melody, Senior Packaging Consultant · December 22, 2026 · 13 min read</div>
+    <p class="lead">The McKee formula estimates the top-to-bottom compression strength of a corrugated box from three numbers you already have: board edge crush (ECT), board caliper and box perimeter. In its simplified form, BCT = 5.87 × ECT × √(caliper × perimeter). It is the standard first-pass way to check whether a board grade can survive a pallet stack — but the result is a laboratory upper limit, not the load a box will safely carry after weeks in a humid warehouse. This guide works through the formula, the arithmetic, where it stops being accurate, and how to turn the estimate into a safe stacking load.</p>
+    <img src="assets/img/mckee-compression-tester.webp" alt="A corrugated shipping box between the steel platens of a laboratory compression tester" loading="lazy" decoding="async">
+
+    <div class="inquiry-cta">
+      <div><h3>Need to know if your box grade will hold a stack?</h3><p>Send us your box size, filled weight, stack height and storage conditions. We'll run the McKee estimate, state the derating assumptions, and confirm the spec with a physical compression test before production at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Check My Box Strength &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <h2>What Is the McKee Formula?</h2>
+    <p>The McKee formula was published in 1963 by R. C. McKee, J. W. Gander and J. R. Wachuta of the Institute of Paper Chemistry. It links two numbers that packaging people otherwise talk about separately: the strength of the board (ECT) and the strength of the finished box (BCT). Three board and box measurements are enough to predict how much top load a regular slotted carton will carry before its side panels buckle.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/mckee-calculator-desk.webp" alt="A calculator, steel ruler, notebook and corrugated board sample on an engineering desk" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>Sixty years on, it is still the basis of most box-design software and the quickest way to sanity-check a supplier's grade recommendation. There are two forms. The <strong>simplified McKee equation</strong> is what people mean in day-to-day quoting; the <strong>full McKee equation</strong> adds board bending stiffness and is more accurate when you have that data. The counter-intuitive result of both is that, for the same board, a bigger box is a weaker box — strength comes from the corners, and a larger perimeter means more panel that can bow.</p>
+    <p>If you are new to the ECT/BCT distinction, our <a href="ect-vs-bct.html">ECT vs BCT guide</a> explains the two tests before the maths; this article picks up from there.</p>
+
+    <h2>The Simplified McKee Formula: Every Variable Defined</h2>
+    <p>The simplified form is short enough to do on a phone calculator, but only if the units are consistent. Use one system all the way through.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/mckee-box-measuring.webp" alt="An inspector measuring the base dimensions of a corrugated box with a steel tape" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p style="font-size:1.05rem;text-align:center;background:var(--paper-2);padding:14px;border-radius:10px"><strong>BCT = 5.87 × ECT × √(caliper × perimeter)</strong></p>
+    <table>
+      <thead><tr><th>Variable</th><th>What it is</th><th>Imperial</th><th>Metric</th></tr></thead>
+      <tbody>
+        <tr><td>BCT</td><td>Box compression strength — top-to-bottom load at failure, the output of the formula.</td><td>pounds-force (lb)</td><td>newtons (N)</td></tr>
+        <tr><td>ECT</td><td>Edge crush test of the board — force per unit width to crush a board strip on its edge (ISO 3037 / TAPPI T811).</td><td>lb/in</td><td>kN/m</td></tr>
+        <tr><td>Caliper</td><td>Combined board thickness, measured flat. Use a measured value when you have one — crushed board is thinner and weaker.</td><td>inches (e.g. C-flute ≈ 0.156)</td><td>mm (e.g. C-flute ≈ 4.0)</td></tr>
+        <tr><td>Perimeter</td><td>Distance around the box base: 2 × (length + width). Use inside dimensions.</td><td>inches</td><td>mm</td></tr>
+        <tr><td>5.87</td><td>Empirical constant from the 1963 data. The same number works in both unit systems when the inputs are consistent.</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+    <p>Two things surprise people. First, <strong>height is not in the formula</strong>: for boxes deep enough for the panels to buckle, height barely changes compression strength. Second, perimeter and caliper sit under a square root, so they matter less than ECT. Doubling ECT doubles the predicted strength; doubling the perimeter adds only about 41 percent. That is why upgrading the board grade is usually the most effective lever, ahead of making the board thicker. For the flute geometry behind caliper, see <a href="types-of-flutes-in-corrugated-boxes.html">types of flutes in corrugated boxes</a>.</p>
+
+    <h2>Worked Example: Calculating BCT Step by Step</h2>
+    <p>Here is the same calculation in both unit systems. Follow the order and the arithmetic is hard to get wrong.</p>
+    <table>
+      <thead><tr><th>Step</th><th>Imperial example</th><th>Metric example</th></tr></thead>
+      <tbody>
+        <tr><td>1. Box base</td><td>16 × 12 in RSC</td><td>600 × 400 mm RSC</td></tr>
+        <tr><td>2. Perimeter Z = 2(L + W)</td><td>2 × (16 + 12) = 56 in</td><td>2 × (600 + 400) = 2,000 mm</td></tr>
+        <tr><td>3. Board</td><td>32 ECT C-flute, caliper ≈ 0.156 in</td><td>9 kN/m BC-flute, caliper = 7 mm</td></tr>
+        <tr><td>4. √(caliper × perimeter)</td><td>√(0.156 × 56) = √8.74 ≈ 2.96</td><td>√(7 × 2,000) = √14,000 ≈ 118.3</td></tr>
+        <tr><td>5. BCT = 5.87 × ECT × step 4</td><td>5.87 × 32 × 2.96 ≈ <strong>556 lb</strong></td><td>5.87 × 9 × 118.3 ≈ <strong>6,250 N (≈637 kgf)</strong></td></tr>
+      </tbody>
+    </table>
+    <p>Those numbers are what a fresh, conditioned box carries for a few seconds in a compression tester at 50 percent relative humidity. They are useful for comparing grades, but they are not a safe stack load. The next section is where most specifications go wrong.</p>
+
+    <h2>The Full McKee Equation (and When to Use It)</h2>
+    <figure style="margin:16px 0 8px"><img src="assets/img/mckee-edge-crush-test.webp" alt="A corrugated board strip held vertically in an edge crush test fixture" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>The simplified form replaces board bending stiffness with caliper. The full 1963 equation keeps stiffness explicitly:</p>
+    <p style="font-size:1.05rem;text-align:center;background:var(--paper-2);padding:14px;border-radius:10px"><strong>BCT = 2.028 × ECT<sup>0.746</sup> × √(D<sub>MD</sub> × D<sub>CD</sub>)<sup>0.254</sup> × Z<sup>0.492</sup></strong></p>
+    <p>Here √(D<sub>MD</sub> × D<sub>CD</sub>) is the geometric mean of the board's bending stiffness in the machine and cross directions, and Z is the perimeter. The exponents come from fitting 1963 test data and the form is derived from plate-buckling theory. The full equation is more accurate when you have measured stiffness values from the board supplier — useful for lightweighting programmes where you are shaving basis weight grade by grade. For most buyer decisions, the simplified form is within the accuracy you actually need, and an ECT certificate plus a caliper reading is all that is available. Either way, the estimate assumes a box deep enough for its panels to buckle, roughly a depth of at least one seventh of the perimeter, and a square-ish footprint.</p>
+
+    <h2>Why BCT Is Not Your Stacking Strength</h2>
+    <p>This is the gap between a textbook number and a warehouse claim. Corrugated creeps under sustained load, loses stiffness as it absorbs moisture, and gives up corner support when pallets are stacked or hung badly. The Fibre Box Handbook publishes reduction factors that convert laboratory BCT into a working number, and they multiply together.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/mckee-warehouse-stack.webp" alt="Uniform corrugated cartons stacked in aligned columns on wooden pallets in a warehouse" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <table>
+      <thead><tr><th>Factor</th><th>Condition</th><th>Strength retained</th></tr></thead>
+      <tbody>
+        <tr><td>Time under load</td><td>10 / 30 / 90 / 180 days</td><td>≈ 0.63 / 0.60 / 0.55 / 0.50 of BCT</td></tr>
+        <tr><td>Relative humidity</td><td>60% / 70% / 80% / 90% RH</td><td>≈ 0.90 / 0.80 / 0.68 / 0.48 of BCT</td></tr>
+        <tr><td>Stacking pattern</td><td>Aligned columns / interlocked brick</td><td>≈ 0.80–0.88 / ≈ 0.46–0.51 of BCT</td></tr>
+        <tr><td>Pallet overhang</td><td>Boxes hanging past the deck boards</td><td>≈ 0.67 of BCT</td></tr>
+        <tr><td>Safety factor</td><td>Controlled distribution / long storage or export</td><td>Divide by 3 / divide by 4–5</td></tr>
+      </tbody>
+    </table>
+    <p>Worked through: the 556 lb box above, stored 30 days at 80 percent RH in an aligned column with no overhang, keeps roughly 556 × 0.60 × 0.68 × 0.88 ≈ <strong>200 lb</strong>. Divide by a safety factor of 4 for export and the working load limit is about <strong>50 lb</strong>. If each filled box weighs 20 lb, the bottom box can carry two boxes above it, so a three-high stack is the realistic ceiling — not the nine-high stack the raw BCT suggests. For the moisture side specifically, see <a href="single-wall-vs-double-wall.html">single-wall vs double-wall board</a>.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Get the stack checked, not just the formula</h3><p>Tell us your filled box weight, pallet pattern, storage time and destination. We'll calculate the derated load, recommend the lowest grade that clears it, and verify on a compression tester at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Verify My Stack &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>When the McKee Formula Stops Working</h2>
+    <p>The formula is an estimate for a specific kind of box. Step outside that box and the error grows quickly.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/mckee-humid-storage.webp" alt="Stacked corrugated cartons in a humid warehouse with a wall hygrometer" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <ul>
+      <li><strong>Shallow trays and short boxes.</strong> Height is left out because panels need depth to buckle. If the box is shallower than roughly one seventh of its perimeter, the estimate is unreliable — test it.</li>
+      <li><strong>Die-cut boxes, handholes and windows.</strong> Removing material from a side panel removes load path. The formula does not account for cutouts; a compression test does. See our <a href="die-cut-corrugated-boxes.html">die-cut corrugated guide</a>.</li>
+      <li><strong>Double-wall and heavy-duty builds.</strong> Usable as a rough guide with measured caliper and ECT, but accuracy drops. For high-value loads, confirmation testing is worth the cost.</li>
+      <li><strong>High humidity and long transit.</strong> The base formula assumes a conditioned box at 50 percent RH. Ocean containers and tropical warehousing can remove half the strength before any safety factor.</li>
+      <li><strong>Heavy print coverage and litho-lamination.</strong> Coatings and laminated liners change how the panel behaves; treat the estimate as approximate and test the finished construction.</li>
+      <li><strong>Poor conversion.</strong> Over-creasing, crushed flutes at the score lines and weak glue joints all cut real BCT below the calculated value — a factory-process issue the formula cannot see.</li>
+    </ul>
+    <p>Georgia Tech/IPST compared the simplified equation against real boxes and found it overpredicted by an average of around 52 percent across their sample, even though it sits within roughly ±15 percent for well-behaved regular slotted cartons. Read it as an upper bound, never as the number you promise a customer. For heavy-load applications, our <a href="top-10-heavy-duty-corrugated-box-manufacturers.html">heavy-duty box guide</a> covers the constructions used when the stack is demanding.</p>
+
+    <h2>ECT vs BCT: What Goes on Your Specification</h2>
+    <p>Buyers often specify the wrong one. The practical rule is that board is bought by ECT and stacks are governed by BCT — and the McKee formula is the bridge.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/mckee-double-wall-board.webp" alt="Macro view of the cut edge of a double-wall corrugated board showing two flute layers" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <table>
+      <thead><tr><th></th><th>ECT</th><th>BCT</th></tr></thead>
+      <tbody>
+        <tr><td>What it measures</td><td>Board resistance to edgewise compression, per unit width.</td><td>Finished box resistance to top-to-bottom compression.</td></tr>
+        <tr><td>Applies to</td><td>The material, before the box is made.</td><td>The actual box, after conversion.</td></tr>
+        <tr><td>Standard</td><td>ISO 3037, TAPPI T811.</td><td>ASTM D642, ISO 12048.</td></tr>
+        <tr><td>Typical units</td><td>kN/m or lb/in — shown on the box maker's certificate.</td><td>N, kN or lb. Rarely on paperwork; usually measured on request.</td></tr>
+        <tr><td>Good for</td><td>Specifying and comparing board grades in a purchase order.</td><td>Validating that a real construction survives a real stack.</td></tr>
+        <tr><td>Limit</td><td>Says nothing about box size, cutouts or pallet pattern.</td><td>Applies only to the exact box and conditions tested.</td></tr>
+      </tbody>
+    </table>
+    <p>A robust purchase order names the ECT grade for the board and, for palletized or export shipments, asks the supplier to confirm the target BCT with a test report. If a supplier cannot explain the difference or will not provide a certificate, that is a signal worth acting on. Our <a href="custom-corrugated-box-manufacturer.html">manufacturer verification guide</a> lists the documents to request.</p>
+
+    <h2>Work Backwards: Pick a Grade From Your Stack</h2>
+    <p>The formula is more useful in reverse. Start with the load the bottom box must survive and solve for the ECT you need.</p>
+    <ol>
+      <li><strong>Calculate the column load.</strong> (Number of boxes high − 1) × loaded weight per box, plus anything stacked above the pallet.</li>
+      <li><strong>Apply your derating.</strong> Multiply the Fibre Box Handbook factors for storage time, humidity, pattern and overhang.</li>
+      <li><strong>Apply a safety factor.</strong> Divide the required load by 3 for controlled distribution, 4–5 for export or uncertain handling.</li>
+      <li><strong>Solve for ECT.</strong> Required BCT = your adjusted load; ECT = required BCT ÷ (5.87 × √(caliper × perimeter)).</li>
+      <li><strong>Choose the next standard grade up</strong> and confirm with a physical test. If the number looks extreme, reduce stack height or improve the pallet pattern first — both are cheaper than a grade jump.</li>
+    </ol>
+    <p>This is the logic behind grading advice in our <a href="custom-shipping-boxes.html">custom shipping boxes</a> and <a href="corrugated-box-moq-guide.html">MOQ guide</a>. For the commercial side of volume pricing, see <a href="wholesale-corrugated-boxes.html">wholesale corrugated boxes</a>.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Want us to run the numbers on your box?</h3><p>Send dimensions, filled weight, stack height and destination. We'll return the McKee estimate with every derating factor shown, plus a compression test result — factory-direct at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Calculate My Box &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>What is the McKee formula?</summary><p>The McKee formula is a 1963 equation that predicts the top-to-bottom compression strength (BCT) of a regular slotted corrugated box from board and box measurements. The simplified form is BCT = 5.87 × ECT × √(caliper × perimeter), with ECT in lb/in and caliper and perimeter in inches giving BCT in pounds. The same constant works in metric: ECT in kN/m and dimensions in millimetres give BCT in newtons.</p></details>
+      <details><summary>How accurate is the McKee formula?</summary><p>For a regular slotted carton of normal proportions, the simplified McKee estimate is usually within about ±15 percent of a laboratory compression test. Georgia Tech/IPST testing found it can overpredict by an average of around 52 percent across a wider mix of real boxes. Treat the result as an upper-bound planning number, not a guaranteed working load, and confirm critical specs with an actual ASTM D642 or ISO 12048 compression test.</p></details>
+      <details><summary>Does box height appear in the McKee formula?</summary><p>No. The simplified McKee formula uses only ECT, board caliper and box perimeter; height does not appear. This holds for boxes deep enough for their side panels to buckle, roughly a depth of at least one seventh of the perimeter. Very shallow trays and short boxes behave differently and need a physical test.</p></details>
+      <details><summary>What is the difference between ECT and BCT?</summary><p>ECT (edge crush test) is a property of the board: the force per unit width a board strip resists when compressed on its edge, measured to ISO 3037 or TAPPI T811. BCT (box compression test) is a property of the finished box: the top-to-bottom force it resists before buckling, measured to ASTM D642 or ISO 12048. The McKee formula is the bridge between them, estimating BCT from ECT plus caliper and perimeter.</p></details>
+      <details><summary>How much strength does a box lose in storage?</summary><p>Fibre Box Handbook reduction factors: about 0.63 of lab BCT after 10 days under load, 0.60 after 30 days, 0.55 after 90 days and 0.50 after 180 days. Relative humidity factors are about 0.90 at 60 percent RH, 0.80 at 70 percent, 0.68 at 80 percent and 0.48 at 90 percent. Aligned column stacks keep roughly 80 to 88 percent, while interlocked stacks can lose close to half. These multipliers compound.</p></details>
+      <details><summary>Can the McKee formula be used for double-wall board?</summary><p>It can be used as a rough first-pass guide for double-wall constructions by inserting the measured combined caliper and the tested ECT, but accuracy is lower than for single-wall. Cutouts, handholes, heavy print coverage and die-cut styles all reduce real strength. For export or high-value loads, confirm the specification with a physical BCT test rather than relying on the estimate.</p></details>
+      <details><summary>How do I convert BCT from pounds to newtons?</summary><p>One pound-force is about 4.448 newtons, so multiply a BCT in pounds by 4.448 to get newtons. Alternatively, run the calculation directly in metric: ECT in kN/m, caliper and perimeter in millimetres, and the same constant 5.87 gives BCT in newtons.</p></details>
+      <details><summary>What safety factor should I use for a pallet stack?</summary><p>Divide the derated box strength by a safety factor to get a working load limit. Common practice is 3 for controlled, short distribution, and 4 to 5 for long storage, export or unknown handling. Then check the stack arithmetic: the bottom box carries (boxes in a column minus one) times the loaded weight per box. If the working load is too low, reduce stack height, switch to aligned column stacking with no overhang, or step up the board grade.</p></details>
+    </div>
+
+    <h2>Explore the Topic Cluster</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">More guides from Corruva's packaging library:</p>
+    <ul style="font-size:.9rem;line-height:1.9;columns:2;column-gap:32px">
+      <li><a href="ect-vs-bct.html">ECT vs BCT: box strength explained</a></li>
+      <li><a href="single-wall-vs-double-wall.html">single-wall vs double-wall board explained</a></li>
+      <li><a href="types-of-flutes-in-corrugated-boxes.html">types of flutes in corrugated boxes (A, B, C, E &amp; F)</a></li>
+      <li><a href="die-cut-corrugated-boxes.html">die-cut corrugated boxes: styles, tooling and cost</a></li>
+      <li><a href="custom-shipping-boxes.html">custom shipping boxes: grades and specifications</a></li>
+      <li><a href="corrugated-box-moq-guide.html">why MOQ starts at 5,000 pieces</a></li>
+      <li><a href="wholesale-corrugated-boxes.html">wholesale corrugated boxes: bulk pricing and MOQ</a></li>
+      <li><a href="custom-corrugated-box-manufacturer.html">how to verify a custom corrugated box manufacturer</a></li>
+      <li><a href="top-10-heavy-duty-corrugated-box-manufacturers.html">Top 10 heavy-duty corrugated box manufacturers</a></li>
+      <li><a href="corrugated-printing.html">corrugated printing: methods, costs and how to choose</a></li>
+      <li><a href="top-10-shoe-box-manufacturers.html">Top 10 shoe box manufacturers (2026)</a></li>
+      <li><a href="top-10-fruit-packaging-companies.html">Top 10 fruit packaging companies (2026)</a></li>
+    </ul>
+
+    <h2>Get a Box Strength Calculation With the Assumptions Shown</h2>
+    <p>Send your box size, filled weight, stack height and storage conditions to any supplier in the same format. If you want a factory-direct quote to put beside the others, <a href="../contact.html">contact Corruva</a> — we'll show the McKee estimate, the derating factors we used, and a compression test result for the finished construction before production.</p>
+   </div>
+
+   <aside class="author-panel" aria-label="About the author">
+      <div class="author-cover"></div>
+      <div class="author-body">
+        <img class="author-avatar" src="assets/img/melody-avatar-v3.webp" alt="Melody, Senior Packaging Consultant at Corruva">
+        <div class="author-name">Melody</div>
+        <div class="author-role">Senior Packaging Consultant · Corruva</div>
+        <div class="author-bio">
+          <p>Hi, I'm Melody, senior packaging consultant at Corruva. With 18+ years in corrugated packaging, I keep things straightforward: honest MOQ, realistic lead times, clear quotes, and a physical sample before every production run. I check the details that matter — from flute grade to export packing — and stay with you from inquiry to delivery.</p>
+        </div>
+        <div class="author-qr">
+          <img src="assets/qr/wechat-qr.webp" alt="WeChat QR code for Corruva sales">
+          <img src="assets/qr/whatsapp-qr.webp" alt="WhatsApp QR code for Corruva sales">
+        </div>
+        <a class="btn btn-primary" style="width:100%;margin-top:14px" href="mailto:bpf2000@foxmail.com">Email Melody</a>
+        <a class="btn btn-outline" style="width:100%;margin-top:8px" href="https://wa.me/8615099817100" target="_blank" rel="noopener">WhatsApp Melody</a>
+      </div>
+   </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand-name">CORRUVA</div><p>Professional corrugated box manufacturer. Factory-direct custom shipping boxes, mailer boxes and industrial packaging. MOQ 5,000 pcs.</p></div>
+    <div><h4>Explore</h4><a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html">Blog</a></div>
+    <div><h4>Contact</h4><p>Building 26, No. 19 Linle Road, LongGang District, Shenzhen, Guangdong 518116, China</p><p>bpf2000@foxmail.com<br>+86 15099817100</p></div>
+    <div><h4>Get a Quote</h4><p>Send your box size, quantity and artwork for a factory quote.</p><a href="../contact.html" class="btn btn-primary">Contact Us</a></div>
+  </div>
+    <div class="footer-contact-qr">
+      <div class="fcqr-intro">
+        <h3>Scan to Reach Us</h3>
+        <p>Add us on WhatsApp or WeChat for a fast quote. Send your box size, quantity and artwork — we reply within one business day.</p>
+        <p class="fcqr-mail">Email: <a href="mailto:bpf2000@foxmail.com">bpf2000@foxmail.com</a><br>Mobile / WhatsApp / WeChat: <a href="tel:+8615099817100">+86 15099817100</a></p>
+      </div>
+      <div class="fcqr-item"><img src="assets/qr/wechat-qr.webp" alt="Scan to add Corruva on WeChat" loading="lazy" decoding="async"><b>WeChat</b><span>Scan to chat</span></div>
+      <div class="fcqr-item"><img src="assets/qr/whatsapp-qr.webp" alt="Scan to message Corruva on WhatsApp" loading="lazy" decoding="async"><b>WhatsApp</b><span>Scan to message</span></div>
+    </div>
+  <div class="container footer-bottom">© 2026 Corruva. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+<div class="side-contact" aria-label="Quick contact options">
+  <a class="sc-btn sc-whatsapp" href="https://wa.me/8615099817100" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.83 3 3 8.82 3 16.02c0 2.3.6 4.55 1.74 6.53L3 29l6.6-1.72a12.9 12.9 0 0 0 6.44 1.64h.01c7.2 0 13.05-5.82 13.05-12.9C29.1 8.82 23.25 3 16.04 3Zm0 23.4a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-3.92 1.02 1.05-3.82-.25-.4a10.72 10.72 0 0 1-1.65-5.72c0-5.94 4.84-10.77 10.78-10.77a10.7 10.7 0 0 1 10.77 10.77c0 5.94-4.83 10.75-10.93 10.75Zm5.9-8.05c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.85 1.05-1.04 1.27-.19.22-.38.25-.7.08-.32-.16-1.36-.5-2.58-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.06-.4-.03-.57-.08-.16-.74-1.78-1.01-2.43-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.15 1.12-1.15 2.74s1.18 3.18 1.35 3.4c.16.22 2.32 3.54 5.63 4.96.79.34 1.4.54 1.88.69.79.25 1.51.22 2.08.13.63-.1 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.3-.22-.62-.38Z"/></svg>
+  </a>
+  <div class="sc-wechat-wrap">
+    <button class="sc-btn sc-wechat" aria-label="WeChat QR code" title="WeChat — scan to add">
+      <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.2 4C6.7 4 2.3 7.7 2.3 12.3c0 2.6 1.4 4.9 3.7 6.4l-.9 2.9 3.3-1.6c1.1.3 2.3.5 3.5.5h.5a7.3 7.3 0 0 1-.2-1.8c0-4.4 4-7.9 9-7.9h.6C20.9 7 17 4 12.2 4ZM8.6 10.6a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm7.2 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm5.1 2.6c-4.4 0-8 3-8 6.8 0 3.7 3.6 6.7 8 6.7.9 0 1.8-.1 2.7-.4l2.6 1.3-.7-2.3c1.7-1.2 2.8-3.2 2.8-5.3 0-3.8-3.2-6.8-7.4-6.8Zm-2.7 4.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5.3 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
+    </button>
+    <div class="sc-popover"><img src="assets/qr/wechat-qr.webp" alt="WeChat QR code"><span>Scan to add us on WeChat</span></div>
+  </div>
+  <a class="sc-btn sc-email" href="mailto:bpf2000@foxmail.com" aria-label="Email us" title="Email bpf2000@foxmail.com">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 7h24c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V9c0-1.1.9-2 2-2Zm12 10.1L4.4 9.3V23h23.2V9.3L16 17.1Zm0-2.8 11.2-7.3H4.8L16 14.3Z"/></svg>
+  </a>
+  <button class="sc-btn sc-top" id="scBackToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16 6 4 18l2.1 2.1L16 10.2l9.9 9.9L28 18 16 6Z"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('scBackToTop');
+  if(btn){
+    btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+    var onScroll=function(){ if(window.scrollY>400){btn.classList.add('show');}else{btn.classList.remove('show');} };
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  }
+})();
+</script>
+</body>
+</html>
