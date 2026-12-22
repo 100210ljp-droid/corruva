@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Measure a Corrugated Box (Internal vs External Dimensions) | Corruva</title>
+<meta name="description" content="Corrugated box dimensions are written length × width × height, measured on the INSIDE. Learn how to measure an erected or flat box, how much board thickness adds to the outside, normal tolerances, and how to size a box from your product. By Melody, Corruva.">
+<link rel="canonical" href="https://corruva.com/blog/measure-corrugated-box.html">
+<meta property="og:title" content="How to Measure a Corrugated Box (Internal vs External Dimensions) | Corruva">
+<meta property="og:description" content="The L × W × H convention explained: measure inside, longest opening side first. See board-thickness allowances for every flute, step-by-step measuring, tolerances and worked examples.">
+<meta property="og:image" content="https://corruva.com/blog/assets/img/measure-tape-inside.webp">
+<meta property="og:url" content="https://corruva.com/blog/measure-corrugated-box.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to Measure a Corrugated Box (Internal vs External Dimensions)","description":"A practical buyer's guide to measuring corrugated boxes: the length × width × height convention, why suppliers use internal dimensions, how much board thickness adds to the outside, step-by-step measurement of erected and knocked-down boxes, sizing a new box from a product with clearance, manufacturing tolerances, DIM weight, and the common mistakes that produce the wrong box.","author":{"@type":"Person","name":"Melody","jobTitle":"Senior Packaging Consultant","worksFor":{"@type":"Organization","name":"Corruva"}},"publisher":{"@type":"Organization","name":"Corruva"},"datePublished":"2026-12-22","dateModified":"2026-12-22","mainEntityOfPage":"https://corruva.com/blog/measure-corrugated-box.html","image":"https://corruva.com/blog/assets/img/measure-tape-inside.webp"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://corruva.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://corruva.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Measure a Corrugated Box"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are corrugated box dimensions internal or external?","acceptedAnswer":{"@type":"Answer","text":"Internal by default. When a supplier quotes a box as 12 × 10 × 8 inches, those are the clear inside dimensions the product must fit into. The outside is larger by roughly twice the board caliper on every axis. If you have measured the outside, label it clearly as OD and state the board grade so the supplier can convert."}},
+{"@type":"Question","name":"What order are box dimensions written in?","acceptedAnswer":{"@type":"Answer","text":"Length × width × height (L × W × H), with the opening defining the order. Length is the longer side of the opening, width is the shorter side, and height (also called depth) runs from the opening down to the base. The flaps close across the length and width, so reordering the same three numbers produces a different box."}},
+{"@type":"Question","name":"How much bigger is the outside of a box than the inside?","acceptedAnswer":{"@type":"Answer","text":"About twice the board caliper on each dimension, because every axis passes through two walls. Typical additions per dimension: E-flute single wall about 3 mm, B-flute about 6 mm, C-flute about 8 mm, double-wall BC about 13 to 14 mm, triple wall about 20 to 24 mm. Flaps that do not sit perfectly flat can add a few millimetres more to the height."}},
+{"@type":"Question","name":"How do you measure a box that is flat or knocked down?","acceptedAnswer":{"@type":"Answer","text":"Measure between the score lines, not across the whole blank. Panel width between the vertical scores gives the length and width; the distance between the flap scores gives the depth. A flattened blank includes glue flap and scoring allowances, so measuring its overall size gives misleading numbers. If the box is damaged or softened, measure near the creases where the board is still straight."}},
+{"@type":"Question","name":"What is the difference between height and depth on a box?","acceptedAnswer":{"@type":"Answer","text":"Nothing in practice. Height is the common term in North America, while depth is widely used in the UK and Europe. Both mean the vertical distance from the opening to the inside floor, perpendicular to the L × W opening. On a mailer or book wrap the height may be a range rather than a single figure, so state which dimension you mean."}},
+{"@type":"Question","name":"How much clearance should I add around my product?","acceptedAnswer":{"@type":"Answer","text":"Add 3 to 5 mm per dimension for a snug retail fit so the product slides in without forcing the walls. If cushioning is used, first add twice the foam thickness to each product dimension, then add 3 to 5 mm clearance. For high-speed packing lines or fragile goods, allow more. Round the result up to the nearest 5 mm for manufacturing."}},
+{"@type":"Question","name":"What tolerance is normal for corrugated box dimensions?","acceptedAnswer":{"@type":"Answer","text":"Industry practice is roughly ±1/16 inch (about ±1.5 mm) on score-to-score dimensions and ±1/8 inch on overall blank dimensions. Die-cut cartons commonly hold ±1.5 to 2 mm. Large slotted boxes and double-wall constructions drift a little more. Always ask your supplier for their stated tolerance before locking a size that has to fit a fixed space."}},
+{"@type":"Question","name":"Why do carriers measure the outside of a box?","acceptedAnswer":{"@type":"Answer","text":"Carriers bill on dimensional weight, calculated from the external length × width × height divided by a DIM factor. Pallet patterns and container fit also depend on outside dimensions. So you order the box by its inside size, but you calculate freight and pallet utilisation from the outside size — which is why both numbers belong on a specification."}}
+]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span><span class="brand-name">CORRUVA</span><span class="brand-tag">Corrugated Packaging Manufacturer</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav">
+      <a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html" class="active">Blog</a><a href="../contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / How to Measure a Corrugated Box</div>
+
+<section class="section-sm">
+  <div class="container blog-layout">
+   <div class="article">
+    <span class="eyebrow">Box Basics · Measurement Guide · 2026</span>
+    <h1>How to Measure a Corrugated Box (Internal vs External Dimensions)</h1>
+    <div class="meta">By Melody, Senior Packaging Consultant · December 22, 2026 · 12 min read</div>
+    <p class="lead">Corrugated box dimensions are written <strong>length × width × height, measured on the inside</strong>. Length is the longer side of the opening, width is the shorter side, and height (or depth) runs from the opening to the base. The outside is larger by roughly twice the board thickness on each axis. This guide shows how to measure an erected or flat box, how much each flute adds to the outside, what tolerance is normal, and how to size a new box from your product.</p>
+    <img src="assets/img/measure-tape-inside.webp" alt="A steel tape measure stretched across the inside opening of a brown corrugated box" loading="lazy" decoding="async">
+
+    <div class="inquiry-cta">
+      <div><h3>Not sure which dimension to send?</h3><p>Send us a photo with a tape in frame and tell us what goes in the box. We'll confirm the L × W × H, flag any inside/outside confusion, and return a drawing with a quote at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Check My Box Size &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <h2>Quick Answer: Length × Width × Height, Inside</h2>
+    <p>Write box sizes in the order <strong>L × W × H</strong>, and mean the clear internal space. Look down into the open box: the longer edge of the rectangle you see is the length, the shorter edge is the width, and the distance from that opening down to the inside floor is the height. A box quoted as 400 × 300 × 200 mm has a 400 × 300 mm opening and is 200 mm deep inside — and your product has to fit inside those numbers.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/measure-record.webp" alt="A notebook with a hand-drawn box sketch and three dimension arrows beside a ruler and calculator" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>The order is not cosmetic. The flaps are cut from the length and width, so the two opening edges decide how the box closes and how it sits on a pallet. The same three numbers in a different order are three different boxes: 12 × 12 × 9 is a wide, shallow box, while 12 × 9 × 12 is a narrower, taller one. If you are unsure, say how the product goes into the box and which face opens — your supplier can confirm the order.</p>
+    <p>One naming note: <strong>height and depth mean the same thing</strong>. Height is the usual word in North America, depth in the UK and Europe. Both are the dimension perpendicular to the opening.</p>
+
+    <h2>Internal vs External Dimensions: What Board Thickness Adds</h2>
+    <p>Inside dimensions tell you what fits in the box. Outside dimensions tell you what the box fits into — a pallet, a rack, a courier tariff or a container. The gap between them is the board. Each axis passes through two walls, so the outside is larger by about <strong>two board calipers</strong> on every dimension.</p>
+    <table>
+      <thead><tr><th>Board construction</th><th>Approx. caliper</th><th>Add to each internal dimension</th><th>Example: 325 × 225 × 175 mm ID becomes</th></tr></thead>
+      <tbody>
+        <tr><td>E-flute single wall</td><td>≈ 1.5 mm</td><td>≈ +3 mm</td><td>≈ 328 × 228 × 178 mm OD</td></tr>
+        <tr><td>B-flute single wall</td><td>≈ 3 mm</td><td>≈ +6 mm</td><td>≈ 331 × 231 × 181 mm OD</td></tr>
+        <tr><td>C-flute single wall</td><td>≈ 4 mm</td><td>≈ +8 mm</td><td>≈ 333 × 233 × 183 mm OD</td></tr>
+        <tr><td>BC double wall</td><td>≈ 6–7 mm</td><td>≈ +13–14 mm</td><td>≈ 338 × 238 × 189 mm OD</td></tr>
+        <tr><td>Triple wall</td><td>≈ 10–12 mm</td><td>≈ +20–24 mm</td><td>≈ 345 × 245 × 199 mm OD</td></tr>
+      </tbody>
+    </table>
+    <figure style="margin:16px 0 8px"><img src="assets/img/measure-caliper.webp" alt="A digital caliper measuring the thickness of a corrugated board sample at its cut edge" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>These are working allowances, not exact figures. Actual caliper depends on the flute and the paper line, and the height of a flap-closed carton grows a few extra millimetres because the flaps never lie perfectly flat. That last detail matters when a pallet load has to clear a fixed container height. If you need an exact outside size, give your supplier both the inside requirement and the outside limit — they can pick a grade and construction that satisfies both. For the board structures behind these numbers, see <a href="types-of-flutes-in-corrugated-boxes.html">types of flutes in corrugated boxes</a>.</p>
+
+    <h2>How to Measure an Erected Box (Step by Step)</h2>
+    <p>Measuring a box you already use should take two minutes. The trick is to square it up and measure the inside, away from any bulge.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/measure-depth.webp" alt="A worker measuring the internal depth of a corrugated box with a steel ruler held vertically in a corner" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <ol>
+      <li><strong>Square the box up.</strong> Close the base and stand the walls straight. A half-collapsed box gives numbers that drift with every bend.</li>
+      <li><strong>Measure length and width inside the opening.</strong> Run a steel tape from inner wall to inner wall along the longer side, then the shorter side. Measure near the top where the walls are straight, not across the flap tips.</li>
+      <li><strong>Measure depth to the fold, not the flap.</strong> With the base closed, measure from the inside floor up to the crease where the top flaps bend. The flaps themselves do not count.</li>
+      <li><strong>Read to the nearest 1/16 inch or 1 mm</strong> and write the numbers in L × W × H order, noting the units.</li>
+      <li><strong>Check the board grade.</strong> Look at the box maker's certificate on a bottom flap — a stamp such as 32 ECT tells you the grade. A like-for-like replacement needs the size and the board.</li>
+    </ol>
+    <p>If the box has bulged or softened in use, measure in two or three places and take the largest reading near the corners, where the board is still straight. A used box that has stretched will read slightly large; a new box of the same specification will be tighter. If you can only reach the outside — a sealed or full box, for example — measure outside and label it clearly as OD.</p>
+
+    <h2>How to Measure a Flat (Knocked-Down) Box</h2>
+    <p>When the box arrives flat, do not measure the overall blank. The blank includes the glue flap and scoring allowances, so its outside size is not the box size.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/measure-flat-blank.webp" alt="A flat corrugated box blank on a table with a steel tape running between two score lines" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <table>
+      <thead><tr><th>What you see on the flat blank</th><th>What it tells you</th><th>How to measure it</th></tr></thead>
+      <tbody>
+        <tr><td>Distance between the two vertical scores of a side panel</td><td>Box length or width</td><td>Centre of one score to centre of the next</td></tr>
+        <tr><td>Distance between the top and bottom flap scores</td><td>Box depth / height</td><td>Centre of flap score to centre of opposite flap score</td></tr>
+        <tr><td>Glue flap on the edge of the blank</td><td>Conversion allowance, not part of the box size</td><td>Exclude it</td></tr>
+        <tr><td>Overall blank length and width</td><td>The sheet the box is cut from</td><td>Useful for cost and board area, not for box dimensions</td></tr>
+      </tbody>
+    </table>
+    <p>Scores are measured from the centre of one score line to the centre of the next. For special styles the rules shift a little: on a 0427 mailer the height is usually the depth of the base tray, because the lid hinges over it, and on a multi-crease book wrap the height is a range. When in doubt, state which dimension you mean and send a photo with the tape in frame.</p>
+
+    <h2>Sizing a New Box From Your Product</h2>
+    <p>When there is no existing box, work outward from the product. Measure the product at its widest, deepest and tallest points, including handles, knobs, feet and any retail carton it already sits in. Then add protection and clearance.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/measure-clearance.webp" alt="A foam-wrapped electronic device inside an open corrugated box showing the clearance gap to the inner wall" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p style="font-size:1.05rem;text-align:center;background:var(--paper-2);padding:14px;border-radius:10px"><strong>Box ID = product size + (2 × cushioning thickness) + 3–5 mm clearance, rounded up to the nearest 5 mm</strong></p>
+    <table>
+      <thead><tr><th>Step</th><th>Length</th><th>Width</th><th>Height</th></tr></thead>
+      <tbody>
+        <tr><td>1. Product envelope</td><td>300 mm</td><td>200 mm</td><td>150 mm</td></tr>
+        <tr><td>2. Add 10 mm EPE on both faces</td><td>+20 mm</td><td>+20 mm</td><td>+20 mm</td></tr>
+        <tr><td>3. Add 5 mm clearance</td><td>+5 mm</td><td>+5 mm</td><td>+5 mm</td></tr>
+        <tr><td>4. Running total</td><td>325 mm</td><td>225 mm</td><td>175 mm</td></tr>
+        <tr><td>5. Round up to 5 mm → quote as</td><td colspan="3"><strong>325 × 225 × 175 mm ID</strong></td></tr>
+      </tbody>
+    </table>
+    <p>Clearance is not the same everywhere in a pack. Between a foam fitment and the box wall, 3–5 mm is enough. Inside a firm EVA cavity that holds the product, 0.5–1 mm per side is normal. Extra space added "to be safe" costs board and freight and lets the product move, so size to the largest unit in a batch rather than adding a generous margin to every dimension. For the commercial side of ordering, see <a href="corrugated-box-moq-guide.html">why MOQ starts at 5,000 pieces</a> and <a href="wholesale-corrugated-boxes.html">wholesale corrugated boxes</a>.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Want us to check the size before tooling?</h3><p>Send your product dimensions and how it will be cushioned. We'll return the internal size, the outside size by board grade, and a drawing — factory-direct at MOQ 5,000, with a sample before production.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Size My Box &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>Tolerances: How Precise Does a Box Need to Be?</h2>
+    <p>Corrugated is a converted paper product, not a machined part, so a box is never exactly the number on the drawing. Industry practice leaves a small tolerance.</p>
+    <table>
+      <thead><tr><th>Measurement</th><th>Typical tolerance</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>Score-to-score panel dimensions</td><td>≈ ±1/16 inch (±1.5 mm)</td><td>Sets the assembled inside size</td></tr>
+        <tr><td>Overall blank dimensions</td><td>≈ ±1/8 inch (±3 mm)</td><td>Affects board usage, not box fit</td></tr>
+        <tr><td>Die-cut cartons</td><td>≈ ±1.5–2 mm</td><td>Tighter on small, precision packs</td></tr>
+        <tr><td>Large slotted / double-wall boxes</td><td>Slightly wider</td><td>Thicker board and larger panels drift more</td></tr>
+        <tr><td>Warp</td><td>Max ≈ 6 mm in 300 mm</td><td>Excess warp causes feeding jams on automatic lines</td></tr>
+      </tbody>
+    </table>
+    <p>If a size has to fit a fixed space — a retail shelf, a carton within a carton, a particular pallet pattern — tell your supplier which dimension is critical and ask for their stated tolerance before you lock the drawing. Where the fit is truly tight, a physical sample settles it faster than any calculation. Need to convert between systems? 1 inch = 25.4 mm; specify one unit throughout and label the drawing.</p>
+
+    <h2>When Outside Dimensions Matter</h2>
+    <p>You order the box by the inside, but two common jobs need the outside number.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/measure-outside.webp" alt="A steel tape measuring the outside width of a corrugated box on a workbench" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <ul>
+      <li><strong>Dimensional weight.</strong> Carriers bill on the greater of actual weight and dimensional weight, calculated from the external L × W × H divided by a DIM factor. A few millimetres of board and a slightly proud flap all count on the invoice.</li>
+      <li><strong>Pallet and container fit.</strong> Pallet patterns are planned from the outside footprint, and a 40 ft container has a finite internal height. Overhanging boxes lose stacking strength as well as space.</li>
+      <li><strong>Shelf and carrier size bands.</strong> Retail and parcel services often define size tiers by external measurements.</li>
+    </ul>
+    <p>That is why a complete specification carries both sets of numbers: internal L × W × H for the product fit, external L × W × H for logistics. On pallet stack strength, the outside footprint feeds directly into the perimeter term of the <a href="mckee-formula.html">McKee formula</a>.</p>
+
+    <h2>Common Mistakes That Get the Wrong Box Made</h2>
+    <p>Almost every sizing error comes from one of these. None of them looks wrong on paper.</p>
+    <table>
+      <thead><tr><th>Mistake</th><th>What happens</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td>Giving an outside measurement as the inside size</td><td>Box arrives too small; product will not fit</td><td>Measure inside, or label OD and state the board grade</td></tr>
+        <tr><td>Dimensions in the wrong order</td><td>Flaps close across the wrong face; box stacks differently</td><td>Write L × W × H with the opening defining the order</td></tr>
+        <tr><td>Including the flaps in the height</td><td>Box is taller than needed, wasting board</td><td>Stop at the flap crease</td></tr>
+        <tr><td>Measuring a stretched or bulged used box</td><td>Replacement is larger than the original specification</td><td>Measure near straight corners and take the largest reading</td></tr>
+        <tr><td>Sizing from the bare product, not its retail carton</td><td>Product plus its own packaging will not go in</td><td>Measure the outermost thing that goes in the box</td></tr>
+        <tr><td>Mixing inches and millimetres</td><td>A number that is wildly wrong but not obviously so</td><td>Pick one unit and write it on the drawing</td></tr>
+      </tbody>
+    </table>
+    <p>If any of these sound familiar, a quick drawing review is cheaper than a tooling change. Our guide to <a href="custom-corrugated-box-manufacturer.html">verifying a box manufacturer</a> lists the documents and samples to ask for, and <a href="die-cut-corrugated-boxes.html">die-cut boxes</a> have a few extra rules because tuck and dust flaps intrude into the usable space.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Send a photo with a tape in frame</h3><p>Not sure whether you measured inside or outside, or which edge is the length? Send a photo and what the box holds. We'll confirm the L × W × H and return a drawing with a quote at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Confirm My Size &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>Are corrugated box dimensions internal or external?</summary><p>Internal by default. When a supplier quotes a box as 12 × 10 × 8 inches, those are the clear inside dimensions the product must fit into. The outside is larger by roughly twice the board caliper on every axis. If you have measured the outside, label it clearly as OD and state the board grade so the supplier can convert.</p></details>
+      <details><summary>What order are box dimensions written in?</summary><p>Length × width × height (L × W × H), with the opening defining the order. Length is the longer side of the opening, width is the shorter side, and height (also called depth) runs from the opening down to the base. The flaps close across the length and width, so reordering the same three numbers produces a different box.</p></details>
+      <details><summary>How much bigger is the outside of a box than the inside?</summary><p>About twice the board caliper on each dimension, because every axis passes through two walls. Typical additions per dimension: E-flute single wall about 3 mm, B-flute about 6 mm, C-flute about 8 mm, double-wall BC about 13 to 14 mm, triple wall about 20 to 24 mm. Flaps that do not sit perfectly flat can add a few millimetres more to the height.</p></details>
+      <details><summary>How do you measure a box that is flat or knocked down?</summary><p>Measure between the score lines, not across the whole blank. Panel width between the vertical scores gives the length and width; the distance between the flap scores gives the depth. A flattened blank includes glue flap and scoring allowances, so measuring its overall size gives misleading numbers. If the box is damaged or softened, measure near the creases where the board is still straight.</p></details>
+      <details><summary>What is the difference between height and depth on a box?</summary><p>Nothing in practice. Height is the common term in North America, while depth is widely used in the UK and Europe. Both mean the vertical distance from the opening to the inside floor, perpendicular to the L × W opening. On a mailer or book wrap the height may be a range rather than a single figure, so state which dimension you mean.</p></details>
+      <details><summary>How much clearance should I add around my product?</summary><p>Add 3 to 5 mm per dimension for a snug retail fit so the product slides in without forcing the walls. If cushioning is used, first add twice the foam thickness to each product dimension, then add 3 to 5 mm clearance. For high-speed packing lines or fragile goods, allow more. Round the result up to the nearest 5 mm for manufacturing.</p></details>
+      <details><summary>What tolerance is normal for corrugated box dimensions?</summary><p>Industry practice is roughly ±1/16 inch (about ±1.5 mm) on score-to-score dimensions and ±1/8 inch on overall blank dimensions. Die-cut cartons commonly hold ±1.5 to 2 mm. Large slotted boxes and double-wall constructions drift a little more. Always ask your supplier for their stated tolerance before locking a size that has to fit a fixed space.</p></details>
+      <details><summary>Why do carriers measure the outside of a box?</summary><p>Carriers bill on dimensional weight, calculated from the external length × width × height divided by a DIM factor. Pallet patterns and container fit also depend on outside dimensions. So you order the box by its inside size, but you calculate freight and pallet utilisation from the outside size — which is why both numbers belong on a specification.</p></details>
+    </div>
+
+    <h2>Explore the Topic Cluster</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">More guides from Corruva's packaging library:</p>
+    <ul style="font-size:.9rem;line-height:1.9;columns:2;column-gap:32px">
+      <li><a href="types-of-flutes-in-corrugated-boxes.html">types of flutes in corrugated boxes (A, B, C, E &amp; F)</a></li>
+      <li><a href="single-wall-vs-double-wall.html">single-wall vs double-wall board explained</a></li>
+      <li><a href="custom-shipping-boxes.html">custom shipping boxes: grades and specifications</a></li>
+      <li><a href="corrugated-box-moq-guide.html">why MOQ starts at 5,000 pieces</a></li>
+      <li><a href="wholesale-corrugated-boxes.html">wholesale corrugated boxes: bulk pricing and MOQ</a></li>
+      <li><a href="die-cut-corrugated-boxes.html">die-cut corrugated boxes: styles, tooling and cost</a></li>
+      <li><a href="custom-mailer-boxes.html">custom mailer boxes: sizes and styles</a></li>
+      <li><a href="mailer-box-vs-shipping-box.html">mailer box vs shipping box</a></li>
+      <li><a href="ect-vs-bct.html">ECT vs BCT: box strength explained</a></li>
+      <li><a href="mckee-formula.html">McKee formula: box compression strength</a></li>
+      <li><a href="custom-corrugated-box-manufacturer.html">how to verify a custom box manufacturer</a></li>
+      <li><a href="corrugated-printing.html">corrugated printing: methods, costs and how to choose</a></li>
+    </ul>
+
+    <h2>Get a Box Drawing Before Production</h2>
+    <p>Send your dimensions in L × W × H, inside, with the units stated and a note on how the product goes in. If you are matching an existing box, add the board grade from the box maker's certificate. If you want a factory-direct quote to put beside the others, <a href="../contact.html">contact Corruva</a> — we'll return a drawing with both the inside and outside dimensions, the grade we recommend, and a sample before production at MOQ 5,000.</p>
+   </div>
+
+   <aside class="author-panel" aria-label="About the author">
+      <div class="author-cover"></div>
+      <div class="author-body">
+        <img class="author-avatar" src="assets/img/melody-avatar-v3.webp" alt="Melody, Senior Packaging Consultant at Corruva">
+        <div class="author-name">Melody</div>
+        <div class="author-role">Senior Packaging Consultant · Corruva</div>
+        <div class="author-bio">
+          <p>Hi, I'm Melody, senior packaging consultant at Corruva. With 18+ years in corrugated packaging, I keep things straightforward: honest MOQ, realistic lead times, clear quotes, and a physical sample before every production run. I check the details that matter — from flute grade to export packing — and stay with you from inquiry to delivery.</p>
+        </div>
+        <div class="author-qr">
+          <img src="assets/qr/wechat-qr.webp" alt="WeChat QR code for Corruva sales">
+          <img src="assets/qr/whatsapp-qr.webp" alt="WhatsApp QR code for Corruva sales">
+        </div>
+        <a class="btn btn-primary" style="width:100%;margin-top:14px" href="mailto:bpf2000@foxmail.com">Email Melody</a>
+        <a class="btn btn-outline" style="width:100%;margin-top:8px" href="https://wa.me/8615099817100" target="_blank" rel="noopener">WhatsApp Melody</a>
+      </div>
+   </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand-name">CORRUVA</div><p>Professional corrugated box manufacturer. Factory-direct custom shipping boxes, mailer boxes and industrial packaging. MOQ 5,000 pcs.</p></div>
+    <div><h4>Explore</h4><a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html">Blog</a></div>
+    <div><h4>Contact</h4><p>Building 26, No. 19 Linle Road, LongGang District, Shenzhen, Guangdong 518116, China</p><p>bpf2000@foxmail.com<br>+86 15099817100</p></div>
+    <div><h4>Get a Quote</h4><p>Send your box size, quantity and artwork for a factory quote.</p><a href="../contact.html" class="btn btn-primary">Contact Us</a></div>
+  </div>
+    <div class="footer-contact-qr">
+      <div class="fcqr-intro">
+        <h3>Scan to Reach Us</h3>
+        <p>Add us on WhatsApp or WeChat for a fast quote. Send your box size, quantity and artwork — we reply within one business day.</p>
+        <p class="fcqr-mail">Email: <a href="mailto:bpf2000@foxmail.com">bpf2000@foxmail.com</a><br>Mobile / WhatsApp / WeChat: <a href="tel:+8615099817100">+86 15099817100</a></p>
+      </div>
+      <div class="fcqr-item"><img src="assets/qr/wechat-qr.webp" alt="Scan to add Corruva on WeChat" loading="lazy" decoding="async"><b>WeChat</b><span>Scan to chat</span></div>
+      <div class="fcqr-item"><img src="assets/qr/whatsapp-qr.webp" alt="Scan to message Corruva on WhatsApp" loading="lazy" decoding="async"><b>WhatsApp</b><span>Scan to message</span></div>
+    </div>
+  <div class="container footer-bottom">© 2026 Corruva. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+<div class="side-contact" aria-label="Quick contact options">
+  <a class="sc-btn sc-whatsapp" href="https://wa.me/8615099817100" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.83 3 3 8.82 3 16.02c0 2.3.6 4.55 1.74 6.53L3 29l6.6-1.72a12.9 12.9 0 0 0 6.44 1.64h.01c7.2 0 13.05-5.82 13.05-12.9C29.1 8.82 23.25 3 16.04 3Zm0 23.4a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-3.92 1.02 1.05-3.82-.25-.4a10.72 10.72 0 0 1-1.65-5.72c0-5.94 4.84-10.77 10.78-10.77a10.7 10.7 0 0 1 10.77 10.77c0 5.94-4.83 10.75-10.93 10.75Zm5.9-8.05c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.85 1.05-1.04 1.27-.19.22-.38.25-.7.08-.32-.16-1.36-.5-2.58-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.06-.4-.03-.57-.08-.16-.74-1.78-1.01-2.43-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.15 1.12-1.15 2.74s1.18 3.18 1.35 3.4c.16.22 2.32 3.54 5.63 4.96.79.34 1.4.54 1.88.69.79.25 1.51.22 2.08.13.63-.1 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.3-.22-.62-.38Z"/></svg>
+  </a>
+  <div class="sc-wechat-wrap">
+    <button class="sc-btn sc-wechat" aria-label="WeChat QR code" title="WeChat — scan to add">
+      <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.2 4C6.7 4 2.3 7.7 2.3 12.3c0 2.6 1.4 4.9 3.7 6.4l-.9 2.9 3.3-1.6c1.1.3 2.3.5 3.5.5h.5a7.3 7.3 0 0 1-.2-1.8c0-4.4 4-7.9 9-7.9h.6C20.9 7 17 4 12.2 4ZM8.6 10.6a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm7.2 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm5.1 2.6c-4.4 0-8 3-8 6.8 0 3.7 3.6 6.7 8 6.7.9 0 1.8-.1 2.7-.4l2.6 1.3-.7-2.3c1.7-1.2 2.8-3.2 2.8-5.3 0-3.8-3.2-6.8-7.4-6.8Zm-2.7 4.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5.3 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
+    </button>
+    <div class="sc-popover"><img src="assets/qr/wechat-qr.webp" alt="WeChat QR code"><span>Scan to add us on WeChat</span></div>
+  </div>
+  <a class="sc-btn sc-email" href="mailto:bpf2000@foxmail.com" aria-label="Email us" title="Email bpf2000@foxmail.com">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 7h24c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V9c0-1.1.9-2 2-2Zm12 10.1L4.4 9.3V23h23.2V9.3L16 17.1Zm0-2.8 11.2-7.3H4.8L16 14.3Z"/></svg>
+  </a>
+  <button class="sc-btn sc-top" id="scBackToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16 6 4 18l2.1 2.1L16 10.2l9.9 9.9L28 18 16 6Z"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('scBackToTop');
+  if(btn){
+    btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+    var onScroll=function(){ if(window.scrollY>400){btn.classList.add('show');}else{btn.classList.remove('show');} };
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  }
+})();
+</script>
+</body>
+</html>
