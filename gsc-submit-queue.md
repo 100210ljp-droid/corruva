@@ -45,3 +45,4 @@
 - [ ] https://corruva.com/blog/top-10-fruit-packaging-companies — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-fruit-packaging-companies)
 - [ ] https://corruva.com/blog/top-10-shoe-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-shoe-box-manufacturers)
 - [ ] https://corruva.com/blog/corrugated-printing — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcorrugated-printing)
+- [ ] https://corruva.com/blog/mckee-formula — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fmckee-formula)
