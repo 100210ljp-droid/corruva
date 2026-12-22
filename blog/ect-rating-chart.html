@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECT Rating Chart: What 32/40/44 ECT Actually Means (2026) | Corruva</title>
+<meta name="description" content="What do 32, 40 and 44 ECT really mean? Full ECT rating chart with kN/m conversions, carrier Rule 41 / Item 222 weight limits, burst equivalents, McKee worked examples and how to choose the right grade. By Melody, Corruva.">
+<link rel="canonical" href="https://corruva.com/blog/ect-rating-chart.html">
+<meta property="og:title" content="ECT Rating Chart: What 32/40/44 ECT Actually Means (2026) | Corruva">
+<meta property="og:description" content="A complete ECT rating chart: 32 / 40 / 44 ECT explained in lb/in and kN/m, carrier weight limits, burst equivalents, and why ECT is not the same as a safe stacking load.">
+<meta property="og:image" content="https://corruva.com/blog/assets/img/ect-edge-crush-test.webp">
+<meta property="og:url" content="https://corruva.com/blog/ect-rating-chart.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"ECT Rating Chart: What 32/40/44 ECT Actually Means","description":"A buyer's reference chart for corrugated ECT ratings: what the edge crush test measures under TAPPI T811 and ISO 3037, conversions between lb/in and kN/m, the full Rule 41 / Item 222 carrier equivalency table for single, double and triple wall, why 40 ECT sits outside the classic carrier table, how ECT converts to box compression strength via the McKee formula with worked examples, ECT vs burst strength, grade selection and common specification mistakes.","author":{"@type":"Person","name":"Melody","jobTitle":"Senior Packaging Consultant","worksFor":{"@type":"Organization","name":"Corruva"}},"publisher":{"@type":"Organization","name":"Corruva"},"datePublished":"2026-12-22","dateModified":"2026-12-22","mainEntityOfPage":"https://corruva.com/blog/ect-rating-chart.html","image":"https://corruva.com/blog/assets/img/ect-edge-crush-test.webp"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://corruva.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://corruva.com/blog/"},{"@type":"ListItem","position":3,"name":"ECT Rating Chart"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What does 32 ECT mean on a box?","acceptedAnswer":{"@type":"Answer","text":"32 ECT means the corrugated board resisted at least 32 pounds-force per linear inch of edge when a strip was compressed on its edge with the flutes vertical. In metric units that is about 5.6 kN/m. It is a minimum board strength, printed on the Box Maker's Certificate on a bottom flap, and under US carrier rules it pairs with 200-pound burst test for a maximum box-and-contents weight of 65 lb on single-wall board."}},
+{"@type":"Question","name":"What is the difference between 32 ECT and 44 ECT?","acceptedAnswer":{"@type":"Answer","text":"Both are single-wall ratings; 44 ECT is a stronger board (44 lb/in or 7.7 kN/m versus 32 lb/in or 5.6 kN/m), usually made with heavier liners or a taller flute. Under Rule 41 / Item 222, 32 ECT is the carrier equivalent of 200# burst with a 65 lb box-and-contents limit, while 44 ECT equals 275# burst with a 95 lb limit. On the same box size, the simplified McKee formula predicts roughly 37 percent more top-to-bottom compression strength."}},
+{"@type":"Question","name":"Where does 40 ECT fit in the chart?","acceptedAnswer":{"@type":"Answer","text":"40 ECT (40 lb/in, about 7.0 kN/m) is a common commercial single-wall grade between 32 and 44 ECT, used when a carton is heavier than a standard 32 ECT shipment does not quite cover but a full 44 ECT jump is unnecessary. It is not one of the classic Rule 41 / Item 222 burst equivalencies, so always specify the minimum ECT value and the box size on the purchase order rather than relying on a carrier equivalence label."}},
+{"@type":"Question","name":"How do you convert ECT from lb/in to kN/m?","acceptedAnswer":{"@type":"Answer","text":"Multiply lb/in by 0.175 to get kN/m, or divide kN/m by 5.71 to get lb/in. So 32 ECT ≈ 5.6 kN/m, 40 ECT ≈ 7.0 kN/m, 44 ECT ≈ 7.7 kN/m, and 48 ECT ≈ 8.4 kN/m."}},
+{"@type":"Question","name":"Is 32 ECT the same as 200# test?","acceptedAnswer":{"@type":"Answer","text":"Not physically. They are listed as equivalent in the US carrier rules (Rule 41 for rail, Item 222 for truck) for the same 65 lb box-and-contents limit on single-wall board. But 200# burst measures resistance to rupture under hydraulic pressure and imposes minimum liner basis weights, while 32 ECT measures edgewise compression of the finished board. A board plant can reach 32 ECT with lighter liners than a 200# burst board requires, so the puncture resistance can differ."}},
+{"@type":"Question","name":"Does a higher ECT always mean a stronger box?","acceptedAnswer":{"@type":"Answer","text":"For stacking, yes as a starting point, but ECT is a board property, not a box property. The finished box's compression strength (BCT) also depends on the board caliper and the box perimeter through the McKee formula, and is reduced by humidity, long storage, handholes, print coverage and poor stacking. A 44 ECT board made into a small box can out-stack a 40 ECT board made into a much wider one, and neither ECT number alone predicts a safe working load."}},
+{"@type":"Question","name":"What ECT do I need for a 50 lb product?","acceptedAnswer":{"@type":"Answer","text":"Do not pick a grade from product weight alone. Under carrier rules a 32 ECT single-wall carton is rated to 65 lb of box and contents, so 50 lb is within that limit for a single parcel. If cartons are palletised and stacked, calculate the load on the bottom box from the stack height, estimate BCT with the McKee formula, and apply derating factors for time, humidity and stacking pattern plus a safety factor of 3 to 5. Step up to 40 or 44 ECT or double wall if the derated BCT is too low."}},
+{"@type":"Question","name":"Which standards define the ECT test?","acceptedAnswer":{"@type":"Answer","text":"TAPPI T 811 is the North American method and ISO 3037 is the international one; IS 7063 / GB/T 6546 are used in India and China respectively. Samples are conditioned at 23 °C and 50 percent relative humidity, stood on edge with the flutes vertical between compression platens, and loaded until buckling. Peak force divided by specimen width gives the ECT value in lb/in or kN/m."}}
+]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span><span class="brand-name">CORRUVA</span><span class="brand-tag">Corrugated Packaging Manufacturer</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav">
+      <a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html" class="active">Blog</a><a href="../contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / ECT Rating Chart</div>
+
+<section class="section-sm">
+  <div class="container blog-layout">
+   <div class="article">
+    <span class="eyebrow">Board Grades · Reference Chart · 2026</span>
+    <h1>ECT Rating Chart: What 32/40/44 ECT Actually Means</h1>
+    <div class="meta">By Melody, Senior Packaging Consultant · December 22, 2026 · 13 min read</div>
+    <p class="lead"><strong>32, 40 and 44 ECT are minimum edgewise compression strengths of the board, measured in pounds-force per inch of edge (lb/in): 32 lb/in ≈ 5.6 kN/m, 40 lb/in ≈ 7.0 kN/m, 44 lb/in ≈ 7.7 kN/m.</strong> Under the US carrier rules, 32 ECT single wall is the 200# burst equivalent rated to 65 lb of box and contents, and 44 ECT is the 275# equivalent rated to 95 lb. ECT tells you how strong the board is — not how much a finished box will safely carry in a stack. This chart gives the numbers, the conversions and the engineering reality behind them.</p>
+    <img src="assets/img/ect-edge-crush-test.webp" alt="A corrugated board sample standing on edge between the platens of an edge crush test machine" loading="lazy" decoding="async">
+
+    <div class="inquiry-cta">
+      <div><h3>Not sure which ECT grade to specify?</h3><p>Send your box size, filled weight, stack height and shipping mode. We'll calculate the board grade from the stack, state the derating assumptions, and quote factory-direct at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Get My Grade &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <h2>Quick Answer: What 32, 40 and 44 ECT Actually Mean</h2>
+    <p>ECT stands for <strong>Edge Crush Test</strong>. A strip of corrugated board is stood on its edge with the flutes vertical and squeezed between two platens until it buckles. The peak force divided by the width of the strip is the ECT value. So "32 ECT" means the board held at least <strong>32 lb per inch of edge</strong> before crushing — a strength per unit width, not a total load.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/ect-box-certificate.webp" alt="A round box maker's certificate stamp on the bottom flap of a corrugated box" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>You will find the number on the <strong>Box Maker's Certificate</strong>, the round stamp printed on a bottom flap of a corrugated case. It states the minimum ECT (or burst strength), the maximum box-and-contents weight and the maximum outside dimensions the construction is certified for. Read the certificate on the box you actually receive, not just the quotation.</p>
+    <table>
+      <thead><tr><th>Grade</th><th>lb/in</th><th>kN/m</th><th>Typical wall</th><th>Burst equivalent</th><th>Carrier max box + contents</th></tr></thead>
+      <tbody>
+        <tr><td>29 ECT</td><td>29</td><td>≈ 5.1</td><td>Single wall</td><td>175# burst</td><td>50 lb (23 kg)</td></tr>
+        <tr><td><strong>32 ECT</strong></td><td>32</td><td>≈ 5.6</td><td>Single wall</td><td>200# burst</td><td><strong>65 lb (29 kg)</strong></td></tr>
+        <tr><td><strong>40 ECT</strong></td><td>40</td><td>≈ 7.0</td><td>Single wall</td><td>No classic carrier equivalent</td><td>Specify by ECT + box size</td></tr>
+        <tr><td><strong>44 ECT</strong></td><td>44</td><td>≈ 7.7</td><td>Single wall</td><td>275# burst</td><td><strong>95 lb (43 kg)</strong></td></tr>
+        <tr><td>48 ECT</td><td>48</td><td>≈ 8.4</td><td>Double wall</td><td>275# burst</td><td>100 lb (45 kg)</td></tr>
+        <tr><td>51 ECT</td><td>51</td><td>≈ 8.9</td><td>Double wall</td><td>350# burst</td><td>120 lb (54 kg)</td></tr>
+      </tbody>
+    </table>
+    <p>The burst equivalents and weight limits come from the US carrier rules — <strong>Rule 41</strong> for rail and <strong>Item 222</strong> for motor freight — which is why they appear on North American boxes. In Europe and Asia the same board is usually specified directly in kN/m to ISO 3037 or a national standard, so you may see 5.6 kN/m on a certificate instead of 32 ECT. They describe the same minimum board strength to within rounding.</p>
+
+    <h2>What the Edge Crush Test Measures</h2>
+    <p>The test loads the board in the direction that actually fails in a warehouse: vertically through the flutes. The two linerboards carry most of the column load, while the fluted medium stops them from buckling sideways. That is why ECT responds to liner compression strength, medium basis weight, flute height and board moisture — and why a taller flute can raise ECT without changing the paper.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/ect-board-grades.webp" alt="Three corrugated board samples of different thickness showing single-wall and double-wall cut edges" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <table>
+      <thead><tr><th></th><th>ECT (edge crush)</th><th>Burst (Mullen)</th></tr></thead>
+      <tbody>
+        <tr><td>What it loads</td><td>Board edge, flutes vertical, compression</td><td>Board face, hydraulic diaphragm, tension</td></tr>
+        <tr><td>Units</td><td>lb/in or kN/m</td><td>psi (lb/in²) or kg/cm²</td></tr>
+        <tr><td>Standard</td><td>TAPPI T 811, ISO 3037, GB/T 6546, IS 7063</td><td>TAPPI T 810, ISO 2759</td></tr>
+        <tr><td>Specimen</td><td>25 × 100 mm strip (ISO) or 2 × 2 in (TAPPI), flutes vertical</td><td>Clamped sheet pressured until rupture</td></tr>
+        <tr><td>Conditioning</td><td>23 °C / 50 % RH before testing</td><td>23 °C / 50 % RH before testing</td></tr>
+        <tr><td>Predicts</td><td>Stacking, pallet and warehouse compression</td><td>Puncture, corner tears and rough handling</td></tr>
+      </tbody>
+    </table>
+    <p>Conversion is simple: <strong>1 kN/m = 5.71 lb/in</strong>, or <strong>1 lb/in = 0.175 kN/m</strong>. Put both units on a purchase order when you work with suppliers in different regions, so the test certificate can be checked against the order without arithmetic. For the flute geometry behind these numbers, see <a href="types-of-flutes-in-corrugated-boxes.html">types of flutes in corrugated boxes</a>.</p>
+
+    <h2>The Full ECT Rating Chart: Single, Double and Triple Wall</h2>
+    <p>Here is the carrier equivalency table in full. It pairs each burst grade with a minimum single, double or triple wall ECT and a maximum gross weight of box plus contents. Carrier rules also set a maximum outside dimension (length + width + height) for each grade — check both figures on the certificate.</p>
+    <table>
+      <thead><tr><th>Wall</th><th>Burst grade</th><th>Minimum ECT</th><th>ECT in kN/m</th><th>Max box + contents</th></tr></thead>
+      <tbody>
+        <tr><td>Single wall</td><td>175#</td><td>29 ECT</td><td>≈ 5.1</td><td>50 lb (23 kg)</td></tr>
+        <tr><td>Single wall</td><td>200#</td><td>32 ECT</td><td>≈ 5.6</td><td>65 lb (29 kg)</td></tr>
+        <tr><td>Single wall</td><td>275#</td><td>44 ECT</td><td>≈ 7.7</td><td>95 lb (43 kg)</td></tr>
+        <tr><td>Double wall</td><td>200#</td><td>42 ECT</td><td>≈ 7.4</td><td>80 lb (36 kg)</td></tr>
+        <tr><td>Double wall</td><td>275#</td><td>48 ECT</td><td>≈ 8.4</td><td>100 lb (45 kg)</td></tr>
+        <tr><td>Double wall</td><td>350#</td><td>51 ECT</td><td>≈ 8.9</td><td>120 lb (54 kg)</td></tr>
+        <tr><td>Double wall</td><td>400#</td><td>61 ECT</td><td>≈ 10.7</td><td>140 lb (64 kg)</td></tr>
+        <tr><td>Double wall</td><td>500#</td><td>71 ECT</td><td>≈ 12.4</td><td>160 lb (73 kg)</td></tr>
+        <tr><td>Triple wall</td><td>1100#</td><td>90 ECT</td><td>≈ 15.8</td><td>280 lb (127 kg)</td></tr>
+      </tbody>
+    </table>
+    <p>Two things people miss in this table. First, <strong>40 ECT is not in it</strong>. It is a widely used commercial single-wall grade sitting between 32 and 44 ECT, typically chosen when a carton is a little too demanding for 32 ECT but the cost or weight jump to 44 ECT is not justified. Since it has no official burst pairing, specify "40 ECT minimum, single wall, size L × W × H" explicitly on the order. Second, <strong>the weight column is a carrier acceptance limit for a single carton</strong>, not a stacking load. The next sections explain why that distinction matters.</p>
+
+    <h2>ECT Is Board Strength, Not Box Strength</h2>
+    <p>A frequent and expensive mistake is treating 32 ECT as a promise that "this box holds 32 lb" or "this box holds 65 lb on a pallet". ECT describes a 25 mm strip of board. What your warehouse actually cares about is the <strong>Box Compression Test (BCT)</strong> — the top-to-bottom load the finished carton carries before its side panels buckle.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/ect-engineering-desk.webp" alt="A calculator, steel ruler, notebook and corrugated board samples on an engineering desk" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>The bridge between them is the simplified McKee formula:</p>
+    <p style="font-size:1.05rem;text-align:center;background:var(--paper-2);padding:14px;border-radius:10px"><strong>BCT = 5.87 × ECT × √(caliper × perimeter)</strong></p>
+    <p>Perimeter is 2 × (length + width) around the base. Notice that <strong>height is not in the formula</strong>, and perimeter is — so the same 32 ECT board makes a much stronger small box than a large one. Two cartons with identical ECT can differ substantially in stacking strength simply because their footprints differ. We cover the full derivation, units and accuracy limits in our <a href="mckee-formula.html">McKee formula guide</a>, and the conceptual distinction in <a href="ect-vs-bct.html">ECT vs BCT</a>.</p>
+
+    <h2>Worked Example: 32 vs 40 vs 44 ECT on the Same Box</h2>
+    <p>Take the same 16 × 12 × 12 in regular slotted carton in C-flute single wall (caliper ≈ 0.156 in). The base perimeter is 2 × (16 + 12) = 56 in, so √(caliper × perimeter) = √(0.156 × 56) ≈ 2.96. Running the three grades through McKee gives the laboratory BCT:</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/ect-pallet-stack.webp" alt="Uniform corrugated cartons stacked in aligned columns on a wooden pallet" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <table>
+      <thead><tr><th>Grade</th><th>Lab BCT (McKee)</th><th>After 30 days + 80 % RH + aligned stack</th><th>Working load (safety factor 4)</th></tr></thead>
+      <tbody>
+        <tr><td>32 ECT</td><td>≈ 555 lb (252 kgf)</td><td>≈ 199 lb</td><td><strong>≈ 50 lb (23 kg)</strong></td></tr>
+        <tr><td>40 ECT</td><td>≈ 694 lb (315 kgf)</td><td>≈ 249 lb</td><td><strong>≈ 62 lb (28 kg)</strong></td></tr>
+        <tr><td>44 ECT</td><td>≈ 763 lb (346 kgf)</td><td>≈ 274 lb</td><td><strong>≈ 68 lb (31 kg)</strong></td></tr>
+      </tbody>
+    </table>
+    <p>Derating uses Fibre Box Handbook factors: 0.60 for 30 days under load, 0.68 at 80 percent relative humidity, and 0.88 for aligned column stacking; a safety factor of 4 is appropriate for export or uncertain handling. The working load is the load the <strong>bottom box</strong> should carry, which equals (boxes in a column − 1) × filled weight per box.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/ect-crushed-box.webp" alt="A buckled corrugated carton beside an intact carton of the same size" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>Look at what that does to the intuition. The carrier table says 32 ECT is rated to 65 lb of box and contents, yet on a 30-day, 80 % RH pallet stack this particular size should only carry about <strong>50 lb on the bottom box</strong>. And stepping from 32 to 44 ECT raises predicted lab BCT by roughly 37 percent, but the safe working load by only about 18 lb. If your stack is too tall, reducing stack height or improving the pallet pattern is often cheaper than buying a higher grade — read the full derating logic in <a href="mckee-formula.html">McKee formula</a>.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Want the grade checked against your real stack?</h3><p>Send your internal box size, filled weight, tiers per pallet and storage conditions. We'll return the ECT grade, the derated BCT with every factor shown, and a sample before production at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Check My Stack &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>Choosing Between 32, 40 and 44 ECT</h2>
+    <p>Start from the distribution cycle, not from a habit. A parcel that travels alone through a courier network faces drops and corner hits; a palletised shipment faces sustained compression. Those are different tests and different failure modes.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/ect-weighing.webp" alt="A filled corrugated shipping box being weighed on a digital scale in a packing area" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <table>
+      <thead><tr><th>Situation</th><th>Starting grade</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Light e-commerce, under ~65 lb gross, short transit</td><td>32 ECT single wall</td><td>Standard carrier grade; lowest cost that clears the rule</td></tr>
+        <tr><td>Heavier single parcel, up to ~95 lb gross</td><td>44 ECT single wall</td><td>275# carrier equivalent; stronger liners and higher BCT</td></tr>
+        <tr><td>Between the two, or modest pallet stacking</td><td>40 ECT single wall</td><td>Intermediate strength without jumping to double wall</td></tr>
+        <tr><td>Over ~100 lb, long storage, export or high humidity</td><td>48 ECT / 51 ECT double wall</td><td>Two flute layers give far higher BCT and damage tolerance</td></tr>
+        <tr><td>Rough courier handling with sharp or protruding contents</td><td>Consider burst rating too</td><td>ECT does not measure puncture; add a minimum burst clause</td></tr>
+      </tbody>
+    </table>
+    <p>Over-specifying is a real cost: moving from single wall to double wall can add roughly a third to board cost and increases carton weight and dimensional freight. Under-specifying costs far more in crushed goods. If your shipment sits in a humid warehouse or crosses an ocean, say so in the inquiry — see <a href="single-wall-vs-double-wall.html">single-wall vs double-wall board</a> and <a href="top-10-heavy-duty-corrugated-box-manufacturers.html">heavy-duty box constructions</a> for the next step up.</p>
+
+    <h2>ECT vs Burst Strength: When One Number Is Not Enough</h2>
+    <p>The carrier tables call 32 ECT and 200# burst "equivalent". That means a carrier will accept either at the same 65 lb gross weight limit — not that the two boards behave identically in your supply chain.</p>
+    <p>A 200# burst specification constrains the minimum basis weight of the liner papers. A 32 ECT specification constrains only the finished board's edgewise compression, so a corrugator can hit 32 ECT with lighter, higher-strength liners. That is efficient for stacking and usually cheaper, but the same board can be more vulnerable to a forklift tine or a sharp corner from inside. Conversely, a high-burst board with modest ECT can resist puncture yet collapse in a stack.</p>
+    <ul>
+      <li><strong>Palletised and stored → specify ECT</strong> (and confirm BCT if the stack is demanding).</li>
+      <li><strong>Single-parcel courier, rough handling, sharp contents → specify burst, or both.</strong></li>
+      <li><strong>Export or unknown handling → specify ECT plus a minimum burst figure</strong>, and confirm with a physical test.</li>
+    </ul>
+    <p>Always read the actual certificate: a box carries either an ECT rating or a burst rating, not both, even though the equivalence table links them. Our <a href="wholesale-corrugated-boxes.html">wholesale guide</a> and <a href="custom-corrugated-box-manufacturer.html">supplier verification checklist</a> list the other lines a complete specification should carry.</p>
+
+    <h2>Common Mistakes When Specifying ECT</h2>
+    <figure style="margin:16px 0 8px"><img src="assets/img/ect-humidity.webp" alt="Stacked corrugated cartons in a humid warehouse with a wall hygrometer" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <ul>
+      <li><strong>Treating ECT as a weight limit.</strong> 32 ECT is pounds per inch of board edge, not 32 lb of contents, and the 65 lb carrier figure applies to one carton's gross weight — not to a pallet stack.</li>
+      <li><strong>Ignoring humidity.</strong> Samples are tested at 50 % RH; at around 85 % RH corrugated can lose roughly half its compression strength. A 32 ECT carton in a cold store or a container crossing the tropics behaves much weaker than the certificate suggests.</li>
+      <li><strong>Specifying ECT without box size.</strong> ECT is only the input. Without L × W × H and board caliper, no supplier can tell you whether the stack survives — start with <a href="measure-corrugated-box.html">how to measure a corrugated box</a>.</li>
+      <li><strong>Forgetting cutouts and print.</strong> Handholes, windows and heavy litho-lamination all reduce real BCT below what ECT predicts; see <a href="die-cut-corrugated-boxes.html">die-cut corrugated boxes</a>.</li>
+      <li><strong>Mixing up lb/in and kN/m.</strong> Writing "32 kN/m" when you mean 32 ECT specifies a triple-wall-grade board nearly six times stronger. Always include the unit.</li>
+      <li><strong>Assuming carrier equivalence means identical board.</strong> Rule 41 / Item 222 equivalency is a shipping acceptance rule, not a material specification.</li>
+    </ul>
+
+    <div class="inquiry-cta">
+      <div><h3>Send your spec for a quick sanity check</h3><p>ECT grade, inside dimensions, filled weight and stack height are enough for us to tell you whether the grade fits the job — or where you are paying for strength you do not use. Factory-direct quotes at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Review My Spec &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>What does 32 ECT mean on a box?</summary><p>32 ECT means the corrugated board resisted at least 32 pounds-force per linear inch of edge when a strip was compressed on its edge with the flutes vertical. In metric units that is about 5.6 kN/m. It is a minimum board strength, printed on the Box Maker's Certificate on a bottom flap, and under US carrier rules it pairs with 200-pound burst test for a maximum box-and-contents weight of 65 lb on single-wall board.</p></details>
+      <details><summary>What is the difference between 32 ECT and 44 ECT?</summary><p>Both are single-wall ratings; 44 ECT is a stronger board (44 lb/in or 7.7 kN/m versus 32 lb/in or 5.6 kN/m), usually made with heavier liners or a taller flute. Under Rule 41 / Item 222, 32 ECT is the carrier equivalent of 200# burst with a 65 lb box-and-contents limit, while 44 ECT equals 275# burst with a 95 lb limit. On the same box size, the simplified McKee formula predicts roughly 37 percent more top-to-bottom compression strength.</p></details>
+      <details><summary>Where does 40 ECT fit in the chart?</summary><p>40 ECT (40 lb/in, about 7.0 kN/m) is a common commercial single-wall grade between 32 and 44 ECT, used when a carton is heavier than a standard 32 ECT shipment does not quite cover but a full 44 ECT jump is unnecessary. It is not one of the classic Rule 41 / Item 222 burst equivalencies, so always specify the minimum ECT value and the box size on the purchase order rather than relying on a carrier equivalence label.</p></details>
+      <details><summary>How do you convert ECT from lb/in to kN/m?</summary><p>Multiply lb/in by 0.175 to get kN/m, or divide kN/m by 5.71 to get lb/in. So 32 ECT ≈ 5.6 kN/m, 40 ECT ≈ 7.0 kN/m, 44 ECT ≈ 7.7 kN/m, and 48 ECT ≈ 8.4 kN/m.</p></details>
+      <details><summary>Is 32 ECT the same as 200# test?</summary><p>Not physically. They are listed as equivalent in the US carrier rules (Rule 41 for rail, Item 222 for truck) for the same 65 lb box-and-contents limit on single-wall board. But 200# burst measures resistance to rupture under hydraulic pressure and imposes minimum liner basis weights, while 32 ECT measures edgewise compression of the finished board. A board plant can reach 32 ECT with lighter liners than a 200# burst board requires, so the puncture resistance can differ.</p></details>
+      <details><summary>Does a higher ECT always mean a stronger box?</summary><p>For stacking, yes as a starting point, but ECT is a board property, not a box property. The finished box's compression strength (BCT) also depends on the board caliper and the box perimeter through the McKee formula, and is reduced by humidity, long storage, handholes, print coverage and poor stacking. A 44 ECT board made into a small box can out-stack a 40 ECT board made into a much wider one, and neither ECT number alone predicts a safe working load.</p></details>
+      <details><summary>What ECT do I need for a 50 lb product?</summary><p>Do not pick a grade from product weight alone. Under carrier rules a 32 ECT single-wall carton is rated to 65 lb of box and contents, so 50 lb is within that limit for a single parcel. If cartons are palletised and stacked, calculate the load on the bottom box from the stack height, estimate BCT with the McKee formula, and apply derating factors for time, humidity and stacking pattern plus a safety factor of 3 to 5. Step up to 40 or 44 ECT or double wall if the derated BCT is too low.</p></details>
+      <details><summary>Which standards define the ECT test?</summary><p>TAPPI T 811 is the North American method and ISO 3037 is the international one; IS 7063 / GB/T 6546 are used in India and China respectively. Samples are conditioned at 23 °C and 50 percent relative humidity, stood on edge with the flutes vertical between compression platens, and loaded until buckling. Peak force divided by specimen width gives the ECT value in lb/in or kN/m.</p></details>
+    </div>
+
+    <h2>Explore the Topic Cluster</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">More guides from Corruva's packaging library:</p>
+    <ul style="font-size:.9rem;line-height:1.9;columns:2;column-gap:32px">
+      <li><a href="ect-vs-bct.html">ECT vs BCT: which rating predicts stacking</a></li>
+      <li><a href="mckee-formula.html">McKee formula: box compression strength</a></li>
+      <li><a href="types-of-flutes-in-corrugated-boxes.html">types of flutes in corrugated boxes</a></li>
+      <li><a href="single-wall-vs-double-wall.html">single-wall vs double-wall board explained</a></li>
+      <li><a href="measure-corrugated-box.html">how to measure a corrugated box</a></li>
+      <li><a href="custom-shipping-boxes.html">custom shipping boxes: grades and specifications</a></li>
+      <li><a href="corrugated-box-moq-guide.html">why MOQ starts at 5,000 pieces</a></li>
+      <li><a href="wholesale-corrugated-boxes.html">wholesale corrugated boxes: bulk pricing and MOQ</a></li>
+      <li><a href="die-cut-corrugated-boxes.html">die-cut corrugated boxes: styles, tooling and cost</a></li>
+      <li><a href="custom-corrugated-box-manufacturer.html">how to verify a custom box manufacturer</a></li>
+      <li><a href="corrugated-printing.html">corrugated printing: methods, costs and how to choose</a></li>
+      <li><a href="top-10-heavy-duty-corrugated-box-manufacturers.html">Top 10 heavy-duty corrugated box manufacturers</a></li>
+    </ul>
+
+    <h2>Get an ECT Recommendation With the Maths Shown</h2>
+    <p>Send your ECT grade or current box certificate along with inside dimensions, filled weight, stack height and destination. If you want a factory-direct quote to put beside the others, <a href="../contact.html">contact Corruva</a> — we'll show the McKee estimate, every derating factor we used, and confirm the finished construction with a physical compression test before production at MOQ 5,000.</p>
+   </div>
+
+   <aside class="author-panel" aria-label="About the author">
+      <div class="author-cover"></div>
+      <div class="author-body">
+        <img class="author-avatar" src="assets/img/melody-avatar-v3.webp" alt="Melody, Senior Packaging Consultant at Corruva">
+        <div class="author-name">Melody</div>
+        <div class="author-role">Senior Packaging Consultant · Corruva</div>
+        <div class="author-bio">
+          <p>Hi, I'm Melody, senior packaging consultant at Corruva. With 18+ years in corrugated packaging, I keep things straightforward: honest MOQ, realistic lead times, clear quotes, and a physical sample before every production run. I check the details that matter — from flute grade to export packing — and stay with you from inquiry to delivery.</p>
+        </div>
+        <div class="author-qr">
+          <img src="assets/qr/wechat-qr.webp" alt="WeChat QR code for Corruva sales">
+          <img src="assets/qr/whatsapp-qr.webp" alt="WhatsApp QR code for Corruva sales">
+        </div>
+        <a class="btn btn-primary" style="width:100%;margin-top:14px" href="mailto:bpf2000@foxmail.com">Email Melody</a>
+        <a class="btn btn-outline" style="width:100%;margin-top:8px" href="https://wa.me/8615099817100" target="_blank" rel="noopener">WhatsApp Melody</a>
+      </div>
+   </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand-name">CORRUVA</div><p>Professional corrugated box manufacturer. Factory-direct custom shipping boxes, mailer boxes and industrial packaging. MOQ 5,000 pcs.</p></div>
+    <div><h4>Explore</h4><a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html">Blog</a></div>
+    <div><h4>Contact</h4><p>Building 26, No. 19 Linle Road, LongGang District, Shenzhen, Guangdong 518116, China</p><p>bpf2000@foxmail.com<br>+86 15099817100</p></div>
+    <div><h4>Get a Quote</h4><p>Send your box size, quantity and artwork for a factory quote.</p><a href="../contact.html" class="btn btn-primary">Contact Us</a></div>
+  </div>
+    <div class="footer-contact-qr">
+      <div class="fcqr-intro">
+        <h3>Scan to Reach Us</h3>
+        <p>Add us on WhatsApp or WeChat for a fast quote. Send your box size, quantity and artwork — we reply within one business day.</p>
+        <p class="fcqr-mail">Email: <a href="mailto:bpf2000@foxmail.com">bpf2000@foxmail.com</a><br>Mobile / WhatsApp / WeChat: <a href="tel:+8615099817100">+86 15099817100</a></p>
+      </div>
+      <div class="fcqr-item"><img src="assets/qr/wechat-qr.webp" alt="Scan to add Corruva on WeChat" loading="lazy" decoding="async"><b>WeChat</b><span>Scan to chat</span></div>
+      <div class="fcqr-item"><img src="assets/qr/whatsapp-qr.webp" alt="Scan to message Corruva on WhatsApp" loading="lazy" decoding="async"><b>WhatsApp</b><span>Scan to message</span></div>
+    </div>
+  <div class="container footer-bottom">© 2026 Corruva. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+<div class="side-contact" aria-label="Quick contact options">
+  <a class="sc-btn sc-whatsapp" href="https://wa.me/8615099817100" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.83 3 3 8.82 3 16.02c0 2.3.6 4.55 1.74 6.53L3 29l6.6-1.72a12.9 12.9 0 0 0 6.44 1.64h.01c7.2 0 13.05-5.82 13.05-12.9C29.1 8.82 23.25 3 16.04 3Zm0 23.4a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-3.92 1.02 1.05-3.82-.25-.4a10.72 10.72 0 0 1-1.65-5.72c0-5.94 4.84-10.77 10.78-10.77a10.7 10.7 0 0 1 10.77 10.77c0 5.94-4.83 10.75-10.93 10.75Zm5.9-8.05c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.85 1.05-1.04 1.27-.19.22-.38.25-.7.08-.32-.16-1.36-.5-2.58-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.06-.4-.03-.57-.08-.16-.74-1.78-1.01-2.43-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.15 1.12-1.15 2.74s1.18 3.18 1.35 3.4c.16.22 2.32 3.54 5.63 4.96.79.34 1.4.54 1.88.69.79.25 1.51.22 2.08.13.63-.1 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.3-.22-.62-.38Z"/></svg>
+  </a>
+  <div class="sc-wechat-wrap">
+    <button class="sc-btn sc-wechat" aria-label="WeChat QR code" title="WeChat — scan to add">
+      <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.2 4C6.7 4 2.3 7.7 2.3 12.3c0 2.6 1.4 4.9 3.7 6.4l-.9 2.9 3.3-1.6c1.1.3 2.3.5 3.5.5h.5a7.3 7.3 0 0 1-.2-1.8c0-4.4 4-7.9 9-7.9h.6C20.9 7 17 4 12.2 4ZM8.6 10.6a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm7.2 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm5.1 2.6c-4.4 0-8 3-8 6.8 0 3.7 3.6 6.7 8 6.7.9 0 1.8-.1 2.7-.4l2.6 1.3-.7-2.3c1.7-1.2 2.8-3.2 2.8-5.3 0-3.8-3.2-6.8-7.4-6.8Zm-2.7 4.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5.3 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
+    </button>
+    <div class="sc-popover"><img src="assets/qr/wechat-qr.webp" alt="WeChat QR code"><span>Scan to add us on WeChat</span></div>
+  </div>
+  <a class="sc-btn sc-email" href="mailto:bpf2000@foxmail.com" aria-label="Email us" title="Email bpf2000@foxmail.com">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 7h24c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V9c0-1.1.9-2 2-2Zm12 10.1L4.4 9.3V23h23.2V9.3L16 17.1Zm0-2.8 11.2-7.3H4.8L16 14.3Z"/></svg>
+  </a>
+  <button class="sc-btn sc-top" id="scBackToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16 6 4 18l2.1 2.1L16 10.2l9.9 9.9L28 18 16 6Z"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('scBackToTop');
+  if(btn){
+    btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+    var onScroll=function(){ if(window.scrollY>400){btn.classList.add('show');}else{btn.classList.remove('show');} };
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  }
+})();
+</script>
+</body>
+</html>
