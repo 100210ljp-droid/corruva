@@ -51,3 +51,4 @@
 - [ ] https://corruva.com/blog/single-wall-vs-double-wall-weight-capacity — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fsingle-wall-vs-double-wall-weight-capacity)
 - [ ] https://corruva.com/blog/corrugated-box-size-chart — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcorrugated-box-size-chart)
 - [x] https://corruva.com/blog/how-to-choose-the-right-flute — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-to-choose-the-right-flute)
+- [ ] https://corruva.com/blog/how-much-weight-can-a-corrugated-box-hold — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-much-weight-can-a-corrugated-box-hold)
