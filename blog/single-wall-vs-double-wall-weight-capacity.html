@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Single Wall vs Double Wall: Weight Capacity by Board Grade (2026) | Corruva</title>
+<meta name="description" content="Single wall vs double wall weight capacity by board grade: full ECT and burst chart with carrier gross weight limits, dimensions, McKee stacking calculations, derating and worked pallet examples. By Melody, Corruva.">
+<link rel="canonical" href="https://corruva.com/blog/single-wall-vs-double-wall-weight-capacity.html">
+<meta property="og:title" content="Single Wall vs Double Wall: Weight Capacity by Board Grade (2026) | Corruva">
+<meta property="og:description" content="Compare single-wall and double-wall corrugated weight capacity grade by grade: carrier gross limits, ECT, burst, size limits, and real stacked load after derating.">
+<meta property="og:image" content="https://corruva.com/blog/assets/img/wcw-board-cutaway.webp">
+<meta property="og:url" content="https://corruva.com/blog/single-wall-vs-double-wall-weight-capacity.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Single Wall vs Double Wall: Weight Capacity by Board Grade","description":"A B2B engineering and buying guide to corrugated weight capacity by board grade. Covers the complete Rule 41 / Item 222 single-wall and double-wall ECT and burst tables, the difference between carrier gross weight limits and stacked load, typical board calipers, McKee formula worked examples for every grade, derating for time and humidity, a worked pallet stacking example, grade selection and specification mistakes.","author":{"@type":"Person","name":"Melody","jobTitle":"Senior Packaging Consultant","worksFor":{"@type":"Organization","name":"Corruva"}},"publisher":{"@type":"Organization","name":"Corruva"},"datePublished":"2026-12-23","dateModified":"2026-12-23","mainEntityOfPage":"https://corruva.com/blog/single-wall-vs-double-wall-weight-capacity.html","image":"https://corruva.com/blog/assets/img/wcw-board-cutaway.webp"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://corruva.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://corruva.com/blog/"},{"@type":"ListItem","position":3,"name":"Single Wall vs Double Wall: Weight Capacity by Board Grade"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much weight can a single-wall corrugated box hold?","acceptedAnswer":{"@type":"Answer","text":"Under US carrier rules (Rule 41 / Item 222), single-wall grades run from 23 ECT at 20 lb of box and contents up to 55 ECT at 120 lb. The three most common commercial grades are 32 ECT (200# burst, 65 lb max gross, 75 in max L+W+H), 40 ECT (250# burst, 80 lb, 85 in) and 44 ECT (275# burst, 95 lb, 95 in). Those are carrier acceptance ceilings for one carton, not stacking loads."}},
+{"@type":"Question","name":"How much weight can a double-wall corrugated box hold?","acceptedAnswer":{"@type":"Answer","text":"Double-wall carrier grades run from 42 ECT (200# burst, 80 lb box and contents, 85 in max outside dimensions) through 48 ECT (100 lb), 51 ECT (120 lb), 61 ECT (140 lb), 71 ECT (160 lb) and 82 ECT (180 lb). For stacked pallets, the safe load on the bottom box is normally much lower than the carrier gross limit and must be calculated from BCT with derating."}},
+{"@type":"Question","name":"Is 44 ECT single wall stronger than 42 ECT double wall?","acceptedAnswer":{"@type":"Answer","text":"No, not in finished-box stacking strength. Although 44 ECT is a higher edge crush value, double-wall board is much thicker (roughly 0.281 in for BC versus 0.156 in for single-wall C). On the same 16 x 12 x 12 in box, the simplified McKee formula predicts about 763 lb lab BCT for 44 ECT single wall versus about 978 lb for 42 ECT double wall — roughly 28 percent more. ECT is a per-inch board value, so it cannot be compared across wall counts without caliper."}},
+{"@type":"Question","name":"What is the difference between weight limit and stacking capacity?","acceptedAnswer":{"@type":"Answer","text":"The weight printed on a Box Maker's Certificate (for example 65 lb on a 32 ECT carton) is the maximum gross weight of box plus contents that a carrier will accept for one carton. Stacking capacity is the top-to-bottom load the bottom carton can survive in a warehouse or container. Because of sustained load, humidity and stacking pattern, the safe stacked load on the bottom box is often only 40 to 80 percent of the carrier gross limit."}},
+{"@type":"Question","name":"When should I move from single wall to double wall?","acceptedAnswer":{"@type":"Answer","text":"Move to double wall when a single carton exceeds roughly 95 lb gross, when outside dimensions L+W+H exceed 95 in, when boxes are palletised more than two or three layers high, when transit is by sea or LTL, or when contents are dense, sharp-edged or high-value. The extra flute layer adds caliper and a second load path, raising finished-box compression strength substantially for a given ECT."}},
+{"@type":"Question","name":"Does double wall always weigh more than single wall?","acceptedAnswer":{"@type":"Answer","text":"Yes, for the same board area and flute family, because double wall has five paper layers instead of three — typically 30 to 40 percent more paper weight. But switching to double wall can sometimes allow a lower ECT grade or a smaller number of layers, so always compare total carton weight and delivered cost rather than board weight alone."}},
+{"@type":"Question","name":"How do I calculate how many boxes I can stack?","acceptedAnswer":{"@type":"Answer","text":"Estimate box compression strength with BCT = 5.87 x ECT x sqrt(caliper x perimeter), where perimeter is 2 x (length + width) in inches. Multiply BCT by derating factors for storage duration, humidity and stacking pattern, divide by a safety factor of 3 to 5, and compare the result with (boxes in a column - 1) x filled weight per box. Confirm with a physical compression test on finished samples (ASTM D642 or TAPPI T 804)."}},
+{"@type":"Question","name":"Why does 40 ECT appear in some weight charts and not others?","acceptedAnswer":{"@type":"Answer","text":"40 ECT is a genuine grade in the full Rule 41 / Item 222 Table B, paired with 250# burst, 80 lb maximum box and contents, and 85 in maximum outside dimensions. Many shortened commercial charts list only 32 and 44 ECT for single wall and skip 40 ECT, so always specify the exact minimum ECT, wall structure and box dimensions on the purchase order."}}
+]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span><span class="brand-name">CORRUVA</span><span class="brand-tag">Corrugated Packaging Manufacturer</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav">
+      <a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html" class="active">Blog</a><a href="../contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / Single Wall vs Double Wall: Weight Capacity by Board Grade</div>
+
+<section class="section-sm">
+  <div class="container blog-layout">
+   <div class="article">
+    <span class="eyebrow">Board Grades · Weight Capacity · 2026</span>
+    <h1>Single Wall vs Double Wall: Weight Capacity by Board Grade</h1>
+    <div class="meta">By Melody, Senior Packaging Consultant · December 23, 2026 · 14 min read</div>
+    <p class="lead"><strong>Single-wall corrugated board is rated by carriers from 20 lb to 120 lb of box-and-contents gross weight (23–55 ECT); double-wall runs from 80 lb to 180 lb (42–82 ECT).</strong> Those are single-carton acceptance limits, not how much a bottom box can carry in a pallet stack. The grade chart, the McKee stacking maths and a worked pallet example below give you both numbers — so you can choose the wall and ECT from the load your boxes actually see.</p>
+    <img src="assets/img/wcw-board-cutaway.webp" alt="Side-by-side cut edges of single-wall corrugated board with three paper layers and thicker double-wall board with five layers" loading="lazy" decoding="async">
+
+    <div class="inquiry-cta">
+      <div><h3>Need the right grade for your load?</h3><p>Send your inside box size, filled weight, tiers per pallet and shipping mode. We'll calculate the board grade with every derating factor shown, and quote factory-direct at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Get My Grade &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <h2>Quick Answer: Two Different "Weight Capacities"</h2>
+    <p>When buyers ask how much weight a single-wall or double-wall box holds, they usually mean one of two different numbers. Keeping them separate is the whole trick to specifying board correctly:</p>
+    <ul>
+      <li><strong>Carrier gross weight limit</strong> — the maximum weight of <em>box plus contents</em> for one carton, set by the US freight rules (Rail Rule 41 and Motor Freight Item 222) and printed on the Box Maker's Certificate. It also comes with a maximum outside dimension (L + W + H).</li>
+      <li><strong>Stacking load capacity</strong> — the top-to-bottom load the <em>bottom carton</em> in a column carries before its side walls buckle. This comes from the finished box compression strength (BCT), adjusted for time, humidity and stacking pattern, with a safety factor.</li>
+    </ul>
+    <p>A 32 ECT single-wall carton can legally ship a 65 lb parcel, yet on a 30-day, 80 % relative humidity pallet stack a 16 × 12 × 12 in carton of that grade should only carry about <strong>50 lb on the bottom box</strong>. Conversely, a 48 ECT double-wall carton rated to 100 lb gross may safely carry around 100 lb on the bottom box in that same stack — but that agreement is a coincidence of size and conditions, not a rule.</p>
+    <table>
+      <thead><tr><th>Question</th><th>Number to use</th><th>Where to find it</th></tr></thead>
+      <tbody>
+        <tr><td>Will a carrier accept this one filled carton?</td><td>Max gross weight + max L + W + H</td><td>Rule 41 / Item 222 grade table, Box Maker's Certificate</td></tr>
+        <tr><td>Will the bottom box survive the pallet stack?</td><td>Derated BCT ÷ safety factor</td><td>McKee estimate + physical compression test</td></tr>
+        <tr><td>Will the contents punch through the face or sides?</td><td>Burst (Mullen) or puncture resistance</td><td>Burst grade or TAPPI T 810 / ISO 2759 test</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Full Weight Capacity Chart by Board Grade</h2>
+    <p>These are the complete single-wall and double-wall ECT grades from <strong>Table B of Rule 41 / Item 222</strong>, paired with their burst equivalents from Table A, maximum gross weight of box and contents, and maximum outside dimensions (length + width + height). Metric ECT values are converted at 1 lb/in = 0.175 kN/m.</p>
+    <table>
+      <thead><tr><th>Wall</th><th>Min. ECT (lb/in)</th><th>ECT (kN/m)</th><th>Burst equivalent</th><th>Max box + contents</th><th>Max L + W + H</th></tr></thead>
+      <tbody>
+        <tr><td>Single wall</td><td>23 ECT</td><td>≈ 4.0</td><td>125# burst</td><td>20 lb (9 kg)</td><td>40 in</td></tr>
+        <tr><td>Single wall</td><td>26 ECT</td><td>≈ 4.6</td><td>150# burst</td><td>35 lb (16 kg)</td><td>50 in</td></tr>
+        <tr><td>Single wall</td><td>29 ECT</td><td>≈ 5.1</td><td>175# burst</td><td>50 lb (23 kg)</td><td>60 in</td></tr>
+        <tr><td><strong>Single wall</strong></td><td><strong>32 ECT</strong></td><td>≈ 5.6</td><td>200# burst</td><td><strong>65 lb (29 kg)</strong></td><td>75 in</td></tr>
+        <tr><td><strong>Single wall</strong></td><td><strong>40 ECT</strong></td><td>≈ 7.0</td><td>250# burst</td><td><strong>80 lb (36 kg)</strong></td><td>85 in</td></tr>
+        <tr><td><strong>Single wall</strong></td><td><strong>44 ECT</strong></td><td>≈ 7.7</td><td>275# burst</td><td><strong>95 lb (43 kg)</strong></td><td>95 in</td></tr>
+        <tr><td>Single wall</td><td>55 ECT</td><td>≈ 9.6</td><td>350# burst</td><td>120 lb (54 kg)</td><td>105 in</td></tr>
+        <tr><td><strong>Double wall</strong></td><td><strong>42 ECT</strong></td><td>≈ 7.4</td><td>200# burst</td><td><strong>80 lb (36 kg)</strong></td><td>85 in</td></tr>
+        <tr><td><strong>Double wall</strong></td><td><strong>48 ECT</strong></td><td>≈ 8.4</td><td>275# burst</td><td><strong>100 lb (45 kg)</strong></td><td>95 in</td></tr>
+        <tr><td><strong>Double wall</strong></td><td><strong>51 ECT</strong></td><td>≈ 8.9</td><td>350# burst</td><td><strong>120 lb (54 kg)</strong></td><td>105 in</td></tr>
+        <tr><td>Double wall</td><td>61 ECT</td><td>≈ 10.7</td><td>400# burst</td><td>140 lb (64 kg)</td><td>110 in</td></tr>
+        <tr><td>Double wall</td><td>71 ECT</td><td>≈ 12.4</td><td>500# burst</td><td>160 lb (73 kg)</td><td>115 in</td></tr>
+        <tr><td>Double wall</td><td>82 ECT</td><td>≈ 14.4</td><td>600# burst</td><td>180 lb (82 kg)</td><td>120 in</td></tr>
+      </tbody>
+    </table>
+    <p>Three details are easy to miss here. First, <strong>40 ECT is a real carrier grade</strong> (250# burst, 80 lb, 85 in) even though many shortened charts skip straight from 32 to 44. Second, <strong>the dimension ceiling matters as much as the weight ceiling</strong>: a 30 × 24 × 24 in carton measures 78 in L + W + H, so it just clears 32 ECT (75 in) only if you shrink it by 3 in — otherwise 40 ECT or higher is required. Third, <strong>a double-wall grade often starts where a single-wall grade ends</strong>: 42 ECT double wall and 40 ECT single wall both carry an 80 lb carrier limit, but they are not equally strong in a stack. For the metric conversions and the burst-versus-ECT background, see our <a href="ect-rating-chart.html">ECT rating chart</a>.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/wcw-ect-tester.webp" alt="A narrow strip of corrugated board standing on edge with flutes vertical between the platens of an edge crush tester" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+
+    <h2>What ECT Actually Measures — and Why It Is Not a Weight Limit</h2>
+    <p>ECT (Edge Crush Test, TAPPI T 811 / ISO 3037) crushes a narrow board strip standing on its edge with the flutes vertical. The peak force divided by strip width gives lb/in (or kN/m). It measures how well the board resists compression <em>per inch of edge</em> — not pounds of contents.</p>
+    <p>The test is run on conditioned samples at 23 °C and 50 % relative humidity. Burst grades in Table A additionally impose a minimum combined basis weight of the liner papers, whereas ECT grades allow any liner and medium combination that reaches the required edge crush value. That is why two boards with the same ECT can differ in puncture resistance, and why a burst specification is worth adding when contents are sharp.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/wcw-box-compression.webp" alt="A sealed corrugated shipping box under top-down load between the platens of a box compression tester" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>What a warehouse cares about is the <strong>Box Compression Test (BCT)</strong> — the total top-to-bottom force the finished carton carries before its panels buckle. The bridge from board grade to box strength is the simplified McKee formula:</p>
+    <p style="font-size:1.05rem;text-align:center;background:var(--paper-2);padding:14px;border-radius:10px"><strong>BCT (lbf) = 5.87 × ECT (lb/in) × √(caliper (in) × perimeter (in))</strong></p>
+    <p>Perimeter is 2 × (length + width) around the base. Box height is not in the formula; caliper and perimeter are. This is the key reason a single-wall and a double-wall board cannot be compared by ECT alone — we cover the derivation and limits in our <a href="mckee-formula.html">McKee formula guide</a>, and the underlying ratings in <a href="ect-vs-bct.html">ECT vs BCT</a>.</p>
+
+    <h2>Stacking Capacity by Grade: Single Wall vs Double Wall</h2>
+    <p>To put real numbers on both walls, take one carton size — <strong>16 × 12 × 12 in internal, regular slotted carton</strong> — with a base perimeter of 2 × (16 + 12) = 56 in. Use typical combined-board calipers: <strong>0.156 in for single-wall C flute</strong> and <strong>0.281 in for double-wall BC flute</strong>. That gives √0.156 × 56 = 2.96 and √0.281 × 56 = 3.97. Plugging every grade through McKee, then applying the standard derating stack (0.60 for 30 days under load, 0.68 at 80 % RH, 0.88 for aligned column stacking = 0.359 combined) and a safety factor of 4, produces the safe bottom-box load:</p>
+    <table>
+      <thead><tr><th>Wall &amp; grade</th><th>Carrier max gross</th><th>Lab BCT (McKee)</th><th>Derated BCT (30 d, 80 % RH)</th><th>Safe bottom-box load (SF 4)</th></tr></thead>
+      <tbody>
+        <tr><td>Single wall · 29 ECT</td><td>50 lb</td><td>≈ 503 lb</td><td>≈ 181 lb</td><td>≈ 45 lb (20 kg)</td></tr>
+        <tr><td>Single wall · 32 ECT</td><td>65 lb</td><td>≈ 555 lb</td><td>≈ 199 lb</td><td><strong>≈ 50 lb (23 kg)</strong></td></tr>
+        <tr><td>Single wall · 40 ECT</td><td>80 lb</td><td>≈ 694 lb</td><td>≈ 249 lb</td><td><strong>≈ 62 lb (28 kg)</strong></td></tr>
+        <tr><td>Single wall · 44 ECT</td><td>95 lb</td><td>≈ 763 lb</td><td>≈ 274 lb</td><td><strong>≈ 68 lb (31 kg)</strong></td></tr>
+        <tr><td>Single wall · 55 ECT</td><td>120 lb</td><td>≈ 954 lb</td><td>≈ 343 lb</td><td>≈ 86 lb (39 kg)</td></tr>
+        <tr><td>Double wall · 42 ECT</td><td>80 lb</td><td>≈ 978 lb</td><td>≈ 351 lb</td><td><strong>≈ 88 lb (40 kg)</strong></td></tr>
+        <tr><td>Double wall · 48 ECT</td><td>100 lb</td><td>≈ 1,118 lb</td><td>≈ 401 lb</td><td><strong>≈ 100 lb (45 kg)</strong></td></tr>
+        <tr><td>Double wall · 51 ECT</td><td>120 lb</td><td>≈ 1,188 lb</td><td>≈ 426 lb</td><td><strong>≈ 107 lb (48 kg)</strong></td></tr>
+        <tr><td>Double wall · 61 ECT</td><td>140 lb</td><td>≈ 1,420 lb</td><td>≈ 510 lb</td><td>≈ 128 lb (58 kg)</td></tr>
+        <tr><td>Double wall · 71 ECT</td><td>160 lb</td><td>≈ 1,653 lb</td><td>≈ 594 lb</td><td>≈ 148 lb (67 kg)</td></tr>
+        <tr><td>Double wall · 82 ECT</td><td>180 lb</td><td>≈ 1,909 lb</td><td>≈ 686 lb</td><td>≈ 171 lb (78 kg)</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.82rem;color:var(--ink-soft)">Estimates from the simplified McKee formula using typical calipers (single-wall C ≈ 0.156 in, double-wall BC ≈ 0.281 in) and Fibre Box Handbook derating factors. They are screening values, not certified test results — validate the final construction with a physical BCT on finished boxes (ASTM D642 / TAPPI T 804).</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/wcw-engineering-desk.webp" alt="Corrugated board swatches, a steel caliper, ruler, calculator and notebook on a packaging engineering desk" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>Look at the crossover: <strong>44 ECT single wall (763 lb lab BCT) is weaker than 42 ECT double wall (978 lb) even though its ECT is two points higher</strong>. In fact even a 55 ECT single-wall board (954 lb) does not beat that 42 ECT double-wall board on this box size. Caliper sits under the square root in McKee, and the second flute layer nearly doubles it — so wall structure changes the whole curve, not just the ECT number.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Compare single wall and double wall on your exact size</h3><p>Perimeter changes the answer. Send your internal L × W × H, filled weight and pallet pattern; we'll return a grade-by-grade BCT comparison with our recommended wall and a sample before production at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Compare My Box &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>Worked Example: How Many Boxes Can You Stack?</h2>
+    <p>Keep the same 16 × 12 × 12 in carton and fill it to <strong>20 lb gross</strong>. On a pallet stacked <strong>8 tiers high</strong>, the bottom box carries the weight of the seven boxes above it: <strong>7 × 20 = 140 lb</strong>. Using the conservative 30-day / 80 % RH / aligned stack derating from above:</p>
+    <table>
+      <thead><tr><th>Grade</th><th>Safe bottom-box load</th><th>8 tiers (140 lb)</th><th>5 tiers (80 lb)</th></tr></thead>
+      <tbody>
+        <tr><td>32 ECT single wall</td><td>≈ 50 lb</td><td>Fails</td><td>Fails</td></tr>
+        <tr><td>44 ECT single wall</td><td>≈ 68 lb</td><td>Fails</td><td>Fails</td></tr>
+        <tr><td>55 ECT single wall</td><td>≈ 86 lb</td><td>Fails</td><td>Marginal (close to limit)</td></tr>
+        <tr><td>42 ECT double wall</td><td>≈ 88 lb</td><td>Fails</td><td>Passes</td></tr>
+        <tr><td>48 ECT double wall</td><td>≈ 100 lb</td><td>Fails</td><td>Passes</td></tr>
+        <tr><td>61 ECT double wall</td><td>≈ 128 lb</td><td>Fails</td><td>Passes</td></tr>
+        <tr><td>71 ECT double wall</td><td>≈ 148 lb</td><td>Passes</td><td>Passes</td></tr>
+      </tbody>
+    </table>
+    <p>Notice the two ways to solve the same problem. You can buy your way up to <strong>71 ECT double wall</strong> and keep all 8 tiers, or you can <strong>cap the stack at 5 tiers</strong> and use 42 ECT double wall. If your warehouse can live with 5 tiers, capping the stack is usually much cheaper than the heaviest board — and note that every one of these grades comfortably passes the 20 lb carrier gross limit. The carrier table alone would never have told you which stack survives.</p>
+    <figure style="margin:16px 0 8px"><img src="assets/img/wcw-pallet-stack.webp" alt="Uniform double-wall corrugated cartons stacked in aligned columns on a wooden pallet" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <p>Conditions can swing the answer just as much as grade. If the same 8-tier stack sits in a <strong>controlled 50 % RH warehouse for 30 days</strong> (derating 0.60 × 0.88 = 0.528 instead of 0.359), the safe bottom-box load becomes ≈ 0.132 × lab BCT: 44 ECT single wall ≈ 101 lb (still short), <strong>48 ECT double wall ≈ 148 lb (passes)</strong>, and 51 ECT double wall ≈ 157 lb (passes with more margin). Ask about destination humidity before locking a grade; see <a href="measure-corrugated-box.html">how to measure a corrugated box</a> to make sure the perimeter you plug into McKee is the right one.</p>
+
+    <h2>Typical Caliper by Flute and Wall</h2>
+    <p>Caliper is the measured combined-board thickness (TAPPI T 551 / ISO 3034), not a nominal flute height. Ask your supplier for the measured value because it enters the McKee square root directly, and because double-wall combinations vary widely.</p>
+    <table>
+      <thead><tr><th>Construction</th><th>Flute combination</th><th>Paper layers</th><th>Typical caliper</th><th>Typical use</th></tr></thead>
+      <tbody>
+        <tr><td>Single wall</td><td>E flute</td><td>3</td><td>≈ 0.090 in (2.3 mm)</td><td>Retail cartons, mailers</td></tr>
+        <tr><td>Single wall</td><td>B flute</td><td>3</td><td>≈ 0.125 in (3.2 mm)</td><td>Dense goods, good print face</td></tr>
+        <tr><td>Single wall</td><td>C flute</td><td>3</td><td>≈ 0.156 in (4.0 mm)</td><td>General shipping, 32–44 ECT</td></tr>
+        <tr><td>Single wall</td><td>A flute</td><td>3</td><td>≈ 0.187 in (4.8 mm)</td><td>Cushioning, light bulky goods</td></tr>
+        <tr><td>Double wall</td><td>BE flute</td><td>5</td><td>≈ 0.218 in (5.5 mm)</td><td>Printable heavy retail packaging</td></tr>
+        <tr><td>Double wall</td><td>BC flute</td><td>5</td><td>≈ 0.281 in (7.1 mm)</td><td>All-round export and palletising</td></tr>
+        <tr><td>Double wall</td><td>AB flute</td><td>5</td><td>≈ 0.343 in (8.7 mm)</td><td>Maximum thickness and cushioning</td></tr>
+      </tbody>
+    </table>
+    <p>Always ask which flute combination sits behind a "double wall" quote. Two 48 ECT double-wall boards in BC and BE will not stack identically. Our <a href="types-of-flutes-in-corrugated-boxes.html">flute types guide</a> explains the trade-offs, and our <a href="single-wall-vs-double-wall.html">single-wall vs double-wall board guide</a> covers the structural and cost differences in more detail.</p>
+
+    <h2>Factors That Cut Real Weight Capacity</h2>
+    <figure style="margin:16px 0 8px"><img src="assets/img/wcw-humid-warehouse.webp" alt="Stacked corrugated cartons in a humid coastal warehouse with a wall hygrometer" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+    <ul>
+      <li><strong>Humidity.</strong> Board is tested at 50 % RH. Around 80–85 % RH, corrugated can lose roughly a third to a half of its compression strength. Double-wall has more paper surface area and is not immune.</li>
+      <li><strong>Time under load (creep).</strong> Cartons stored for 30 days retain roughly 60 % of their short-term BCT; six months in a container is harsher still. Use 0.50 or lower for long dwell times.</li>
+      <li><strong>Stacking pattern and pallet overhang.</strong> Aligned columns score around 0.88, interlocked patterns a little less, and unsupported corners on an overhanging pallet can buckle either wall at well below the calculated load.</li>
+      <li><strong>Handholes, vents and windows.</strong> Cut-outs interrupt the vertical load path; the simplified McKee formula does not model them. Deduct heavily or test a finished sample — see <a href="die-cut-corrugated-boxes.html">die-cut corrugated boxes</a>.</li>
+      <li><strong>Heavy print coverage and deep impression.</strong> Full-coverage litho-lamination and excessive flexo impression can crush flutes and lower BCT.</li>
+      <li><strong>Concentrated or shifting contents.</strong> A 60 lb carton of metal bolts concentrates load on a small bottom area; even within the 65 lb carrier limit it can punch through a 32 ECT bottom. Add a pad or step up a grade.</li>
+      <li><strong>Handling damage.</strong> Forklift tines, crushed corners and wet bottoms invalidate the certificate rating before the box ever reaches a stack. Weighing each filled carton during sampling is cheap insurance.</li>
+    </ul>
+    <figure style="margin:16px 0 8px"><img src="assets/img/wcw-weighing-scale.webp" alt="A filled brown corrugated shipping carton being weighed on a stainless steel floor scale" loading="lazy" decoding="async" style="width:100%;border-radius:10px"></figure>
+
+    <div class="inquiry-cta">
+      <div><h3>Send us your stack height and destination</h3><p>Tell us the filled weight, tiers per pallet, warehouse humidity and transit mode. We'll check both the carrier gross limit and the derated stacking load, then send a factory-direct quote at MOQ 5,000.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Check My Pallet &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Melody</a>
+      </div>
+    </div>
+
+    <h2>Grade Selection Table: Match Wall and ECT to the Job</h2>
+    <p>Use this as a screening guide, then verify the shortlisted grades with a physical compression test on finished samples.</p>
+    <table>
+      <thead><tr><th>Situation</th><th>Starting wall &amp; grade</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Light e-commerce parcel, under 65 lb gross, short route, no stack</td><td>Single wall · 32 ECT</td><td>Lowest grade that clears the common 65 lb / 75 in carrier limit</td></tr>
+        <tr><td>Heavier single parcel, 65–95 lb gross, or L + W + H over 75 in</td><td>Single wall · 40 or 44 ECT</td><td>Raises carrier allowance to 80–95 lb and size limit to 85–95 in</td></tr>
+        <tr><td>10–25 kg goods on a 2–3 tier pallet or LTL freight</td><td>Double wall · 42 or 48 ECT</td><td>Nearly doubles caliper; BCT jumps well beyond a single-wall upgrade</td></tr>
+        <tr><td>Ocean freight, high humidity, 4–8 tiers or long storage</td><td>Double wall · 51, 61 or 71 ECT</td><td>Carries the derated bottom-box load with a real safety margin</td></tr>
+        <tr><td>Dense, sharp-edged or high-value industrial contents</td><td>Double wall · 61 ECT + burst clause</td><td>ECT protects the stack; a minimum burst figure protects against puncture</td></tr>
+        <tr><td>Very heavy crates or machinery (over 180 lb gross)</td><td>Triple wall or engineered solution</td><td>Beyond double-wall carrier grades</td></tr>
+      </tbody>
+    </table>
+    <p>Double-wall typically adds <strong>30–40 % more paper weight</strong> than single wall for the same area, which shows up in both unit price and freight. Over-specifying is a quiet cost on every carton; under-specifying costs far more in one damaged shipment. For a broader buying view, see <a href="custom-shipping-boxes.html">custom shipping boxes</a> and <a href="top-10-heavy-duty-corrugated-box-manufacturers.html">heavy-duty corrugated constructions</a>.</p>
+
+    <h2>Common Specification Mistakes</h2>
+    <ul>
+      <li><strong>Buying by carrier gross limit alone.</strong> The 65 lb or 100 lb figure on the certificate is a one-carton shipping ceiling, not a pallet stacking allowance.</li>
+      <li><strong>Comparing ECT across wall counts.</strong> 44 ECT single wall loses to 42 ECT double wall in BCT because caliper nearly doubles. Always specify ECT <em>and</em> wall/flute combination.</li>
+      <li><strong>Omitting box dimensions.</strong> Without L × W × H, perimeter is unknown and no one can tell you whether the grade survives the stack.</li>
+      <li><strong>Forgetting the L + W + H size ceiling.</strong> A large, light carton can be rejected by a carrier even when its weight is well under the limit.</li>
+      <li><strong>Mixing up lb/in and kN/m.</strong> "32 kN/m" is roughly 183 ECT — nearly six times the intended board. Always print the unit.</li>
+      <li><strong>Assuming double wall solves humidity.</strong> Thicker board still absorbs moisture; specify moisture-resistant liners and test conditioned samples for ocean routes.</li>
+    </ul>
+    <p>Our <a href="custom-corrugated-box-manufacturer.html">supplier verification checklist</a> lists the remaining lines a complete specification should carry before you release a production order.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details><summary>How much weight can a single-wall corrugated box hold?</summary><p>Under US carrier rules (Rule 41 / Item 222), single-wall grades run from 23 ECT at 20 lb of box and contents up to 55 ECT at 120 lb. The three most common commercial grades are 32 ECT (200# burst, 65 lb max gross, 75 in max L+W+H), 40 ECT (250# burst, 80 lb, 85 in) and 44 ECT (275# burst, 95 lb, 95 in). Those are carrier acceptance ceilings for one carton, not stacking loads.</p></details>
+      <details><summary>How much weight can a double-wall corrugated box hold?</summary><p>Double-wall carrier grades run from 42 ECT (200# burst, 80 lb box and contents, 85 in max outside dimensions) through 48 ECT (100 lb), 51 ECT (120 lb), 61 ECT (140 lb), 71 ECT (160 lb) and 82 ECT (180 lb). For stacked pallets, the safe load on the bottom box is normally much lower than the carrier gross limit and must be calculated from BCT with derating.</p></details>
+      <details><summary>Is 44 ECT single wall stronger than 42 ECT double wall?</summary><p>No, not in finished-box stacking strength. Although 44 ECT is a higher edge crush value, double-wall board is much thicker (roughly 0.281 in for BC versus 0.156 in for single-wall C). On the same 16 x 12 x 12 in box, the simplified McKee formula predicts about 763 lb lab BCT for 44 ECT single wall versus about 978 lb for 42 ECT double wall — roughly 28 percent more. ECT is a per-inch board value, so it cannot be compared across wall counts without caliper.</p></details>
+      <details><summary>What is the difference between weight limit and stacking capacity?</summary><p>The weight printed on a Box Maker's Certificate (for example 65 lb on a 32 ECT carton) is the maximum gross weight of box plus contents that a carrier will accept for one carton. Stacking capacity is the top-to-bottom load the bottom carton can survive in a warehouse or container. Because of sustained load, humidity and stacking pattern, the safe stacked load on the bottom box is often only 40 to 80 percent of the carrier gross limit.</p></details>
+      <details><summary>When should I move from single wall to double wall?</summary><p>Move to double wall when a single carton exceeds roughly 95 lb gross, when outside dimensions L+W+H exceed 95 in, when boxes are palletised more than two or three layers high, when transit is by sea or LTL, or when contents are dense, sharp-edged or high-value. The extra flute layer adds caliper and a second load path, raising finished-box compression strength substantially for a given ECT.</p></details>
+      <details><summary>Does double wall always weigh more than single wall?</summary><p>Yes, for the same board area and flute family, because double wall has five paper layers instead of three — typically 30 to 40 percent more paper weight. But switching to double wall can sometimes allow a lower ECT grade or a smaller number of layers, so always compare total carton weight and delivered cost rather than board weight alone.</p></details>
+      <details><summary>How do I calculate how many boxes I can stack?</summary><p>Estimate box compression strength with BCT = 5.87 x ECT x sqrt(caliper x perimeter), where perimeter is 2 x (length + width) in inches. Multiply BCT by derating factors for storage duration, humidity and stacking pattern, divide by a safety factor of 3 to 5, and compare the result with (boxes in a column - 1) x filled weight per box. Confirm with a physical compression test on finished samples (ASTM D642 or TAPPI T 804).</p></details>
+      <details><summary>Why does 40 ECT appear in some weight charts and not others?</summary><p>40 ECT is a genuine grade in the full Rule 41 / Item 222 Table B, paired with 250# burst, 80 lb maximum box and contents, and 85 in maximum outside dimensions. Many shortened commercial charts list only 32 and 44 ECT for single wall and skip 40 ECT, so always specify the exact minimum ECT, wall structure and box dimensions on the purchase order.</p></details>
+    </div>
+
+    <h2>Explore the Topic Cluster</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">More engineering and sourcing guides from Corruva's packaging library:</p>
+    <ul style="font-size:.9rem;line-height:1.9;columns:2;column-gap:32px">
+      <li><a href="single-wall-vs-double-wall.html">single-wall vs double-wall board explained</a></li>
+      <li><a href="ect-rating-chart.html">ECT rating chart: what 32/40/44 ECT means</a></li>
+      <li><a href="mckee-formula.html">McKee formula: box compression strength</a></li>
+      <li><a href="ect-vs-bct.html">ECT vs BCT: which rating predicts stacking</a></li>
+      <li><a href="types-of-flutes-in-corrugated-boxes.html">types of flutes in corrugated boxes</a></li>
+      <li><a href="measure-corrugated-box.html">how to measure a corrugated box</a></li>
+      <li><a href="custom-shipping-boxes.html">custom shipping boxes: grades and specifications</a></li>
+      <li><a href="die-cut-corrugated-boxes.html">die-cut corrugated boxes and cut-out strength</a></li>
+      <li><a href="corrugated-box-moq-guide.html">why MOQ starts at 5,000 pieces</a></li>
+      <li><a href="wholesale-corrugated-boxes.html">wholesale corrugated boxes: bulk pricing and MOQ</a></li>
+      <li><a href="custom-corrugated-box-manufacturer.html">how to verify a custom box manufacturer</a></li>
+      <li><a href="top-10-heavy-duty-corrugated-box-manufacturers.html">Top 10 heavy-duty corrugated box manufacturers</a></li>
+    </ul>
+
+    <h2>Get a Board Grade Recommendation With the Maths Shown</h2>
+    <p>Send your ECT grade or current Box Maker's Certificate along with inside dimensions, filled weight, tiers per pallet, warehouse conditions and destination. If you want a factory-direct quote to put beside the others, <a href="../contact.html">contact Corruva</a> — we'll show the McKee estimate, every derating factor we used, and confirm the finished construction with a physical compression test before production at MOQ 5,000.</p>
+   </div>
+
+   <aside class="author-panel" aria-label="About the author">
+      <div class="author-cover"></div>
+      <div class="author-body">
+        <img class="author-avatar" src="assets/img/melody-avatar-v3.webp" alt="Melody, Senior Packaging Consultant at Corruva">
+        <div class="author-name">Melody</div>
+        <div class="author-role">Senior Packaging Consultant · Corruva</div>
+        <div class="author-bio">
+          <p>Hi, I'm Melody, senior packaging consultant at Corruva. With 18+ years in corrugated packaging, I keep things straightforward: honest MOQ, realistic lead times, clear quotes, and a physical sample before every production run. I check the details that matter — from flute grade to export packing — and stay with you from inquiry to delivery.</p>
+        </div>
+        <div class="author-qr">
+          <img src="assets/qr/wechat-qr.webp" alt="WeChat QR code for Corruva sales">
+          <img src="assets/qr/whatsapp-qr.webp" alt="WhatsApp QR code for Corruva sales">
+        </div>
+        <a class="btn btn-primary" style="width:100%;margin-top:14px" href="mailto:bpf2000@foxmail.com">Email Melody</a>
+        <a class="btn btn-outline" style="width:100%;margin-top:8px" href="https://wa.me/8615099817100" target="_blank" rel="noopener">WhatsApp Melody</a>
+      </div>
+   </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand-name">CORRUVA</div><p>Professional corrugated box manufacturer. Factory-direct custom shipping boxes, mailer boxes and industrial packaging. MOQ 5,000 pcs.</p></div>
+    <div><h4>Explore</h4><a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html">Blog</a></div>
+    <div><h4>Contact</h4><p>Building 26, No. 19 Linle Road, LongGang District, Shenzhen, Guangdong 518116, China</p><p>bpf2000@foxmail.com<br>+86 15099817100</p></div>
+    <div><h4>Get a Quote</h4><p>Send your box size, quantity and artwork for a factory quote.</p><a href="../contact.html" class="btn btn-primary">Contact Us</a></div>
+  </div>
+    <div class="footer-contact-qr">
+      <div class="fcqr-intro">
+        <h3>Scan to Reach Us</h3>
+        <p>Add us on WhatsApp or WeChat for a fast quote. Send your box size, quantity and artwork — we reply within one business day.</p>
+        <p class="fcqr-mail">Email: <a href="mailto:bpf2000@foxmail.com">bpf2000@foxmail.com</a><br>Mobile / WhatsApp / WeChat: <a href="tel:+8615099817100">+86 15099817100</a></p>
+      </div>
+      <div class="fcqr-item"><img src="assets/qr/wechat-qr.webp" alt="Scan to add Corruva on WeChat" loading="lazy" decoding="async"><b>WeChat</b><span>Scan to chat</span></div>
+      <div class="fcqr-item"><img src="assets/qr/whatsapp-qr.webp" alt="Scan to message Corruva on WhatsApp" loading="lazy" decoding="async"><b>WhatsApp</b><span>Scan to message</span></div>
+    </div>
+  <div class="container footer-bottom">© 2026 Corruva. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+<div class="side-contact" aria-label="Quick contact options">
+  <a class="sc-btn sc-whatsapp" href="https://wa.me/8615099817100" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.83 3 3 8.82 3 16.02c0 2.3.6 4.55 1.74 6.53L3 29l6.6-1.72a12.9 12.9 0 0 0 6.44 1.64h.01c7.2 0 13.05-5.82 13.05-12.9C29.1 8.82 23.25 3 16.04 3Zm0 23.4a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-3.92 1.02 1.05-3.82-.25-.4a10.72 10.72 0 0 1-1.65-5.72c0-5.94 4.84-10.77 10.78-10.77a10.7 10.7 0 0 1 10.77 10.77c0 5.94-4.83 10.75-10.93 10.75Zm5.9-8.05c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.85 1.05-1.04 1.27-.19.22-.38.25-.7.08-.32-.16-1.36-.5-2.58-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.06-.4-.03-.57-.08-.16-.74-1.78-1.01-2.43-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.15 1.12-1.15 2.74s1.18 3.18 1.35 3.4c.16.22 2.32 3.54 5.63 4.96.79.34 1.4.54 1.88.69.79.25 1.51.22 2.08.13.63-.1 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.3-.22-.62-.38Z"/></svg>
+  </a>
+  <div class="sc-wechat-wrap">
+    <button class="sc-btn sc-wechat" aria-label="WeChat QR code" title="WeChat — scan to add">
+      <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.2 4C6.7 4 2.3 7.7 2.3 12.3c0 2.6 1.4 4.9 3.7 6.4l-.9 2.9 3.3-1.6c1.1.3 2.3.5 3.5.5h.5a7.3 7.3 0 0 1-.2-1.8c0-4.4 4-7.9 9-7.9h.6C20.9 7 17 4 12.2 4ZM8.6 10.6a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm7.2 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm5.1 2.6c-4.4 0-8 3-8 6.8 0 3.7 3.6 6.7 8 6.7.9 0 1.8-.1 2.7-.4l2.6 1.3-.7-2.3c1.7-1.2 2.8-3.2 2.8-5.3 0-3.8-3.2-6.8-7.4-6.8Zm-2.7 4.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5.3 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
+    </button>
+    <div class="sc-popover"><img src="assets/qr/wechat-qr.webp" alt="WeChat QR code"><span>Scan to add us on WeChat</span></div>
+  </div>
+  <a class="sc-btn sc-email" href="mailto:bpf2000@foxmail.com" aria-label="Email us" title="Email bpf2000@foxmail.com">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 7h24c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V9c0-1.1.9-2 2-2Zm12 10.1L4.4 9.3V23h23.2V9.3L16 17.1Zm0-2.8 11.2-7.3H4.8L16 14.3Z"/></svg>
+  </a>
+  <button class="sc-btn sc-top" id="scBackToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16 6 4 18l2.1 2.1L16 10.2l9.9 9.9L28 18 16 6Z"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('scBackToTop');
+  if(btn){
+    btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+    var onScroll=function(){ if(window.scrollY>400){btn.classList.add('show');}else{btn.classList.remove('show');} };
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  }
+})();
+</script>
+</body>
+</html>
