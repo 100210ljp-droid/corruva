@@ -48,3 +48,4 @@
 - [ ] https://corruva.com/blog/mckee-formula — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fmckee-formula)
 - [x] https://corruva.com/blog/measure-corrugated-box — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fmeasure-corrugated-box)
 - [x] https://corruva.com/blog/ect-rating-chart — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fect-rating-chart)
+- [ ] https://corruva.com/blog/single-wall-vs-double-wall-weight-capacity — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fsingle-wall-vs-double-wall-weight-capacity)
