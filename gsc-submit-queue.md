@@ -55,3 +55,4 @@
 - [ ] https://corruva.com/blog/top-10-mailer-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-mailer-box-manufacturers)
 - [ ] https://corruva.com/blog/how-to-pack-shoes-for-shipping — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-to-pack-shoes-for-shipping)
 - [x] https://corruva.com/blog/how-to-pack-fragile-items-in-corrugated-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-to-pack-fragile-items-in-corrugated-boxes)
+- [ ] https://corruva.com/blog/top-10-die-cut-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-die-cut-box-manufacturers)
