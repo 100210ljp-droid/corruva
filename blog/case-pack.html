@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Pack: How Many Retail Units Should Go in a Master Carton? | Corruva</title>
+<meta name="description" content="What case pack means and how to choose it: a worked 6-unit vs 12-unit master carton comparison with gross weight, replenishment maths, carrier limits, pallet pattern, GTIN-14 marking and MOQ 5,000 pcs.">
+<link rel="canonical" href="https://corruva.com/blog/case-pack.html">
+<meta property="og:title" content="Case Pack: How Many Retail Units Should Go in a Master Carton? | Corruva">
+<meta property="og:description" content="What case pack means and how to choose it: a worked 6-unit vs 12-unit master carton comparison with gross weight, replenishment maths, carrier limits, pallet pattern, GTIN-14 marking and MOQ 5,000 pcs.">
+<meta property="og:image" content="https://corruva.com/blog/assets/img/cspk-hero-master-carton.webp">
+<meta property="og:url" content="https://corruva.com/blog/case-pack.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Case Pack: How Many Retail Units Should Go in a Master Carton?", "description": "What case pack means and how to choose it: a worked 6-unit vs 12-unit master carton comparison with gross weight, replenishment maths, carrier limits, pallet pattern, GTIN-14 marking and MOQ 5,000 pcs.", "author": {"@type": "Person", "name": "Melody", "jobTitle": "Senior Packaging Consultant", "worksFor": {"@type": "Organization", "name": "Corruva"}}, "publisher": {"@type": "Organization", "name": "Corruva"}, "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": "https://corruva.com/blog/case-pack.html", "image": "https://corruva.com/blog/assets/img/cspk-hero-master-carton.webp"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://corruva.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://corruva.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Case Pack"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does case pack mean?", "acceptedAnswer": {"@type": "Answer", "text": "Case pack is the number of sellable retail units packed into one master shipping carton. For example, a case pack of 12 means 12 retail units per carton. It is written on purchase orders and price files because it sets the minimum wholesale order multiple and governs warehouse receiving, replenishment and pallet planning."}}, {"@type": "Question", "name": "What is the difference between a case pack, an inner pack and a master carton?", "acceptedAnswer": {"@type": "Answer", "text": "An inner pack is a smaller sealed bundle of units inside the carton, such as a shrink-wrapped 6-pack. The master carton is the outer corrugated shipping box. Case pack is the total number of retail units inside that master carton — for example, 4 inner packs of 6 gives a case pack of 24."}}, {"@type": "Question", "name": "How do I decide between a 6-unit and a 12-unit case pack?", "acceptedAnswer": {"@type": "Answer", "text": "Check three limits: carton gross weight, sell-through per store and pallet efficiency. Keep routine single-person cartons at or below 15 kg (33 lb) where your buyer requires it and never above 20 kg (44 lb) without written approval; make sure the case count matches how quickly a store sells the item; then compare cartons per pallet. Our worked example shows a 6-unit case at 7.95 kg and a 12-unit case at 15.65 kg, so the 12-unit case saves cartons but crosses the 15 kg comfort threshold."}}, {"@type": "Question", "name": "What is a safe weight limit for a master carton?", "acceptedAnswer": {"@type": "Answer", "text": "Many retailers and third-party warehouses use 15 kg (33 lb) as a manual-handling guideline and 20 kg (44 lb) as an upper limit for routine single-person handling, though written buyer rules vary. Parcel carriers also impose their own per-piece limits, and pallet stacking strength must be checked with derated BCT or ASTM D642 compression testing. Always confirm the exact limits in your retailer or carrier agreement."}}, {"@type": "Question", "name": "Does a master carton need its own barcode?", "acceptedAnswer": {"@type": "Answer", "text": "For retail and distribution, yes. Under GS1 standards the consumer unit keeps its UPC or EAN, while inner packs and master cartons receive a separate GTIN-14, normally printed as an ITF-14 barcode that survives corrugated surfaces. Never put the unit-level UPC on the outside of a master carton, or a warehouse scanner may receive the case as a single retail item."}}, {"@type": "Question", "name": "How does case pack affect MOQ 5,000 pcs?", "acceptedAnswer": {"@type": "Answer", "text": "The 5,000-piece minimum applies to manufactured cartons per printed design, not to retail units. A 5,000-carton order of 6-unit cases covers 30,000 retail units, while the same 5,000 cartons of 12-unit cases cover 60,000 units. Plan case pack alongside your annual volume so you do not over-order cartons or outgrow the design within one season."}}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark">C</span><span><span class="brand-name">CORRUVA</span><span class="brand-tag">Corrugated Packaging Manufacturer</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav">
+      <a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html" class="active">Blog</a><a href="../contact.html" class="nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="container breadcrumb"><a href="../index.html">Home</a> / <a href="index.html">Blog</a> / Case Pack</div>
+
+<section class="section-sm">
+  <div class="container blog-layout">
+   <div class="article">
+    <span class="eyebrow">Master Carton Engineering · Wholesale &amp; Retail · 2026</span>
+    <h1>Case Pack: How Many Retail Units Should Go in a Master Carton?</h1>
+    <div class="meta">By Melody, Senior Packaging Consultant · December 26, 2026 · 10 min read</div>
+    <p class="lead"><strong>A case pack is the number of sellable retail units in one master carton.</strong> Choose it by working backwards from three limits: manual handling weight (keep routine cartons at or under 15 kg / 33 lb where your buyer requires it, and never above 20 kg / 44 lb without written approval), the retailer's or distributor's order multiple and sell-through, and how many cartons fit the pallet without overhang. In the worked example below, a 6-unit case weighs 7.95 kg (17.5 lb) and a 12-unit case weighs 15.65 kg (34.5 lb): the 12-unit case halves carton count but crosses the 15 kg comfort threshold, so 6 units is the safer default unless the buyer specifies 12.</p>
+    <img src="assets/img/cspk-hero-master-carton.webp" alt="Open brown kraft corrugated master carton holding twelve plain retail tins in two layers beside a smaller six-unit master carton" loading="lazy" decoding="async">
+
+    <div class="inquiry-cta">
+      <div><h3>Set your case pack from real unit weights and pallet data</h3><p>Send us your retail unit dimensions and weight, target units per case, retailer weight limits, monthly volume and destination market. We'll compare 6- and 12-unit layouts, specify ECT grade and case marks, quote factory-direct from MOQ 5,000 pcs, and send a sample to pack and stack.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Get My Case Pack Quote &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <h2>What "Case Pack" Means — and the Four Levels of a Pack Hierarchy</h2>
+    <p>Packaging buyers use several similar terms in the same conversation. Keeping them distinct prevents expensive errors on purchase orders and warehouse labels.</p>
+    <table>
+      <thead><tr><th>Level</th><th>Definition</th><th>Example</th><th>Typical identifier</th></tr></thead>
+      <tbody>
+        <tr><td>Each (consumer unit)</td><td>One sellable item with its own retail packaging</td><td>One 1.25 kg jar in a printed retail carton</td><td>UPC-A / EAN-13 (GTIN-12 or GTIN-13)</td></tr>
+        <tr><td>Inner pack</td><td>A sealed bundle of units inside the master carton</td><td>Shrink-wrapped 3-pack or 6-pack</td><td>GTIN-14, often ITF-14</td></tr>
+        <tr><td>Master carton / case</td><td>Outer corrugated shipping box</td><td>Carton containing 6 or 12 retail units</td><td>GTIN-14 / ITF-14, plus SSCC where used</td></tr>
+        <tr><td>Pallet</td><td>Cases stacked and unitised on a pallet</td><td>120 cartons of 6, or 60 cartons of 12</td><td>SSCC-18 logistics label</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Case pack</strong> describes the count at the master-carton level. A price file line reading "case pack 12, inner pack 6" means the master carton holds 12 units arranged as two inners of 6. The case pack therefore sets the smallest quantity a distributor normally orders in whole cases, and it directly influences stock turnover, freight cube and carton consumption.</p>
+
+    <h2>The Three Limits That Set Your Case Pack</h2>
+    <p>There is no universal "correct" case pack. The right number sits at the intersection of three practical constraints:</p>
+    <ul>
+      <li><strong>Handling weight:</strong> a carton that is too heavy gets dropped, tipped or opened and repacked in the warehouse. Many retailers and 3PLs set 15 kg (33 lb) as a manual-handling guideline and 20 kg (44 lb) as an upper limit for routine single-person handling; get the actual threshold in writing from your buyer.</li>
+      <li><strong>Sell-through and order multiple:</strong> if a store sells 2 units a week, a 12-unit case is six weeks of stock for that SKU, tying up cash and shelf space. If a distributor replenishes in full cases, your case pack effectively sets the store's minimum order quantity.</li>
+      <li><strong>Carton and pallet geometry:</strong> units must tile cleanly with dividers or layer pads, and the resulting carton must fit a standard pallet footprint without overhang. Common footprints include GMA 48 × 40 in (1219 × 1016 mm) and EUR 1200 × 800 mm; our <a href="corrugated-box-size-chart.html">size chart and pallet patterns guide</a> explains the layouts.</li>
+    </ul>
+    <p>Carrier rules are a fourth check when cartons ship directly as parcels rather than on pallets. Parcel billing uses the greater of actual and <a href="https://www.ups.com/us/en/support/shipping-support/shipping-dimensions-weight.page" target="_blank" rel="noopener">dimensional weight</a>, and both <a href="https://www.usps.com/business/" target="_blank" rel="noopener">USPS</a> and UPS publish per-piece weight and size ceilings that change over time — verify the current limits on your lane before locking a large case pack.</p>
+
+    <h2>Worked Example: 6-Unit vs 12-Unit Case Pack</h2>
+    <img src="assets/img/cspk-six-vs-twelve.webp" alt="Side-by-side comparison of a smaller six-unit and a larger twelve-unit corrugated master carton holding identical plain retail jars" loading="lazy" decoding="async">
+    <p>Here is a fully stated example you can adapt to your own SKU. <strong>Assumptions:</strong> one retail unit including its own retail carton weighs 1.25 kg and measures 95 × 95 × 120 mm; the master carton is 32 ECT C-flute single wall with 0.31 in (8 mm) total board allowance per axis; tare weights are 0.45 kg for the 6-unit carton and 0.65 kg for the 12-unit carton. These are illustrative planning figures, not Corruva product specifications or quoted prices.</p>
+    <table>
+      <thead><tr><th>Parameter</th><th>6-unit case</th><th>12-unit case</th></tr></thead>
+      <tbody>
+        <tr><td>Unit arrangement</td><td>3 × 2 × 1 layer</td><td>3 × 2 × 2 layers</td></tr>
+        <tr><td>Internal carton size</td><td>305 × 200 × 130 mm</td><td>305 × 200 × 250 mm</td></tr>
+        <tr><td>Approx. external size</td><td>313 × 208 × 138 mm (12.3 × 8.2 × 5.4 in)</td><td>313 × 208 × 258 mm (12.3 × 8.2 × 10.2 in)</td></tr>
+        <tr><td>Net product weight</td><td>6 × 1.25 = 7.50 kg</td><td>12 × 1.25 = 15.00 kg</td></tr>
+        <tr><td>Carton tare (assumed)</td><td>0.45 kg</td><td>0.65 kg</td></tr>
+        <tr><td><strong>Gross carton weight</strong></td><td><strong>7.95 kg (17.5 lb)</strong></td><td><strong>15.65 kg (34.5 lb)</strong></td></tr>
+        <tr><td>Assumed 15 kg manual-handling guideline</td><td>Passes with margin</td><td>Exceeds by 0.65 kg</td></tr>
+      </tbody>
+    </table>
+    <p>The arithmetic is deliberately simple so your team can rerun it: <em>gross weight = (units × unit weight) + carton tare</em>. The 12-unit case adds 7.50 kg of product but only 0.20 kg of extra board, so it looks efficient on material cost per unit — until you factor in handling weight, replenishment and stacking strength.</p>
+
+    <h2>Compare the Two Options on Replenishment and Warehouse Labour</h2>
+    <p>Assume four stores each selling 2 units per week (8 units/week total), and a distributor order of 80 units. Also assume a GMA 48 × 40 in pallet with a 3-across × 4-deep pattern (12 cartons per layer) and a conservative 60 in (1524 mm) load-height limit including a 5.6 in pallet. These are stated planning assumptions, not a guaranteed pallet plan.</p>
+    <table>
+      <thead><tr><th>Decision factor</th><th>6-unit case</th><th>12-unit case</th></tr></thead>
+      <tbody>
+        <tr><td>Stock per store per case</td><td>3.0 weeks at 2 units/week</td><td>6.0 weeks at 2 units/week</td></tr>
+        <tr><td>Cases needed for an 80-unit order</td><td>14 cases = 84 units (4 extra)</td><td>7 cases = 84 units (4 extra)</td></tr>
+        <tr><td>Cases per pallet layer (illustrative)</td><td>12</td><td>12</td></tr>
+        <tr><td>Layers to reach 720 units</td><td>10 layers = 120 cartons</td><td>5 layers = 60 cartons</td></tr>
+        <tr><td>Approx. stack height (cartons + pallet)</td><td>10 × 5.4 + 5.6 = 59.6 in</td><td>5 × 10.2 + 5.6 = 56.6 in</td></tr>
+        <tr><td>Carton handling per 720 units</td><td>120 picks, labels and scans</td><td>60 picks, labels and scans</td></tr>
+        <tr><td>Trade-off</td><td>Lighter to lift, faster store sell-through, more cartons</td><td>Half the cartons, double the stock per store, exceeds 15 kg guideline</td></tr>
+      </tbody>
+    </table>
+    <p>If your buyer's written limit is 15 kg, the 12-unit case is disqualified before pallet efficiency is even discussed. If the buyer allows 20 kg (44 lb), the 12-unit case becomes attractive for high-volume stores or a central distribution centre — but check the board grade first, because a heavier carton also raises stacking load.</p>
+
+    <h2>Carton Strength, Sealing and Handling Limits</h2>
+    <p>A bigger case pack concentrates more weight on the bottom cartons of a pallet. Using the derated McKee method from our <a href="mckee-formula.html">McKee formula guide</a> — lab BCT = 5.87 × ECT × √(caliper × perimeter), then multiply by 0.60 for sustained load, 0.68 for 80% RH and 0.88 for alignment, and apply a 4:1 safety factor — the 12-unit carton above (32 ECT, 0.16 in caliper, 41.0 in perimeter) gives roughly 481 lb lab BCT and about <strong>43 lb (19.6 kg) conservative safe bottom-box load</strong>. Four cartons above it weigh 138 lb (62.6 kg), so a full 5-high pallet of 32 ECT 12-unit cases is <em>not</em> supported by that grade. Step up to a higher ECT or double-wall board, reduce stack height, or validate the actual pallet with ASTM D642 compression testing before shipping.</p>
+    <p>Do not compare ECT numbers across wall counts: our <a href="single-wall-vs-double-wall-weight-capacity.html">single-wall vs double-wall capacity article</a> shows why a double-wall board of lower nominal ECT can outperform a single-wall board of higher ECT when caliper increases. Our <a href="how-much-weight-can-a-corrugated-box-hold.html">weight capacity guide</a> and <a href="ect-rating-chart.html">ECT rating chart</a> give the grade-selection method in full.</p>
+    <img src="assets/img/cspk-carton-labelling.webp" alt="Sealed H-taped brown kraft master carton with a blank white shipping label resting on a digital floor scale" loading="lazy" decoding="async">
+    <p>Sealing is the other half of the strength story. Use the <a href="how-to-pack-fragile-items-in-corrugated-boxes.html">H-taping method</a> — one strip along the centre seam plus two across the end edges — with 48 mm (2 in) wide kraft or reinforced paper tape. Heavy or tall master cartons benefit from water-activated gummed tape and, where required, corner protectors under strapping. Add a corrugated layer pad between tiers if the unit cartons have uneven tops.</p>
+
+    <h2>Barcodes, Case Marks and Retailer Compliance</h2>
+    <p>Case pack is not only a physical decision; it has to be registered in your item master data. Under <a href="https://www.gs1.org/standards/barcodes" target="_blank" rel="noopener">GS1 barcode standards</a>, each packaging level gets its own GTIN: the consumer unit keeps its UPC or EAN, while inner packs and master cartons take a GTIN-14, usually printed as an ITF-14 barcode on corrugated. Put the case barcode and a plain-language case count on two adjacent sides, along with net and gross weight, country of origin and any required handling marks. Unit-level barcodes belong on the retail pack, not on the outside of the master carton.</p>
+    <p>Under <a href="https://www.fefco.org/technical-information/fefco-code/" target="_blank" rel="noopener">FEFCO style conventions</a>, a regular slotted container (RSC) is the standard master carton for most wholesale case packs, with full-overlap or die-cut styles used when extra top strength or shelf-ready presentation is needed. Confirm your buyer's labelling and carton-mark rules before plate artwork is finalised — a labelling correction after production is far more expensive than an extra proofing round.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Let's compare your 6- and 12-unit case layouts on cost and weight</h3><p>Send your retail unit dimensions, unit weight, target case counts, retailer weight limit and monthly volume. We'll draw both layouts, check board grade against pallet stack height, prepare case-mark artwork and quote factory-direct from MOQ 5,000 pcs.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Request a Case Pack Comparison &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <h2>How to Spec a Case Pack in Your RFQ</h2>
+    <p>A complete RFQ removes the back-and-forth that delays quotes. Include:</p>
+    <ul>
+      <li>Retail unit dimensions and weight, including its own retail carton or wrap</li>
+      <li>Required case pack count, inner pack count and acceptable alternatives (for example 6 vs 12)</li>
+      <li>Target internal carton dimensions, or ask the factory to calculate them from the unit layout</li>
+      <li>Gross weight limit imposed by your retailer, 3PL or parcel carrier</li>
+      <li>Board grade or ECT target, flute direction and whether dividers or layer pads are needed</li>
+      <li>Print colours, ITF-14 placement, case marks and SSCC label requirements</li>
+      <li>Pallet type and size, maximum stack height, destination country and MOQ 5,000 pcs per carton design</li>
+    </ul>
+    <p>For background on how carton minimums work across multiple SKUs, see our <a href="corrugated-box-moq-guide.html">MOQ 5,000 pcs guide</a>; for the standard shipping carton constructions used in wholesale case packs, see <a href="custom-shipping-boxes.html">custom shipping boxes</a> and the <a href="../products.html">Corruva product range</a>. Our <a href="../custom-packaging.html">custom packaging workflow</a> covers dieline approval, physical samples and production sign-off.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>What does case pack mean?</summary><p>Case pack is the number of sellable retail units packed into one master shipping carton. For example, a case pack of 12 means 12 retail units per carton. It is written on purchase orders and price files because it sets the minimum wholesale order multiple and governs warehouse receiving, replenishment and pallet planning.</p></details>
+    <details><summary>What is the difference between a case pack, an inner pack and a master carton?</summary><p>An inner pack is a smaller sealed bundle of units inside the carton, such as a shrink-wrapped 6-pack. The master carton is the outer corrugated shipping box. Case pack is the total number of retail units inside that master carton — for example, 4 inner packs of 6 gives a case pack of 24.</p></details>
+    <details><summary>How do I decide between a 6-unit and a 12-unit case pack?</summary><p>Check three limits: carton gross weight, sell-through per store and pallet efficiency. Keep routine single-person cartons at or below 15 kg (33 lb) where your buyer requires it and never above 20 kg (44 lb) without written approval; make sure the case count matches how quickly a store sells the item; then compare cartons per pallet. Our worked example shows a 6-unit case at 7.95 kg and a 12-unit case at 15.65 kg, so the 12-unit case saves cartons but crosses the 15 kg comfort threshold.</p></details>
+    <details><summary>What is a safe weight limit for a master carton?</summary><p>Many retailers and third-party warehouses use 15 kg (33 lb) as a manual-handling guideline and 20 kg (44 lb) as an upper limit for routine single-person handling, though written buyer rules vary. Parcel carriers also impose their own per-piece limits, and pallet stacking strength must be checked with derated BCT or ASTM D642 compression testing. Always confirm the exact limits in your retailer or carrier agreement.</p></details>
+    <details><summary>Does a master carton need its own barcode?</summary><p>For retail and distribution, yes. Under GS1 standards the consumer unit keeps its UPC or EAN, while inner packs and master cartons receive a separate GTIN-14, normally printed as an ITF-14 barcode that survives corrugated surfaces. Never put the unit-level UPC on the outside of a master carton, or a warehouse scanner may receive the case as a single retail item.</p></details>
+    <details><summary>How does case pack affect MOQ 5,000 pcs?</summary><p>The 5,000-piece minimum applies to manufactured cartons per printed design, not to retail units. A 5,000-carton order of 6-unit cases covers 30,000 retail units, while the same 5,000 cartons of 12-unit cases cover 60,000 units. Plan case pack alongside your annual volume so you do not over-order cartons or outgrow the design within one season.</p></details>
+
+    <h2>Explore the Topic Cluster</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">More guides from Corruva's packaging library:</p>
+    <ul style="font-size:.9rem;line-height:1.9;columns:2;column-gap:32px">
+      <li><a href="corrugated-box-size-chart.html">corrugated box size chart and pallet patterns</a></li>
+      <li><a href="how-much-weight-can-a-corrugated-box-hold.html">how much weight can a corrugated box hold?</a></li>
+      <li><a href="mckee-formula.html">McKee formula: box compression strength</a></li>
+      <li><a href="ect-rating-chart.html">ECT rating chart by board grade</a></li>
+      <li><a href="single-wall-vs-double-wall-weight-capacity.html">single wall vs double wall: weight capacity</a></li>
+      <li><a href="custom-shipping-boxes.html">custom shipping boxes: pricing, specs and MOQ</a></li>
+      <li><a href="measure-corrugated-box.html">how to measure a corrugated box</a></li>
+      <li><a href="corrugated-box-moq-guide.html">why MOQ starts at 5,000 pieces</a></li>
+      <li><a href="how-to-pack-fragile-items-in-corrugated-boxes.html">how to pack fragile items in corrugated boxes</a></li>
+      <li><a href="wholesale-corrugated-boxes.html">wholesale corrugated boxes: bulk pricing guide</a></li>
+      <li><a href="top-10-die-cut-box-manufacturers.html">Top 10 die cut box manufacturers</a></li>
+      <li><a href="index.html">all Corruva packaging guides</a></li>
+    </ul>
+
+    <h2>Get a Case Pack Spec Reviewed</h2>
+    <p>Send us your retail unit measurements, weight and target units per case, plus your retailer's weight limit and destination market. If you want a factory-direct quote to compare against your current master carton supplier, <a href="../contact.html">contact Corruva</a> — we'll check the 6- and 12-unit layouts, board grade and pallet stack, send a physical sample and quote at MOQ 5,000 pcs.</p>
+
+    <div class="inquiry-cta">
+      <div><h3>Lock your case pack before the next production run</h3><p>Tell us units per case, retail unit size and weight, inner pack count, print requirements and annual volume. We'll return a carton specification with gross weight, ECT grade and case-mark layout at MOQ 5,000 pcs.</p></div>
+      <div class="btn-row">
+        <a href="../contact.html" class="btn btn-primary">Quote My Master Cartons &rarr;</a>
+        <a href="https://wa.me/8615099817100" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+   </div>
+
+   <aside class="author-panel" aria-label="About the author">
+      <div class="author-cover"></div>
+      <div class="author-body">
+        <img class="author-avatar" src="assets/img/melody-avatar-v3.webp" alt="Melody, Senior Packaging Consultant at Corruva">
+        <div class="author-name">Melody</div>
+        <div class="author-role">Senior Packaging Consultant · Corruva</div>
+        <div class="author-bio">
+          <p>Hi, I'm Melody, senior packaging consultant at Corruva. With 18+ years in corrugated packaging, I keep things straightforward: honest MOQ, realistic lead times, clear quotes, and a physical sample before every production run. I check the details that matter — from flute grade to export packing — and stay with you from inquiry to delivery.</p>
+        </div>
+        <div class="author-qr">
+          <img src="assets/qr/wechat-qr.webp" alt="WeChat QR code for Corruva sales">
+          <img src="assets/qr/whatsapp-qr.webp" alt="WhatsApp QR code for Corruva sales">
+        </div>
+        <a class="btn btn-primary" style="width:100%;margin-top:14px" href="mailto:bpf2000@foxmail.com">Email Melody</a>
+        <a class="btn btn-outline" style="width:100%;margin-top:8px" href="https://wa.me/8615099817100" target="_blank" rel="noopener">WhatsApp Melody</a>
+      </div>
+   </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand-name">CORRUVA</div><p>Founded in 2008, Corruva is a professional corrugated box manufacturer in Shenzhen, China. Factory-direct custom shipping boxes, mailer boxes and industrial packaging. MOQ 5,000 pcs.</p></div>
+    <div><h4>Explore</h4><a href="../index.html">Home</a><a href="../products.html">Products</a><a href="../factory.html">Factory</a><a href="../custom-packaging.html">Custom Packaging</a><a href="index.html">Blog</a></div>
+    <div><h4>Contact</h4><p>Building 26, No. 19 Linle Road, LongGang District, Shenzhen, Guangdong 518116, China</p><p>bpf2000@foxmail.com<br>+86 15099817100</p></div>
+    <div><h4>Get a Quote</h4><p>Send your box size, quantity and artwork for a factory quote.</p><a href="../contact.html" class="btn btn-primary">Contact Us</a></div>
+  </div>
+    <div class="footer-contact-qr">
+      <div class="fcqr-intro">
+        <h3>Scan to Reach Us</h3>
+        <p>Add us on WhatsApp or WeChat for a fast quote. Send your box size, quantity and artwork — we reply within one business day.</p>
+        <p class="fcqr-mail">Email: <a href="mailto:bpf2000@foxmail.com">bpf2000@foxmail.com</a><br>Mobile / WhatsApp / WeChat: <a href="tel:+8615099817100">+86 15099817100</a></p>
+      </div>
+      <div class="fcqr-item"><img src="assets/qr/wechat-qr.webp" alt="Scan to add Corruva on WeChat" loading="lazy" decoding="async"><b>WeChat</b><span>Scan to chat</span></div>
+      <div class="fcqr-item"><img src="assets/qr/whatsapp-qr.webp" alt="Scan to message Corruva on WhatsApp" loading="lazy" decoding="async"><b>WhatsApp</b><span>Scan to message</span></div>
+    </div>
+  <div class="container footer-bottom">© 2026 Corruva. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+<div class="side-contact" aria-label="Quick contact options">
+  <a class="sc-btn sc-whatsapp" href="https://wa.me/8615099817100" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.83 3 3 8.82 3 16.02c0 2.3.6 4.55 1.74 6.53L3 29l6.6-1.72a12.9 12.9 0 0 0 6.44 1.64h.01c7.2 0 13.05-5.82 13.05-12.9C29.1 8.82 23.25 3 16.04 3Zm0 23.4a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-3.92 1.02 1.05-3.82-.25-.4a10.72 10.72 0 0 1-1.65-5.72c0-5.94 4.84-10.77 10.78-10.77a10.7 10.7 0 0 1 10.77 10.77c0 5.94-4.83 10.75-10.93 10.75Zm5.9-8.05c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.85 1.05-1.04 1.27-.19.22-.38.25-.7.08-.32-.16-1.36-.5-2.58-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.06-.4-.03-.57-.08-.16-.74-1.78-1.01-2.43-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.15 1.12-1.15 2.74s1.18 3.18 1.35 3.4c.16.22 2.32 3.54 5.63 4.96.79.34 1.4.54 1.88.69.79.25 1.51.22 2.08.13.63-.1 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.3-.22-.62-.38Z"/></svg>
+  </a>
+  <div class="sc-wechat-wrap">
+    <button class="sc-btn sc-wechat" aria-label="WeChat QR code" title="WeChat — scan to add">
+      <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.2 4C6.7 4 2.3 7.7 2.3 12.3c0 2.6 1.4 4.9 3.7 6.4l-.9 2.9 3.3-1.6c1.1.3 2.3.5 3.5.5h.5a7.3 7.3 0 0 1-.2-1.8c0-4.4 4-7.9 9-7.9h.6C20.9 7 17 4 12.2 4ZM8.6 10.6a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm7.2 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm5.1 2.6c-4.4 0-8 3-8 6.8 0 3.7 3.6 6.7 8 6.7.9 0 1.8-.1 2.7-.4l2.6 1.3-.7-2.3c1.7-1.2 2.8-3.2 2.8-5.3 0-3.8-3.2-6.8-7.4-6.8Zm-2.7 4.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5.3 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
+    </button>
+    <div class="sc-popover"><img src="assets/qr/wechat-qr.webp" alt="WeChat QR code"><span>Scan to add us on WeChat</span></div>
+  </div>
+  <a class="sc-btn sc-email" href="mailto:bpf2000@foxmail.com" aria-label="Email us" title="Email bpf2000@foxmail.com">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M4 7h24c1.1 0 2 .9 2 2v14c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V9c0-1.1.9-2 2-2Zm12 10.1L4.4 9.3V23h23.2V9.3L16 17.1Zm0-2.8 11.2-7.3H4.8L16 14.3Z"/></svg>
+  </a>
+  <button class="sc-btn sc-top" id="scBackToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16 6 4 18l2.1 2.1L16 10.2l9.9 9.9L28 18 16 6Z"/></svg>
+  </button>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('scBackToTop');
+  if(btn){
+    btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+    var onScroll=function(){ if(window.scrollY>400){btn.classList.add('show');}else{btn.classList.remove('show');} };
+    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  }
+})();
+</script>
+</body>
+</html>
