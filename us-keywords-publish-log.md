@@ -39,7 +39,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-26 | 1 | Custom Subscription Boxes: One Mailer for Changing Monthly Kits | custom subscription boxes | 880 | 15 | $0.58 | https://corruva.com/blog/custom-subscription-boxes.html | 2494 | 4 | 363f9512d50d | IndexNow 200; GSC 队列待手动点击 |
 | 2026-12-26 | 2 | Pizza Box Sizes: A Fit Chart for Restaurant Buyers | pizza box sizes | 320 | 6 | $1.30 | https://corruva.com/blog/pizza-box-sizes.html | 2460 | 4 | 363f9512d50d | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-26 | 3 | Case Pack: How Many Retail Units Should Go in a Master Carton? | case pack | 260 | 11 | $17.75 | https://corruva.com/blog/case-pack.html | 2415 | 3 | 363f9512d50d | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-26 | 3 | Case Pack: How Many Retail Units Should Go in a Master Carton? | case pack | 260 | 11 | $17.75 | https://corruva.com/blog/case-pack.html | 2415 | 4 | 3329749c7ce0 | IndexNow 200; GSC 队列待手动点击 |
 
 ## 替补达标词（遇重复选题时使用，仍须查重）
 
