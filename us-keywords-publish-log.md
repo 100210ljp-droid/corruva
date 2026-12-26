@@ -4,7 +4,7 @@
 - 自动化 ID：bbaaedb9-e10d-4b1a-acdc-1faafb3ecbee
 - 执行时间：每天北京时间 09:00（2026-12-26 至 2026-12-30，共 5 天 × 3 篇）
 - 数据源：`Corruva_US_15_Keywords.docx`（Semrush 美国库，2026-12-25 查询；41 个达标词：月搜 ≥100、KD ≤20）
-- 进度：3 / 15 篇已上线（Day 01 完成）
+- 进度：6 / 15 篇已上线（Day 02 完成）
 
 ## 排期基线（主词 | 月搜 | KD | CPC | 标题）
 
@@ -40,6 +40,9 @@
 | 2026-12-26 | 1 | Custom Subscription Boxes: One Mailer for Changing Monthly Kits | custom subscription boxes | 880 | 15 | $0.58 | https://corruva.com/blog/custom-subscription-boxes.html | 2494 | 4 | 363f9512d50d | IndexNow 200; GSC 队列待手动点击 |
 | 2026-12-26 | 2 | Pizza Box Sizes: A Fit Chart for Restaurant Buyers | pizza box sizes | 320 | 6 | $1.30 | https://corruva.com/blog/pizza-box-sizes.html | 2460 | 4 | 363f9512d50d | IndexNow 200; GSC 队列待手动点击 |
 | 2026-12-26 | 3 | Case Pack: How Many Retail Units Should Go in a Master Carton? | case pack | 260 | 11 | $17.75 | https://corruva.com/blog/case-pack.html | 2415 | 4 | 3329749c7ce0 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-26 | 4 | Kraft Mailer Boxes: How to Proof a Logo on Brown Board | kraft mailer boxes | 260 | 0 | $6.90 | https://corruva.com/blog/kraft-mailer-boxes.html | 2060 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-26 | 5 | Pizza Slice Boxes: How to Fit Different Slice Angles | pizza slice boxes | 210 | 7 | $0.96 | https://corruva.com/blog/pizza-slice-boxes.html | 1824 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-26 | 6 | H Taping Method: How to Seal Cartons on a Packing Line | h taping method | 110 | 10 | $0.00 | https://corruva.com/blog/h-taping-method.html | 1773 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
 
 ## 替补达标词（遇重复选题时使用，仍须查重）
 

@@ -59,3 +59,6 @@
 - [ ] https://corruva.com/blog/custom-subscription-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-subscription-boxes)
 - [ ] https://corruva.com/blog/pizza-box-sizes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-box-sizes)
 - [ ] https://corruva.com/blog/case-pack — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcase-pack)
+- [ ] https://corruva.com/blog/kraft-mailer-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fkraft-mailer-boxes)
+- [ ] https://corruva.com/blog/pizza-slice-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-slice-boxes)
+- [ ] https://corruva.com/blog/h-taping-method — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fh-taping-method)
