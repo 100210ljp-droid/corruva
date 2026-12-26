@@ -56,3 +56,6 @@
 - [ ] https://corruva.com/blog/how-to-pack-shoes-for-shipping — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-to-pack-shoes-for-shipping)
 - [x] https://corruva.com/blog/how-to-pack-fragile-items-in-corrugated-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-to-pack-fragile-items-in-corrugated-boxes)
 - [x] https://corruva.com/blog/top-10-die-cut-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-die-cut-box-manufacturers)
+- [ ] https://corruva.com/blog/custom-subscription-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-subscription-boxes)
+- [ ] https://corruva.com/blog/pizza-box-sizes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-box-sizes)
+- [ ] https://corruva.com/blog/case-pack — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcase-pack)
