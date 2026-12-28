@@ -4,7 +4,7 @@
 - 自动化 ID：bbaaedb9-e10d-4b1a-acdc-1faafb3ecbee
 - 执行时间：每天北京时间 09:00（2026-12-26 至 2026-12-30，共 5 天 × 3 篇）
 - 数据源：`Corruva_US_15_Keywords.docx`（Semrush 美国库，2026-12-25 查询；41 个达标词：月搜 ≥100、KD ≤20）
-- 进度：6 / 15 篇已上线（Day 02 完成）
+- 进度：9 / 15 篇已上线（Day 03 完成）
 
 ## 排期基线（主词 | 月搜 | KD | CPC | 标题）
 
@@ -43,6 +43,9 @@
 | 2026-12-26 | 4 | Kraft Mailer Boxes: How to Proof a Logo on Brown Board | kraft mailer boxes | 260 | 0 | $6.90 | https://corruva.com/blog/kraft-mailer-boxes.html | 2060 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
 | 2026-12-26 | 5 | Pizza Slice Boxes: How to Fit Different Slice Angles | pizza slice boxes | 210 | 7 | $0.96 | https://corruva.com/blog/pizza-slice-boxes.html | 1824 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
 | 2026-12-26 | 6 | H Taping Method: How to Seal Cartons on a Packing Line | h taping method | 110 | 10 | $0.00 | https://corruva.com/blog/h-taping-method.html | 1773 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-28 | 7 | Water Based Ink on Corrugated Boxes: How to Check Rub Resistance | water based ink | 590 | 5 | $0.81 | https://corruva.com/blog/water-based-ink.html | 2399 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-28 | 8 | Cake Shipping Boxes: How to Protect a Boxed Cake in Transit | cake shipping boxes | 390 | 10 | $1.50 | https://corruva.com/blog/cake-shipping-boxes.html | 2474 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-28 | 9 | ISTA 3A: What to Ask a Lab Before Testing Parcel Packaging | ista 3a | 480 | 16 | $4.39 | https://corruva.com/blog/ista-3a.html | 2418 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
 
 ## 替补达标词（遇重复选题时使用，仍须查重）
 
