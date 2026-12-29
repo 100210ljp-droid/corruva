@@ -46,6 +46,9 @@
 | 2026-12-28 | 7 | Water Based Ink on Corrugated Boxes: How to Check Rub Resistance | water based ink | 590 | 5 | $0.81 | https://corruva.com/blog/water-based-ink.html | 2399 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
 | 2026-12-28 | 8 | Cake Shipping Boxes: How to Protect a Boxed Cake in Transit | cake shipping boxes | 390 | 10 | $1.50 | https://corruva.com/blog/cake-shipping-boxes.html | 2474 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
 | 2026-12-28 | 9 | ISTA 3A: What to Ask a Lab Before Testing Parcel Packaging | ista 3a | 480 | 16 | $4.39 | https://corruva.com/blog/ista-3a.html | 2418 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-29 | 10 | White Shipping Boxes: When Is White-Top Board Worth It? | white shipping boxes | 720 | 18 | $8.43 | https://corruva.com/blog/white-shipping-boxes.html | 2010 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-29 | 11 | Pizza Box Liners: How to Compare Fit and Grease Resistance | pizza box liners | 110 | 7 | $1.22 | https://corruva.com/blog/pizza-box-liners.html | 1943 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-29 | 12 | Litho Laminated Boxes: How to Inspect the First Production Run | litho laminated boxes | 170 | 0 | $14.59 | https://corruva.com/blog/litho-laminated-boxes.html | 1989 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 队列待手动点击 |
 
 ## 替补达标词（遇重复选题时使用，仍须查重）
 
