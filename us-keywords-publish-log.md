@@ -37,18 +37,18 @@
 
 | 日期 | 序号 | 英文标题 | 主关键词 | 月搜 | KD | CPC | 正式链接 | 词数 | 图片数 | Commit | GSC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-26 | 1 | Custom Subscription Boxes: One Mailer for Changing Monthly Kits | custom subscription boxes | 880 | 15 | $0.58 | https://corruva.com/blog/custom-subscription-boxes.html | 2494 | 4 | 363f9512d50d | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-26 | 2 | Pizza Box Sizes: A Fit Chart for Restaurant Buyers | pizza box sizes | 320 | 6 | $1.30 | https://corruva.com/blog/pizza-box-sizes.html | 2460 | 4 | 363f9512d50d | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-26 | 3 | Case Pack: How Many Retail Units Should Go in a Master Carton? | case pack | 260 | 11 | $17.75 | https://corruva.com/blog/case-pack.html | 2415 | 4 | 3329749c7ce0 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-26 | 4 | Kraft Mailer Boxes: How to Proof a Logo on Brown Board | kraft mailer boxes | 260 | 0 | $6.90 | https://corruva.com/blog/kraft-mailer-boxes.html | 2060 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-26 | 5 | Pizza Slice Boxes: How to Fit Different Slice Angles | pizza slice boxes | 210 | 7 | $0.96 | https://corruva.com/blog/pizza-slice-boxes.html | 1824 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-26 | 6 | H Taping Method: How to Seal Cartons on a Packing Line | h taping method | 110 | 10 | $0.00 | https://corruva.com/blog/h-taping-method.html | 1773 | 3 | 30a149478122 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-28 | 7 | Water Based Ink on Corrugated Boxes: How to Check Rub Resistance | water based ink | 590 | 5 | $0.81 | https://corruva.com/blog/water-based-ink.html | 2399 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-28 | 8 | Cake Shipping Boxes: How to Protect a Boxed Cake in Transit | cake shipping boxes | 390 | 10 | $1.50 | https://corruva.com/blog/cake-shipping-boxes.html | 2474 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-28 | 9 | ISTA 3A: What to Ask a Lab Before Testing Parcel Packaging | ista 3a | 480 | 16 | $4.39 | https://corruva.com/blog/ista-3a.html | 2418 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-29 | 10 | White Shipping Boxes: When Is White-Top Board Worth It? | white shipping boxes | 720 | 18 | $8.43 | https://corruva.com/blog/white-shipping-boxes.html | 2010 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-29 | 11 | Pizza Box Liners: How to Compare Fit and Grease Resistance | pizza box liners | 110 | 7 | $1.22 | https://corruva.com/blog/pizza-box-liners.html | 1943 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 队列待手动点击 |
-| 2026-12-29 | 12 | Litho Laminated Boxes: How to Inspect the First Production Run | litho laminated boxes | 170 | 0 | $14.59 | https://corruva.com/blog/litho-laminated-boxes.html | 1989 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 队列待手动点击 |
+| 2026-12-26 | 1 | Custom Subscription Boxes: One Mailer for Changing Monthly Kits | custom subscription boxes | 880 | 15 | $0.58 | https://corruva.com/blog/custom-subscription-boxes.html | 2494 | 4 | 363f9512d50d | IndexNow 200; GSC 2026-12-29 已请求编入索引 |
+| 2026-12-26 | 2 | Pizza Box Sizes: A Fit Chart for Restaurant Buyers | pizza box sizes | 320 | 6 | $1.30 | https://corruva.com/blog/pizza-box-sizes.html | 2460 | 4 | 363f9512d50d | IndexNow 200; GSC 2026-12-29 已请求编入索引 |
+| 2026-12-26 | 3 | Case Pack: How Many Retail Units Should Go in a Master Carton? | case pack | 260 | 11 | $17.75 | https://corruva.com/blog/case-pack.html | 2415 | 4 | 3329749c7ce0 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-26 | 4 | Kraft Mailer Boxes: How to Proof a Logo on Brown Board | kraft mailer boxes | 260 | 0 | $6.90 | https://corruva.com/blog/kraft-mailer-boxes.html | 2060 | 3 | 30a149478122 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-26 | 5 | Pizza Slice Boxes: How to Fit Different Slice Angles | pizza slice boxes | 210 | 7 | $0.96 | https://corruva.com/blog/pizza-slice-boxes.html | 1824 | 3 | 30a149478122 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-26 | 6 | H Taping Method: How to Seal Cartons on a Packing Line | h taping method | 110 | 10 | $0.00 | https://corruva.com/blog/h-taping-method.html | 1773 | 3 | 30a149478122 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-28 | 7 | Water Based Ink on Corrugated Boxes: How to Check Rub Resistance | water based ink | 590 | 5 | $0.81 | https://corruva.com/blog/water-based-ink.html | 2399 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-28 | 8 | Cake Shipping Boxes: How to Protect a Boxed Cake in Transit | cake shipping boxes | 390 | 10 | $1.50 | https://corruva.com/blog/cake-shipping-boxes.html | 2474 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-28 | 9 | ISTA 3A: What to Ask a Lab Before Testing Parcel Packaging | ista 3a | 480 | 16 | $4.39 | https://corruva.com/blog/ista-3a.html | 2418 | 3 | 159192afc6b94ec6fa159a00d1ef49fd6fd875b0 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-29 | 10 | White Shipping Boxes: When Is White-Top Board Worth It? | white shipping boxes | 720 | 18 | $8.43 | https://corruva.com/blog/white-shipping-boxes.html | 2010 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-29 | 11 | Pizza Box Liners: How to Compare Fit and Grease Resistance | pizza box liners | 110 | 7 | $1.22 | https://corruva.com/blog/pizza-box-liners.html | 1943 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-29 | 12 | Litho Laminated Boxes: How to Inspect the First Production Run | litho laminated boxes | 170 | 0 | $14.59 | https://corruva.com/blog/litho-laminated-boxes.html | 1989 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
 
 ## 替补达标词（遇重复选题时使用，仍须查重）
 

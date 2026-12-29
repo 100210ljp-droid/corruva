@@ -1,7 +1,8 @@
 # Google Search Console — 提交清单（含一键深链）
 
 > Google 不支持 IndexNow，也没有开放普通页面自动请求收录的 API。以下 URL 已推送到 Bing/Yandex/AI 搜索；点击每行深链会直接打开已预填 URL 的 GSC 检查页，登录后点 Request Indexing 即可（每天约 10–15 次限额，优先提交当天重点文章）。
-> 勾选 [x] 表示已在 GSC 提交过。
+> 勾选 [x] 表示已在 GSC 的 URL 检查页实际点击过「请求编入索引」并显示「已请求编入索引」。
+> 2026-12-29 起改为浏览器自动化直接操作已登录的 GSC（账号 Melody Zhu / 100210ljp@gmail.com，资源 https://corruva.com/）：概述页顶部搜索图标 → 输入 URL → 点击「请求编入索引」→ 确认「✓ 已请求编入索引」→ 勾选 [x]。若提示「超出了配额」，保持 [ ] 留待次日按优先级重试（优先当天新文，再按时间倒序补齐旧文）。
 
 - [ ] https://corruva.com/blog/flexo-vs-litho-vs-digital — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fflexo-vs-litho-vs-digital)
 - [ ] https://corruva.com/blog/printed-corrugated-boxes-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fprinted-corrugated-boxes-manufacturers)
@@ -56,8 +57,8 @@
 - [ ] https://corruva.com/blog/how-to-pack-shoes-for-shipping — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-to-pack-shoes-for-shipping)
 - [x] https://corruva.com/blog/how-to-pack-fragile-items-in-corrugated-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fhow-to-pack-fragile-items-in-corrugated-boxes)
 - [x] https://corruva.com/blog/top-10-die-cut-box-manufacturers — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Ftop-10-die-cut-box-manufacturers)
-- [ ] https://corruva.com/blog/custom-subscription-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-subscription-boxes)
-- [ ] https://corruva.com/blog/pizza-box-sizes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-box-sizes)
+- [x] https://corruva.com/blog/custom-subscription-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcustom-subscription-boxes) · 2026-12-29 已请求编入索引
+- [x] https://corruva.com/blog/pizza-box-sizes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-box-sizes) · 2026-12-29 已请求编入索引
 - [ ] https://corruva.com/blog/case-pack — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fcase-pack)
 - [ ] https://corruva.com/blog/kraft-mailer-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fkraft-mailer-boxes)
 - [ ] https://corruva.com/blog/pizza-slice-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-slice-boxes)
