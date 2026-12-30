@@ -4,7 +4,7 @@
 - 自动化 ID：bbaaedb9-e10d-4b1a-acdc-1faafb3ecbee
 - 执行时间：每天北京时间 09:00（2026-12-26 至 2026-12-30，共 5 天 × 3 篇）
 - 数据源：`Corruva_US_15_Keywords.docx`（Semrush 美国库，2026-12-25 查询；41 个达标词：月搜 ≥100、KD ≤20）
-- 进度：9 / 15 篇已上线（Day 03 完成）
+- 进度：15 / 15 篇已上线（第一阶段全部完成，Day 05 收尾）
 
 ## 排期基线（主词 | 月搜 | KD | CPC | 标题）
 
@@ -49,6 +49,9 @@
 | 2026-12-29 | 10 | White Shipping Boxes: When Is White-Top Board Worth It? | white shipping boxes | 720 | 18 | $8.43 | https://corruva.com/blog/white-shipping-boxes.html | 2010 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
 | 2026-12-29 | 11 | Pizza Box Liners: How to Compare Fit and Grease Resistance | pizza box liners | 110 | 7 | $1.22 | https://corruva.com/blog/pizza-box-liners.html | 1943 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
 | 2026-12-29 | 12 | Litho Laminated Boxes: How to Inspect the First Production Run | litho laminated boxes | 170 | 0 | $14.59 | https://corruva.com/blog/litho-laminated-boxes.html | 1989 | 3 | 8364c5fa248427b6b69298dd0b1a093f02f2e869 | IndexNow 200; GSC 2026-12-29 配额已满，队列待次日重试 |
+| 2026-12-30 | 13 | Ecommerce Packaging: How to Reduce Box Sizes Across a Product Line | ecommerce packaging | 1000 | 15 | $4.14 | https://corruva.com/blog/ecommerce-packaging.html | 2488 | 3 | 00d64e59dfd3106a4578bf41dcfe0111ef4d9692 | IndexNow 200; GSC 队列待手动请求编入索引 |
+| 2026-12-30 | 14 | Pizza Box Printing: How to Approve Artwork for Multiple Locations | pizza box printing | 110 | 19 | $3.05 | https://corruva.com/blog/pizza-box-printing.html | 2478 | 3 | 00d64e59dfd3106a4578bf41dcfe0111ef4d9692 | IndexNow 200; GSC 队列待手动请求编入索引 |
+| 2026-12-30 | 15 | Single Face Corrugated Cardboard: When to Use It as a Wrap | single face corrugated cardboard | 260 | 0 | $3.39 | https://corruva.com/blog/single-face-corrugated-cardboard.html | 2497 | 3 | 00d64e59dfd3106a4578bf41dcfe0111ef4d9692 | IndexNow 200; GSC 队列待手动请求编入索引 |
 
 ## 替补达标词（遇重复选题时使用，仍须查重）
 

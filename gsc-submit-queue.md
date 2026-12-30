@@ -69,3 +69,6 @@
 - [ ] https://corruva.com/blog/white-shipping-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fwhite-shipping-boxes)
 - [ ] https://corruva.com/blog/pizza-box-liners — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-box-liners)
 - [ ] https://corruva.com/blog/litho-laminated-boxes — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Flitho-laminated-boxes)
+- [ ] https://corruva.com/blog/ecommerce-packaging — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fecommerce-packaging)
+- [ ] https://corruva.com/blog/pizza-box-printing — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fpizza-box-printing)
+- [ ] https://corruva.com/blog/single-face-corrugated-cardboard — [在 GSC 请求索引](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Fcorruva.com&url=https%3A%2F%2Fcorruva.com%2Fblog%2Fsingle-face-corrugated-cardboard)
